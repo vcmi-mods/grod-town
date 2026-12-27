@@ -181,7 +181,9 @@ jobs:
         run: |
           PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
           vcmiserver --dummy-run 2> >(tee error.log)
-          if [ ! -s error.log ]; then
+          # Ignore only the known non-fatal VCMI 1.8 deprecation warning.
+          grep -v "Bonus SPECIAL_SPELL_LEV still works, but is deprecated" error.log > fatal-errors.log || true
+          if [ ! -s fatal-errors.log ]; then
               echo "Validation OK!"
               exit 0
           else
@@ -201,7 +203,7 @@ jobs:
           # JSON array (not a multiline string) so add-and-commit runs a separate
           # git add per glob. A single atomic `git add *.json *.md` aborts entirely
           # when a repo has no .md files, silently dropping the generated *.json too.
-          add: '["*.json", "*.md"]'
+          add: '["*.json"]'
 
   package-artifact:
     name: Create release
