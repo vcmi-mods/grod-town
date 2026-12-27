@@ -1,0 +1,1094 @@
+{
+ "plameta": {
+  "name": {
+   "singular": "Broomling",
+   "plural": "Broomlings"
+  },
+  "description": "They live behind the stove and under the floor, with long noses and longer fingers. Leave them milk and they will look after the house. Forget them, and they move out to the swamp and stop washing.",
+  "faction": "grod",
+  "level": 1,
+  "upgrades": [
+   "kocmeuch"
+  ],
+  "cost": {
+   "gold": 50
+  },
+  "attack": 4,
+  "defense": 3,
+  "hitPoints": 6,
+  "speed": 6,
+  "damage": {
+   "min": 1,
+   "max": 3
+  },
+  "growth": 18,
+  "horde": 0,
+  "fightValue": 90,
+  "aiValue": 90,
+  "advMapAmount": {
+   "min": 20,
+   "max": 50
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "undead": {
+    "type": "UNDEAD"
+   }
+  },
+  "graphics": {
+   "animation": "plameta/plameta/battle.json",
+   "map": "plameta/plameta/map.json",
+   "iconLarge": "plameta/plameta/iconLarge.png",
+   "iconSmall": "plameta/plameta/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "IMPPATTK.wav",
+   "defend": "IMPPDFND.wav",
+   "killed": "IMPPKILL.wav",
+   "wince": "IMPPWNCE.wav",
+   "move": "AGRMMOVE.wav"
+  }
+ },
+ "kocmeuch": {
+  "name": {
+   "singular": "Muckling",
+   "plural": "Mucklings"
+  },
+  "description": "They live behind the stove and under the floor, with long noses and longer fingers. Leave them milk and they will look after the house. Forget them, and they move out to the swamp and stop washing.",
+  "faction": "grod",
+  "level": 1,
+  "upgrades": [],
+  "cost": {
+   "gold": 70
+  },
+  "attack": 5,
+  "defense": 4,
+  "hitPoints": 8,
+  "speed": 7,
+  "damage": {
+   "min": 2,
+   "max": 3
+  },
+  "growth": 18,
+  "horde": 0,
+  "fightValue": 130,
+  "aiValue": 130,
+  "advMapAmount": {
+   "min": 20,
+   "max": 50
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "undead": {
+    "type": "UNDEAD"
+   }
+  },
+  "graphics": {
+   "animation": "plameta/kocmeuch/battle.json",
+   "map": "plameta/kocmeuch/map.json",
+   "iconLarge": "plameta/kocmeuch/iconLarge.png",
+   "iconSmall": "plameta/kocmeuch/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "FMLRATTK.wav",
+   "defend": "FMLRDFND.wav",
+   "killed": "FMLRKILL.wav",
+   "wince": "FMLRWNCE.wav",
+   "move": "AGRMMOVE.wav"
+  }
+ },
+ "bolotnik": {
+  "name": {
+   "singular": "Bolotnik",
+   "plural": "Bolotniks"
+  },
+  "description": "Dead men who never left the water. They sink into the mud where they stand, and they come up again right beside you. Those who have been down there the longest are more mud than man.",
+  "faction": "grod",
+  "level": 2,
+  "upgrades": [],
+  "cost": {
+   "gold": 140
+  },
+  "attack": 7,
+  "defense": 7,
+  "hitPoints": 25,
+  "speed": 5,
+  "damage": {
+   "min": 2,
+   "max": 4
+  },
+  "growth": 8,
+  "horde": 0,
+  "fightValue": 230,
+  "aiValue": 230,
+  "advMapAmount": {
+   "min": 20,
+   "max": 50
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "mudTravel": {
+    "type": "FLYING",
+    "subtype": "movementTeleporting"
+   },
+   "undead": {
+    "type": "UNDEAD"
+   },
+   "mudSlow": {
+    "type": "SPELL_AFTER_ATTACK",
+    "subtype": "spell.slow",
+    "val": 25
+   },
+   "bogMudCaster": {
+    "type": "SPELLCASTER",
+    "subtype": "spell.bogMud",
+    "val": 0
+   },
+   "bogMudCasts": {
+    "type": "CASTS",
+    "val": 1
+   },
+   "bogMudPower": {
+    "type": "CREATURE_SPELL_POWER",
+    "val": 100
+   }
+  },
+  "graphics": {
+   "animation": "topielec/bolotnik/battle.json",
+   "map": "topielec/bolotnik/map.json",
+   "iconLarge": "topielec/bolotnik/iconLarge.png",
+   "iconSmall": "topielec/bolotnik/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "OGREATTK.wav",
+   "defend": "OGREDFND.wav",
+   "killed": "OGREKILL.wav",
+   "wince": "OGREWNCE.wav",
+   "move": "ZOMBMOVE.wav"
+  }
+ },
+ "topielec": {
+  "name": {
+   "singular": "Drowner",
+   "plural": "Drowners"
+  },
+  "description": "Dead men who never left the water. They sink into the mud where they stand, and they come up again right beside you. Those who have been down there the longest are more mud than man.",
+  "faction": "grod",
+  "level": 2,
+  "upgrades": [
+   "bolotnik"
+  ],
+  "cost": {
+   "gold": 100
+  },
+  "attack": 5,
+  "defense": 5,
+  "hitPoints": 18,
+  "speed": 4,
+  "damage": {
+   "min": 2,
+   "max": 3
+  },
+  "growth": 8,
+  "horde": 0,
+  "fightValue": 150,
+  "aiValue": 150,
+  "advMapAmount": {
+   "min": 20,
+   "max": 50
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "undead": {
+    "type": "UNDEAD"
+   },
+   "mudTravel": {
+    "type": "FLYING",
+    "subtype": "movementTeleporting"
+   }
+  },
+  "graphics": {
+   "animation": "topielec/topielec/battle.json",
+   "map": "topielec/topielec/map.json",
+   "iconLarge": "topielec/topielec/iconLarge.png",
+   "iconSmall": "topielec/topielec/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "ZOMBATTK.wav",
+   "defend": "ZOMBDFND.wav",
+   "killed": "ZOMBKILL.wav",
+   "wince": "ZOMBWNCE.wav",
+   "move": "ZOMBMOVE.wav"
+  }
+ },
+ "bludnik": {
+  "name": {
+   "singular": "Wisp",
+   "plural": "Wisps"
+  },
+  "description": "Small lights between the trees, always a little further on. Follow one and you will forget the path, then the way home, and in the end your own name. Some have seen a girl's face in the flame.",
+  "faction": "grod",
+  "level": 3,
+  "upgrades": [
+   "blednica"
+  ],
+  "cost": {
+   "gold": 200
+  },
+  "attack": 5,
+  "defense": 9,
+  "hitPoints": 20,
+  "speed": 9,
+  "damage": {
+   "min": 2,
+   "max": 4
+  },
+  "growth": 7,
+  "horde": 0,
+  "fightValue": 470,
+  "aiValue": 470,
+  "advMapAmount": {
+   "min": 8,
+   "max": 20
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "flying": {
+    "type": "FLYING"
+   },
+   "neverRetaliates": {
+    "type": "NO_RETALIATION"
+   },
+   "ghostFire": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "val": 20,
+    "subtype": "fireShield",
+    "stacking": "fireShield"
+   },
+   "forget": {
+    "type": "SPELL_AFTER_ATTACK",
+    "subtype": "spell.forgetfulness",
+    "val": 30,
+    "addInfo": [
+     1,
+     2
+    ]
+   },
+   "undead": {
+    "type": "UNDEAD"
+   },
+   "noStone": {
+    "type": "SPELL_IMMUNITY",
+    "subtype": "spell.stoneGaze"
+   },
+   "light": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "subtype": "grod:wispLight",
+    "val": 30
+   }
+  },
+  "graphics": {
+   "animation": "wisps/bludnik/battle.json",
+   "map": "wisps/bludnik/map.json",
+   "iconLarge": "wisps/bludnik/iconLarge.png",
+   "iconSmall": "wisps/bludnik/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "move": "PIXIMOVE.wav",
+   "attack": "GOGGATTK.wav",
+   "shoot": "GOGGSHOT.wav",
+   "defend": "WELMDFND.wav",
+   "wince": "WELMWNCE.wav",
+   "killed": "WELMKILL.wav"
+  }
+ },
+ "blednica": {
+  "name": {
+   "singular": "Wisp Maiden",
+   "plural": "Wisp Maidens"
+  },
+  "description": "Small lights between the trees, always a little further on. Follow one and you will forget the path, then the way home, and in the end your own name. Some have seen a girl's face in the flame.",
+  "faction": "grod",
+  "level": 3,
+  "upgrades": [],
+  "cost": {
+   "gold": 250
+  },
+  "attack": 6,
+  "defense": 10,
+  "hitPoints": 24,
+  "speed": 11,
+  "damage": {
+   "min": 3,
+   "max": 5
+  },
+  "growth": 7,
+  "horde": 0,
+  "fightValue": 560,
+  "aiValue": 560,
+  "advMapAmount": {
+   "min": 8,
+   "max": 20
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "flying": {
+    "type": "FLYING"
+   },
+   "neverRetaliates": {
+    "type": "NO_RETALIATION"
+   },
+   "ghostFire": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "val": 25,
+    "subtype": "fireShield",
+    "stacking": "fireShield"
+   },
+   "forget": {
+    "type": "SPELL_AFTER_ATTACK",
+    "subtype": "spell.forgetfulness",
+    "val": 50,
+    "addInfo": [
+     2,
+     2
+    ]
+   },
+   "undead": {
+    "type": "UNDEAD"
+   },
+   "noStone": {
+    "type": "SPELL_IMMUNITY",
+    "subtype": "spell.stoneGaze"
+   }
+  },
+  "graphics": {
+   "animation": "wisps/blednica/battle.json",
+   "map": "wisps/blednica/map.json",
+   "iconLarge": "wisps/blednica/iconLarge.png",
+   "iconSmall": "wisps/blednica/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "move": "PIXIMOVE.wav",
+   "attack": "GOGGATTK.wav",
+   "shoot": "GOGGSHOT.wav",
+   "defend": "WELMDFND.wav",
+   "wince": "WELMWNCE.wav",
+   "killed": "WELMKILL.wav"
+  }
+ },
+ "lapa": {
+  "name": {
+   "singular": "Wapa",
+   "plural": "Wapas"
+  },
+  "description": "It runs on its fingers, faster than a horse, and in its palm there is a mouth full of teeth. Nobody knows what it was cut from, or whether that is still looking for it.",
+  "faction": "grod",
+  "level": 4,
+  "upgrades": [
+   "czarnaLapa"
+  ],
+  "cost": {
+   "gold": 300
+  },
+  "attack": 10,
+  "defense": 9,
+  "hitPoints": 40,
+  "speed": 11,
+  "damage": {
+   "min": 6,
+   "max": 9
+  },
+  "growth": 4,
+  "horde": 0,
+  "fightValue": 820,
+  "aiValue": 820,
+  "advMapAmount": {
+   "min": 12,
+   "max": 25
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "venom": {
+    "type": "SPELL_AFTER_ATTACK",
+    "subtype": "spell.poison",
+    "val": 30
+   },
+   "undead": {
+    "type": "UNDEAD"
+   }
+  },
+  "graphics": {
+   "animation": "lapa/lapa/battle.json",
+   "map": "lapa/lapa/map.json",
+   "iconLarge": "lapa/lapa/iconLarge.png",
+   "iconSmall": "lapa/lapa/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "TROGATTK.wav",
+   "defend": "BHDRDFND.wav",
+   "killed": "BHDRKILL.wav",
+   "wince": "BHDRWNCE.wav",
+   "move": "SKELMOVE.wav"
+  }
+ },
+ "czarnaLapa": {
+  "name": {
+   "singular": "Black Wapa",
+   "plural": "Black Wapas"
+  },
+  "description": "It runs on its fingers, faster than a horse, and in its palm there is a mouth full of teeth. Nobody knows what it was cut from, or whether that is still looking for it.",
+  "faction": "grod",
+  "level": 4,
+  "upgrades": [],
+  "cost": {
+   "gold": 360
+  },
+  "attack": 10,
+  "defense": 9,
+  "hitPoints": 40,
+  "speed": 13,
+  "damage": {
+   "min": 6,
+   "max": 9
+  },
+  "growth": 4,
+  "horde": 0,
+  "fightValue": 1000,
+  "aiValue": 1000,
+  "advMapAmount": {
+   "min": 12,
+   "max": 25
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "venom": {
+    "type": "SPELL_AFTER_ATTACK",
+    "subtype": "spell.poison",
+    "val": 50
+   },
+   "strikeTwice": {
+    "type": "ADDITIONAL_ATTACK",
+    "val": 1
+   },
+   "undead": {
+    "type": "UNDEAD"
+   }
+  },
+  "graphics": {
+   "animation": "lapa/czarnaLapa/battle.json",
+   "map": "lapa/czarnaLapa/map.json",
+   "iconLarge": "lapa/czarnaLapa/iconLarge.png",
+   "iconSmall": "lapa/czarnaLapa/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "YBMHATTK.wav",
+   "defend": "BHDRDFND.wav",
+   "killed": "BHDRKILL.wav",
+   "wince": "BHDRWNCE.wav",
+   "move": "SKELMOVE.wav"
+  }
+ },
+ "latawiec": {
+  "name": {
+   "singular": "Kiteling",
+   "plural": "Kitelings"
+  },
+  "description": "Watch the sky in these lands. When the clouds move against the wind, something is herding them. It swoops down and dread comes down with it, and by the time you hear the thunder it is gone.",
+  "upgrades": [
+   "planetnik"
+  ],
+  "horde": 0,
+  "advMapAmount": {
+   "min": 4,
+   "max": 16
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "flying": {
+    "type": "FLYING"
+   }
+  },
+  "graphics": {
+   "animation": "latawiec/latawiec/battle.json",
+   "map": "latawiec/latawiec/map.json",
+   "iconLarge": "latawiec/latawiec/iconLarge.png",
+   "iconSmall": "latawiec/latawiec/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "HARPATTK.wav",
+   "defend": "HARPDFND.wav",
+   "killed": "HARPKILL.wav",
+   "wince": "HARPWNCE.wav",
+   "move": "HARPMOVE.wav"
+  },
+  "level": 5,
+  "attack": 12,
+  "defense": 10,
+  "damage": {
+   "min": 10,
+   "max": 14
+  },
+  "hitPoints": 35,
+  "speed": 9,
+  "cost": {
+   "gold": 550
+  },
+  "growth": 3,
+  "aiValue": 900,
+  "fightValue": 900,
+  "faction": "grod"
+ },
+ "planetnik": {
+  "name": {
+   "singular": "Planetnik",
+   "plural": "Planetniks"
+  },
+  "description": "Watch the sky in these lands. When the clouds move against the wind, something is herding them. It swoops down and dread comes down with it, and by the time you hear the thunder it is gone.",
+  "upgrades": [],
+  "horde": 0,
+  "advMapAmount": {
+   "min": 4,
+   "max": 16
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "flying": {
+    "type": "FLYING"
+   },
+   "strikeAndReturn": {
+    "type": "RETURN_AFTER_STRIKE"
+   },
+   "noRetaliation": {
+    "type": "BLOCKS_RETALIATION"
+   },
+   "thunderOnAttack": {
+    "type": "SPELL_AFTER_ATTACK",
+    "subtype": "spell.thunderbolt",
+    "val": 20
+   },
+   "thunderStrength": {
+    "type": "SPECIFIC_SPELL_POWER",
+    "subtype": "spell.thunderbolt",
+    "val": 10
+   }
+  },
+  "graphics": {
+   "animation": "latawiec/planetnik/battle.json",
+   "map": "latawiec/planetnik/map.json",
+   "iconLarge": "latawiec/planetnik/iconLarge.png",
+   "iconSmall": "latawiec/planetnik/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "TBRDATTK.wav",
+   "defend": "TBRDDFND.wav",
+   "killed": "TBRDKILL.wav",
+   "wince": "TBRDWNCE.wav",
+   "move": "TBRDMOVE.wav"
+  },
+  "level": 5,
+  "attack": 11,
+  "defense": 11,
+  "damage": {
+   "min": 9,
+   "max": 13
+  },
+  "hitPoints": 45,
+  "speed": 11,
+  "cost": {
+   "gold": 650
+  },
+  "growth": 3,
+  "aiValue": 1000,
+  "fightValue": 1000,
+  "faction": "grod"
+ },
+ "poludnica": {
+  "name": {
+   "singular": "Noonwraith",
+   "plural": "Noonwraiths"
+  },
+  "description": "At noon, when the rye stands still, a woman in white walks through the field. Do not speak to her. Her sister comes at midnight with a scythe, and she does not wait to be spoken to.",
+  "upgrades": [
+   "polnocnica"
+  ],
+  "horde": 0,
+  "advMapAmount": {
+   "min": 4,
+   "max": 16
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "noRetaliation": {
+    "type": "BLOCKS_RETALIATION"
+   },
+   "undead": {
+    "type": "UNDEAD"
+   },
+   "sunstroke": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "subtype": "grod:sunstroke",
+    "val": 15
+   }
+  },
+  "graphics": {
+   "animation": "poludnica/poludnica/battle.json",
+   "map": "poludnica/poludnica/map.json",
+   "iconLarge": "poludnica/poludnica/iconLarge.png",
+   "iconSmall": "poludnica/poludnica/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "SWRDATTK.wav",
+   "defend": "SWRDDFND.wav",
+   "killed": "MEDUKILL.wav",
+   "wince": "MEDUWNCE.wav",
+   "move": "PIKEMOVE.wav"
+  },
+  "level": 6,
+  "attack": 16,
+  "defense": 16,
+  "damage": {
+   "min": 15,
+   "max": 25
+  },
+  "hitPoints": 120,
+  "speed": 9,
+  "cost": {
+   "gold": 1100
+  },
+  "growth": 2,
+  "aiValue": 1900,
+  "fightValue": 1900,
+  "faction": "grod"
+ },
+ "polnocnica": {
+  "name": {
+   "singular": "Nightwraith",
+   "plural": "Nightwraiths"
+  },
+  "description": "At noon, when the rye stands still, a woman in white walks through the field. Do not speak to her. Her sister comes at midnight with a scythe, and she does not wait to be spoken to.",
+  "upgrades": [],
+  "horde": 0,
+  "advMapAmount": {
+   "min": 4,
+   "max": 16
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "sweep": {
+    "type": "ATTACKS_ALL_ADJACENT"
+   },
+   "noRetaliation": {
+    "type": "BLOCKS_RETALIATION"
+   },
+   "undead": {
+    "type": "UNDEAD"
+   }
+  },
+  "graphics": {
+   "animation": "poludnica/polnocnica/battle.json",
+   "map": "poludnica/polnocnica/map.json",
+   "iconLarge": "poludnica/polnocnica/iconLarge.png",
+   "iconSmall": "poludnica/polnocnica/iconSmall.png",
+   "timeBetweenFidgets": 1.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "attack": "WRTHATTK.wav",
+   "defend": "WRTHDFND.wav",
+   "killed": "WRTHKILL.wav",
+   "wince": "WRTHWNCE.wav",
+   "move": "PIKEMOVE.wav"
+  },
+  "level": 6,
+  "attack": 18,
+  "defense": 16,
+  "damage": {
+   "min": 16,
+   "max": 26
+  },
+  "hitPoints": 115,
+  "speed": 11,
+  "cost": {
+   "gold": 1400
+  },
+  "growth": 2,
+  "aiValue": 2160,
+  "fightValue": 2160,
+  "faction": "grod"
+ },
+ "walkingHut": {
+  "name": {
+   "singular": "Kuronoga",
+   "plural": "Kuronogi"
+  },
+  "description": "A hut deep in the forest, with a light in the window. It stands on one chicken leg, and it was not there yesterday. If the light is green, do not knock.",
+  "faction": "grod",
+  "level": 7,
+  "doubleWide": true,
+  "upgrades": [
+   "babaJagaHut"
+  ],
+  "cost": {
+   "gold": 2000,
+   "wood": 2,
+   "ore": 2
+  },
+  "attack": 20,
+  "defense": 20,
+  "hitPoints": 220,
+  "speed": 6,
+  "damage": {
+   "min": 35,
+   "max": 50
+  },
+  "growth": 1,
+  "horde": 0,
+  "fightValue": 3900,
+  "aiValue": 3900,
+  "advMapAmount": {
+   "min": 1,
+   "max": 4
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "breath": {
+    "type": "TWO_HEX_ATTACK_BREATH"
+   },
+   "summonCaster": {
+    "type": "SPELLCASTER",
+    "subtype": "spell.summonTopielce",
+    "val": 0
+   },
+   "summonCasts": {
+    "type": "CASTS",
+    "val": 99
+   },
+   "summonPower": {
+    "type": "CREATURE_SPELL_POWER",
+    "val": 200
+   },
+   "nonLiving": {
+    "type": "NON_LIVING"
+   },
+   "deathRippleImmune": {
+    "type": "SPELL_IMMUNITY",
+    "subtype": "spell.deathRipple"
+   },
+   "logWalls": {
+    "type": "SPELL_DAMAGE_REDUCTION",
+    "subtype": "spellSchool.any",
+    "val": 25
+   },
+   "fireballBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.fireball",
+    "val": 100
+   },
+   "infernoBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.inferno",
+    "val": 100
+   },
+   "armageddonBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.armageddon",
+    "val": 100
+   },
+   "fireShieldBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.fireShield",
+    "val": 100
+   },
+   "fireWallBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.fireWallTrigger",
+    "val": 100
+   }
+  },
+  "graphics": {
+   "animation": "grod/walkinghut/battle.json",
+   "map": "grod/walkinghut/map.json",
+   "iconLarge": "grod/walkinghut/iconLarge.png",
+   "iconSmall": "grod/walkinghut/iconSmall.png",
+   "timeBetweenFidgets": 2.0,
+   "animationTime": {
+    "walk": 1.2,
+    "attack": 1.2,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "move": "GTITMOVE.wav",
+   "defend": "GTITDFND.wav",
+   "wince": "CATAWNCE.wav",
+   "killed": "CATAKILL.wav",
+   "attack": "GODRATTK.wav"
+  }
+ },
+ "babaJagaHut": {
+  "name": {
+   "singular": "Kuromora",
+   "plural": "Kuromory"
+  },
+  "description": "A hut deep in the forest, with a light in the window. It stands on one chicken leg, and it was not there yesterday. If the light is green, do not knock.",
+  "faction": "grod",
+  "level": 7,
+  "doubleWide": true,
+  "upgrades": [],
+  "cost": {
+   "gold": 3500,
+   "wood": 4,
+   "ore": 4
+  },
+  "attack": 23,
+  "defense": 23,
+  "hitPoints": 260,
+  "speed": 9,
+  "damage": {
+   "min": 40,
+   "max": 55
+  },
+  "shots": 8,
+  "growth": 1,
+  "horde": 0,
+  "fightValue": 4700,
+  "aiValue": 6100,
+  "advMapAmount": {
+   "min": 1,
+   "max": 3
+  },
+  "hasDoubleWeek": true,
+  "abilities": {
+   "shooter": {
+    "type": "SHOOTER"
+   },
+   "noMeleePenalty": {
+    "type": "NO_MELEE_PENALTY"
+   },
+   "breath": {
+    "type": "TWO_HEX_ATTACK_BREATH"
+   },
+   "summonCaster": {
+    "type": "SPELLCASTER",
+    "subtype": "spell.summonBolotniki",
+    "val": 0
+   },
+   "summonCasts": {
+    "type": "CASTS",
+    "val": 99
+   },
+   "summonPower": {
+    "type": "CREATURE_SPELL_POWER",
+    "val": 200
+   },
+   "nonLiving": {
+    "type": "NON_LIVING"
+   },
+   "deathRippleImmune": {
+    "type": "SPELL_IMMUNITY",
+    "subtype": "spell.deathRipple"
+   },
+   "logWalls": {
+    "type": "SPELL_DAMAGE_REDUCTION",
+    "subtype": "spellSchool.any",
+    "val": 25
+   },
+   "fireballBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.fireball",
+    "val": 100
+   },
+   "infernoBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.inferno",
+    "val": 100
+   },
+   "armageddonBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.armageddon",
+    "val": 100
+   },
+   "fireShieldBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.fireShield",
+    "val": 100
+   },
+   "fireWallBurns": {
+    "type": "MORE_DAMAGE_FROM_SPELL",
+    "subtype": "spell.fireWallTrigger",
+    "val": 100
+   }
+  },
+  "graphics": {
+   "animation": "grod/babajagahut/battle.json",
+   "map": "grod/babajagahut/map.json",
+   "iconLarge": "grod/babajagahut/iconLarge.png",
+   "iconSmall": "grod/babajagahut/iconSmall.png",
+   "timeBetweenFidgets": 2.0,
+   "animationTime": {
+    "walk": 1.2,
+    "attack": 1.2,
+    "idle": 10.0
+   },
+   "missile": {
+    "frameAngles": [
+     90,
+     45,
+     0,
+     -45,
+     -90
+    ],
+    "offset": {
+     "upperX": 54,
+     "upperY": -46,
+     "middleX": 54,
+     "middleY": -31,
+     "lowerX": 41,
+     "lowerY": -21
+    },
+    "attackClimaxFrame": 6,
+    "projectile": "grod/babajagahut/bolt.json"
+   }
+  },
+  "sound": {
+   "move": "GTITMOVE.wav",
+   "defend": "GTITDFND.wav",
+   "wince": "CATAWNCE.wav",
+   "killed": "CATAKILL.wav",
+   "attack": "GRDRATTK.wav",
+   "shoot": "GTITSHOT.wav"
+  }
+ },
+ "marzannaDoll": {
+  "name": {
+   "singular": "Marzanna Doll",
+   "plural": "Marzanna Dolls"
+  },
+  "description": "A straw effigy of Marzanna, goddess of winter and death, dressed in a village shirt and beads. While she stands, her winter lies on the enemy: all enemy units have -1 speed. She burns to ash when destroyed, and her winter ends with her.",
+  "faction": "grod",
+  "level": 0,
+  "special": true,
+  "cost": {
+   "gold": 1000
+  },
+  "attack": 0,
+  "defense": 5,
+  "hitPoints": 100,
+  "speed": 0,
+  "damage": {
+   "min": 0,
+   "max": 0
+  },
+  "growth": 0,
+  "horde": 0,
+  "fightValue": 350,
+  "aiValue": 350,
+  "abilities": {
+   "siegeWeapon": {
+    "type": "SIEGE_WEAPON"
+   },
+   "inactive": {
+    "type": "NOT_ACTIVE"
+   },
+   "burnsToAsh": {
+    "type": "DISINTEGRATE"
+   },
+   "winterGrip": {
+    "type": "STACKS_SPEED",
+    "val": -1,
+    "stacking": "marzannaDoll",
+    "propagator": "BATTLE_WIDE",
+    "propagationUpdater": "BONUS_OWNER_UPDATER",
+    "limiters": [
+     "OPPOSITE_SIDE"
+    ],
+    "description": "Winter's grip: enemy units have -1 speed"
+   }
+  },
+  "graphics": {
+   "animation": "grod/marzannaDoll/battle.json",
+   "iconLarge": "grod/marzannaDoll/iconLarge.png",
+   "iconSmall": "grod/marzannaDoll/iconSmall.png",
+   "timeBetweenFidgets": 0.0,
+   "animationTime": {
+    "walk": 1.0,
+    "attack": 1.0,
+    "idle": 10.0
+   }
+  },
+  "sound": {
+   "wince": "CARTWNCE.wav",
+   "killed": "PHOEKILL.wav"
+  }
+ }
+}

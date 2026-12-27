@@ -1,0 +1,100 @@
+{
+ "basepath": "grod/heroes/map/szeptucha/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "g0_0.png"
+   ]
+  },
+  {
+   "group": 1,
+   "frames": [
+    "g1_0.png"
+   ]
+  },
+  {
+   "group": 2,
+   "frames": [
+    "g2_0.png"
+   ]
+  },
+  {
+   "group": 3,
+   "frames": [
+    "g3_0.png"
+   ]
+  },
+  {
+   "group": 4,
+   "frames": [
+    "g4_0.png"
+   ]
+  },
+  {
+   "group": 5,
+   "frames": [
+    "g5_0.png",
+    "g5_1.png",
+    "g5_2.png",
+    "g5_3.png",
+    "g5_4.png",
+    "g5_5.png",
+    "g5_6.png",
+    "g5_7.png"
+   ]
+  },
+  {
+   "group": 6,
+   "frames": [
+    "g6_0.png",
+    "g6_1.png",
+    "g6_2.png",
+    "g6_3.png",
+    "g6_4.png",
+    "g6_5.png",
+    "g6_6.png",
+    "g6_7.png"
+   ]
+  },
+  {
+   "group": 7,
+   "frames": [
+    "g7_0.png",
+    "g7_1.png",
+    "g7_2.png",
+    "g7_3.png",
+    "g7_4.png",
+    "g7_5.png",
+    "g7_6.png",
+    "g7_7.png"
+   ]
+  },
+  {
+   "group": 8,
+   "frames": [
+    "g8_0.png",
+    "g8_1.png",
+    "g8_2.png",
+    "g8_3.png",
+    "g8_4.png",
+    "g8_5.png",
+    "g8_6.png",
+    "g8_7.png"
+   ]
+  },
+  {
+   "group": 9,
+   "frames": [
+    "g9_0.png",
+    "g9_1.png",
+    "g9_2.png",
+    "g9_3.png",
+    "g9_4.png",
+    "g9_5.png",
+    "g9_6.png",
+    "g9_7.png"
+   ]
+  }
+ ]
+}

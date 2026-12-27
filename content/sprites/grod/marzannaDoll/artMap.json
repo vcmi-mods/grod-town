@@ -1,0 +1,11 @@
+{
+ "basepath": "grod/marzannaDoll/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "art.png"
+   ]
+  }
+ ]
+}

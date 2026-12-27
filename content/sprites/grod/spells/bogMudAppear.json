@@ -1,0 +1,14 @@
+{
+ "basepath": "grod/spells/bogMud/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "bogMud_in0.png",
+    "bogMud_in1.png",
+    "bogMud_in2.png",
+    "bogMud_00.png"
+   ]
+  }
+ ]
+}

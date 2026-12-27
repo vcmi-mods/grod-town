@@ -1,0 +1,61 @@
+{
+ "basepath": "grod/heroes/battle/szeptucha/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "g0_0.png"
+   ]
+  },
+  {
+   "group": 1,
+   "frames": [
+    "g1_0.png",
+    "g1_1.png",
+    "g1_2.png"
+   ]
+  },
+  {
+   "group": 2,
+   "frames": [
+    "g2_0.png",
+    "g2_1.png",
+    "g2_2.png",
+    "g2_3.png",
+    "g2_4.png",
+    "g2_5.png",
+    "g2_6.png",
+    "g2_7.png",
+    "g2_8.png"
+   ]
+  },
+  {
+   "group": 3,
+   "frames": [
+    "g3_0.png",
+    "g3_1.png",
+    "g3_2.png",
+    "g3_3.png",
+    "g3_4.png",
+    "g3_5.png",
+    "g3_6.png",
+    "g3_7.png",
+    "g3_8.png"
+   ]
+  },
+  {
+   "group": 4,
+   "frames": [
+    "g4_0.png",
+    "g4_1.png",
+    "g4_2.png",
+    "g4_3.png",
+    "g4_4.png",
+    "g4_5.png",
+    "g4_6.png",
+    "g4_7.png",
+    "g4_8.png"
+   ]
+  }
+ ]
+}

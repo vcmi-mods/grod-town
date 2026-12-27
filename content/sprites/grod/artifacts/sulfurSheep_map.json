@@ -1,0 +1,11 @@
+{
+ "basepath": "grod/artifacts/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "sulfurSheep_map.png"
+   ]
+  }
+ ]
+}

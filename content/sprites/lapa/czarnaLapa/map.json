@@ -1,0 +1,18 @@
+{
+ "basepath": "lapa/czarnaLapa/map/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "m00.png",
+    "m01.png",
+    "m02.png",
+    "m03.png",
+    "m04.png",
+    "m05.png",
+    "m06.png",
+    "m07.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "marzannaDoll": {
+  "type": [
+   "HERO"
+  ],
+  "class": "SPECIAL",
+  "slot": [
+   "MACH2"
+  ],
+  "value": 1000,
+  "warMachine": "marzannaDoll",
+  "text": {
+   "name": "Marzanna Doll",
+   "description": "{Marzanna Doll}\n\nA straw Marzanna, sold at Marzanna's Pyre. In battle she stands with your army, and while she stands, all enemy units have -1 speed. Takes the Ammo Cart's place.",
+   "event": ""
+  },
+  "graphics": {
+   "image": "grod/marzannaDoll/art.png",
+   "scenarioBonus": "grod/marzannaDoll/art_large.png",
+   "map": "grod/marzannaDoll/artMap.json"
+  }
+ },
+ "raskovnik": {
+  "type": [
+   "HERO"
+  ],
+  "class": "RELIC",
+  "slot": "MISC",
+  "value": 20000,
+  "text": {
+   "name": "Raskovnik",
+   "description": "{Raskovnik}\n\nNo lock, chain or gate can withstand this herb. If either hero wears it during a siege, the castle gate breaks before the first turn.",
+   "event": "An old hedgehog blocks your path and will not move. You wall up its nest with a few stones to see what it does. It hurries off into the dark and comes back with a strange herb in its mouth. Three ringed leaves form the bow of a key, the stalk is red as rust, and golden teeth grow from its black roots. One touch, and the stones roll apart. This is the Raskovnik, the herb no lock can withstand."
+  },
+  "graphics": {
+   "image": "grod/artifacts/raskovnik.png",
+   "scenarioBonus": "grod/artifacts/raskovnik_large.png",
+   "map": "grod/artifacts/raskovnik_map.json"
+  },
+  "bonuses": {
+   "gate": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "subtype": "grod:raskovnik",
+    "val": 0
+   }
+  }
+ },
+ "stribogsNet": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MAJOR",
+  "slot": "MISC",
+  "value": 10000,
+  "text": {
+   "name": "Stribog's Net",
+   "description": "{Stribog's Net}\n\nWhile your hero wears this net, everything with wings hangs in it. Flying enemy creatures have -3 speed.",
+   "event": "On a bare hill an old fisherman throws his net into the empty sky, again and again. You laugh, until he pulls it down with a struggling griffin inside. He tells you it was knotted from the four winds themselves, and that Stribog wants it back. Before you can answer, the wind takes the old man and leaves you the net."
+  },
+  "graphics": {
+   "image": "grod/artifacts/stribogsNet.png",
+   "scenarioBonus": "grod/artifacts/stribogsNet_large.png",
+   "map": "grod/artifacts/stribogsNet_map.json"
+  },
+  "bonuses": {
+   "net": {
+    "type": "STACKS_SPEED",
+    "val": -3,
+    "limiters": [
+     "OPPOSITE_SIDE",
+     {
+      "type": "HAS_ANOTHER_BONUS_LIMITER",
+      "bonusType": "FLYING"
+     }
+    ],
+    "stacking": "stribogsNet",
+    "description": "Stribog's Net: flying creatures have -3 speed",
+    "propagator": "BATTLE_WIDE",
+    "propagationUpdater": "BONUS_OWNER_UPDATER"
+   }
+  }
+ },
+ "mirrorCloak": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MINOR",
+  "slot": "SHOULDERS",
+  "value": 2000,
+  "text": {
+   "name": "Mirror Cloak",
+   "description": "{Mirror Cloak}\n\nWhile your hero wears this cloak, any stone gaze is thrown back. The attacker turns to stone instead of your creatures.",
+   "event": "A ring of stone soldiers stands in the reeds, every one of them frozen in the same look of horror. Only the last one is different. It is a Medusa, and she is staring into the silver cloak on the shoulders of the man before her. He laughs, throws you the cloak and says that he is done with snakes."
+  },
+  "graphics": {
+   "image": "grod/artifacts/mirrorCloak.png",
+   "scenarioBonus": "grod/artifacts/mirrorCloak_large.png",
+   "map": "grod/artifacts/mirrorCloak_map.json"
+  },
+  "bonuses": {
+   "mirror": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "subtype": "grod:mirrorCloak",
+    "val": 0
+   },
+   "safe": {
+    "type": "SPELL_IMMUNITY",
+    "subtype": "spell.stoneGaze"
+   }
+  }
+ },
+ "sulfurSheep": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MINOR",
+  "slot": "MISC",
+  "value": 3000,
+  "text": {
+   "name": "Sulfur Sheep",
+   "description": "{Sulfur Sheep}\n\nAll creatures in your hero's army deal 50% more damage to dragons.",
+   "event": "A cobbler sits by the road and sews up a dead sheep. It smells of sulfur. His grandfather, he says, once fed such a sheep to the dragon under Wawel hill, and the beast drank half the river before it burst. He has made one too many, and lets you have it."
+  },
+  "graphics": {
+   "image": "grod/artifacts/sulfurSheep.png",
+   "scenarioBonus": "grod/artifacts/sulfurSheep_large.png",
+   "map": "grod/artifacts/sulfurSheep_map.json"
+  },
+  "bonuses": {
+   "dragons": {
+    "type": "HATES_TRAIT",
+    "subtype": "DRAGON_NATURE",
+    "val": 50,
+    "description": "Sulfur Sheep: 50% more damage to dragons"
+   }
+  }
+ },
+ "goldenDuck": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MAJOR",
+  "slot": "MISC",
+  "value": 8000,
+  "text": {
+   "name": "Golden Duck",
+   "description": "{Golden Duck}\n\nBrings 800 gold every day.",
+   "event": "Deep in a flooded cellar a golden duck swims in the dark. She speaks. Take my gold, she says, as much as you like, but do not dare to save it or to share it. You promise. She hops onto your saddle, and the first coins fall out of her beak."
+  },
+  "graphics": {
+   "image": "grod/artifacts/goldenDuck.png",
+   "scenarioBonus": "grod/artifacts/goldenDuck_large.png",
+   "map": "grod/artifacts/goldenDuck_map.json"
+  },
+  "bonuses": {
+   "gold": {
+    "type": "GENERATE_RESOURCE",
+    "subtype": "resource.gold",
+    "val": 800
+   }
+  }
+ },
+ "twardowskisBook": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MAJOR",
+  "slot": "MISC",
+  "value": 9000,
+  "text": {
+   "name": "Twardowski's Book",
+   "description": "{Twardowski's Book}\n\nYour hero has +2 Power and +2 Knowledge. The devil keeps your luck, which is always 0, neither good nor bad.",
+   "event": "In a tavern called Rome you find a book with a burned hand on its cover. The innkeeper crosses himself. Its last owner signed a contract with the devil, and now he sits on the moon. You open the book, and something on the other side of the page begins to read you."
+  },
+  "graphics": {
+   "image": "grod/artifacts/twardowskisBook.png",
+   "scenarioBonus": "grod/artifacts/twardowskisBook_large.png",
+   "map": "grod/artifacts/twardowskisBook_map.json"
+  },
+  "bonuses": {
+   "power": {
+    "type": "PRIMARY_SKILL",
+    "subtype": "primarySkill.spellpower",
+    "val": 2,
+    "valueType": "BASE_NUMBER"
+   },
+   "knowledge": {
+    "type": "PRIMARY_SKILL",
+    "subtype": "primarySkill.knowledge",
+    "val": 2,
+    "valueType": "BASE_NUMBER"
+   },
+   "luck": {
+    "type": "NO_LUCK",
+    "description": "The devil keeps your luck"
+   }
+  }
+ },
+ "aspenStake": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MINOR",
+  "slot": "MISC",
+  "value": 2500,
+  "text": {
+   "name": "Aspen Stake",
+   "description": "{Aspen Stake}\n\nEnemy creatures cannot heal themselves in battle. No life drain, no regeneration.",
+   "event": "The gravedigger has not slept for a week. He shows you an open grave, and the stake that he has cut from an aspen tree. By morning the work is done. Take it, he says, there are more of them where you are going."
+  },
+  "graphics": {
+   "image": "grod/artifacts/aspenStake.png",
+   "scenarioBonus": "grod/artifacts/aspenStake_large.png",
+   "map": "grod/artifacts/aspenStake_map.json"
+  },
+  "bonuses": {
+   "drain": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "subtype": "grod:aspenStake",
+    "val": 0,
+    "limiters": [
+     "OPPOSITE_SIDE"
+    ],
+    "propagator": "BATTLE_WIDE",
+    "propagationUpdater": "BONUS_OWNER_UPDATER"
+   },
+   "wounds": {
+    "type": "HP_REGENERATION",
+    "val": 0,
+    "valueType": "AT_MOST",
+    "limiters": [
+     "OPPOSITE_SIDE"
+    ],
+    "description": "Aspen Stake: no life drain and no regeneration",
+    "propagator": "BATTLE_WIDE",
+    "propagationUpdater": "BONUS_OWNER_UPDATER"
+   }
+  }
+ },
+ "handOfGlory": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MAJOR",
+  "slot": "MISC",
+  "value": 8000,
+  "text": {
+   "name": "Hand of Glory",
+   "description": "{Hand of Glory}\n\nAt the start of battle each of the four burning fingers shines on a random enemy stack and puts it to sleep for 1 round. A hit wakes it up. A finger does not light for creatures that are immune, such as the undead, golems and elementals.",
+   "event": "Behind the gallows two thieves are boiling something in a pot. They run when they see you, and leave behind a hanged man's hand, dried and dipped in wax. You light the fingers. Four of them burn, and in the village below the dogs stop barking one by one."
+  },
+  "graphics": {
+   "image": "grod/artifacts/handOfGlory.png",
+   "scenarioBonus": "grod/artifacts/handOfGlory_large.png",
+   "map": "grod/artifacts/handOfGlory_map.json"
+  },
+  "bonuses": {
+   "sleep": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "subtype": "grod:handOfGlory",
+    "val": 0
+   }
+  }
+ },
+ "koscheisNeedle": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MAJOR",
+  "slot": "NECK",
+  "value": 7000,
+  "text": {
+   "name": "Koschei's Needle",
+   "description": "{Koschei's Needle}\n\nOnce per battle, the first of your hero's stacks to be wiped out rises again with a single creature.",
+   "event": "On an island that is on no map stands an oak, and under the oak a chest. In the chest there was a hare, in the hare a duck, in the duck an egg. You have been to a great deal of trouble. In the egg lies a needle, and at its tip sits the death of Koschei the Deathless. Far away, somebody begins to scream."
+  },
+  "graphics": {
+   "image": "grod/artifacts/koscheisNeedle.png",
+   "scenarioBonus": "grod/artifacts/koscheisNeedle_large.png",
+   "map": "grod/artifacts/koscheisNeedle_map.json"
+  },
+  "bonuses": {
+   "needle": {
+    "type": "BATTLE_EVENT_TRIGGER",
+    "subtype": "grod:koscheiNeedle",
+    "val": 0
+   }
+  }
+ },
+ "breadAndSalt": {
+  "type": [
+   "HERO"
+  ],
+  "class": "MINOR",
+  "slot": "MISC",
+  "value": 3000,
+  "text": {
+   "name": "Bread and Salt",
+   "description": "{Bread and Salt}\n\nWandering creatures are far more willing to join your hero, as if his Diplomacy were two levels higher.",
+   "event": "An old woman stands at the last house of the village with a loaf on an embroidered towel and a bowl of salt on top. She does this for every stranger, she says, because a guest in the house is God in the house, and because nobody has ever drawn a sword with his mouth full."
+  },
+  "graphics": {
+   "image": "grod/artifacts/breadAndSalt.png",
+   "scenarioBonus": "grod/artifacts/breadAndSalt_large.png",
+   "map": "grod/artifacts/breadAndSalt_map.json"
+  },
+  "bonuses": {
+   "guest": {
+    "type": "WANDERING_CREATURES_JOIN_BONUS",
+    "val": 2
+   }
+  }
+ }
+}

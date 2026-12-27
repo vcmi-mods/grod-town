@@ -1,0 +1,11 @@
+{
+ "basepath": "grod/mapdw/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "drowned_mill_map.png"
+   ]
+  }
+ ]
+}

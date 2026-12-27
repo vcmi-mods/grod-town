@@ -1,0 +1,162 @@
+{
+ "szlachcic": {
+  "name": "Sworn",
+  "faction": "grod",
+  "affinity": "might",
+  "commander": "kocmeuch",
+  "defaultTavern": 5,
+  "tavern": {
+   "castle": 1,
+   "rampart": 2,
+   "tower": 3,
+   "inferno": 5,
+   "necropolis": 5,
+   "dungeon": 5,
+   "stronghold": 4,
+   "fortress": 6,
+   "conflux": 3,
+   "grod": 6
+  },
+  "primarySkills": {
+   "attack": 2,
+   "defence": 1,
+   "spellpower": 1,
+   "knowledge": 1
+  },
+  "lowLevelChance": {
+   "attack": 45,
+   "defence": 25,
+   "spellpower": 15,
+   "knowledge": 15
+  },
+  "highLevelChance": {
+   "attack": 35,
+   "defence": 25,
+   "spellpower": 20,
+   "knowledge": 20
+  },
+  "secondarySkills": {
+   "pathfinding": 10,
+   "archery": 2,
+   "logistics": 9,
+   "scouting": 7,
+   "diplomacy": 2,
+   "navigation": 3,
+   "leadership": 6,
+   "wisdom": 3,
+   "mysticism": 2,
+   "luck": 6,
+   "ballistics": 4,
+   "eagleEye": 1,
+   "necromancy": 0,
+   "estates": 4,
+   "fireMagic": 1,
+   "airMagic": 2,
+   "waterMagic": 2,
+   "earthMagic": 3,
+   "scholar": 1,
+   "tactics": 8,
+   "artillery": 2,
+   "learning": 4,
+   "offence": 10,
+   "armorer": 6,
+   "intelligence": 1,
+   "sorcery": 1,
+   "resistance": 5,
+   "firstAid": 5
+  },
+  "animation": {
+   "battle": {
+    "male": "grod/heroes/battle/szlachcic.json",
+    "female": "grod/heroes/battle/szlachcic.json"
+   }
+  },
+  "mapObject": {
+   "templates": {
+    "default": {
+     "animation": "grod/heroes/map/szlachcic.json"
+    }
+   }
+  }
+ },
+ "szeptucha": {
+  "name": "Whisperer",
+  "faction": "grod",
+  "affinity": "magic",
+  "commander": "kocmeuch",
+  "defaultTavern": 5,
+  "tavern": {
+   "castle": 1,
+   "rampart": 2,
+   "tower": 3,
+   "inferno": 5,
+   "necropolis": 5,
+   "dungeon": 5,
+   "stronghold": 4,
+   "fortress": 6,
+   "conflux": 3,
+   "grod": 6
+  },
+  "primarySkills": {
+   "attack": 0,
+   "defence": 1,
+   "spellpower": 2,
+   "knowledge": 2
+  },
+  "lowLevelChance": {
+   "attack": 10,
+   "defence": 15,
+   "spellpower": 40,
+   "knowledge": 35
+  },
+  "highLevelChance": {
+   "attack": 20,
+   "defence": 20,
+   "spellpower": 30,
+   "knowledge": 30
+  },
+  "secondarySkills": {
+   "pathfinding": 7,
+   "archery": 1,
+   "logistics": 4,
+   "scouting": 5,
+   "diplomacy": 3,
+   "navigation": 3,
+   "leadership": 1,
+   "wisdom": 10,
+   "mysticism": 8,
+   "luck": 5,
+   "ballistics": 1,
+   "eagleEye": 4,
+   "necromancy": 0,
+   "estates": 3,
+   "fireMagic": 2,
+   "airMagic": 4,
+   "waterMagic": 8,
+   "earthMagic": 9,
+   "scholar": 5,
+   "tactics": 2,
+   "artillery": 1,
+   "learning": 4,
+   "offence": 2,
+   "armorer": 2,
+   "intelligence": 7,
+   "sorcery": 7,
+   "resistance": 2,
+   "firstAid": 9
+  },
+  "animation": {
+   "battle": {
+    "male": "grod/heroes/battle/szeptucha.json",
+    "female": "grod/heroes/battle/szeptucha.json"
+   }
+  },
+  "mapObject": {
+   "templates": {
+    "default": {
+     "animation": "grod/heroes/map/szeptucha.json"
+    }
+   }
+  }
+ }
+}

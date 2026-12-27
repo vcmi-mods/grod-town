@@ -1,0 +1,12 @@
+{
+ "baldMountain": {
+  "name": "Bald Mountain",
+  "graphics": "grod_bald_mountain.png",
+  "isSpecial": true,
+  "impassableHexes": [
+   1,
+   15,
+   93
+  ]
+ }
+}

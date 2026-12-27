@@ -1,0 +1,84 @@
+{
+ "raskovnik": {
+  "implements": "battleEvent",
+  "script": "grod/raskovnik",
+  "patches": [],
+  "priority": 0,
+  "schema": {
+   "properties": {},
+   "additionalProperties": false
+  },
+  "description": ""
+ },
+ "handOfGlory": {
+  "implements": "battleEvent",
+  "script": "grod/handOfGlory",
+  "patches": [],
+  "priority": 10,
+  "schema": {
+   "properties": {},
+   "additionalProperties": false
+  },
+  "description": ""
+ },
+ "mirrorCloak": {
+  "implements": "battleEvent",
+  "script": "grod/mirrorCloak",
+  "patches": [],
+  "priority": 20,
+  "schema": {
+   "properties": {},
+   "additionalProperties": false
+  },
+  "description": ""
+ },
+ "koscheiNeedle": {
+  "implements": "battleEvent",
+  "script": "grod/koscheiNeedle",
+  "patches": [],
+  "priority": 50,
+  "schema": {
+   "properties": {},
+   "additionalProperties": false
+  },
+  "description": ""
+ },
+ "aspenStake": {
+  "implements": "battleEvent",
+  "script": "grod/aspenStake",
+  "patches": [],
+  "priority": 0,
+  "schema": {
+   "properties": {},
+   "additionalProperties": false
+  },
+  "description": ""
+ },
+ "wispLight": {
+  "implements": "battleEvent",
+  "script": "grod/wispLight",
+  "patches": [],
+  "priority": 60,
+  "schema": {
+   "properties": {},
+   "additionalProperties": false
+  },
+  "description": "{Wisp light}\n${val}% chance that a shooter who hits it forgets how to shoot"
+ },
+ "sunstroke": {
+  "implements": "battleEvent",
+  "script": "grod/sunstroke",
+  "patches": [],
+  "priority": 60,
+  "schema": {
+   "properties": {},
+   "additionalProperties": false
+  },
+  "description": "{Sunstroke}\nEach one that is killed burns her killers for ${val} damage"
+ },
+ "core:lifeDrain": {
+  "patches": [
+   "grod/noDrain"
+  ]
+ }
+}

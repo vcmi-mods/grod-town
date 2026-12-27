@@ -1,0 +1,11 @@
+{
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "marketplace_00.png"
+   ]
+  }
+ ]
+}

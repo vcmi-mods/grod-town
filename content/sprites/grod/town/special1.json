@@ -1,0 +1,22 @@
+{
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "special1_00.png",
+    "special1_01.png",
+    "special1_02.png",
+    "special1_03.png",
+    "special1_04.png",
+    "special1_05.png",
+    "special1_06.png",
+    "special1_07.png",
+    "special1_08.png",
+    "special1_09.png",
+    "special1_10.png",
+    "special1_11.png"
+   ]
+  }
+ ]
+}

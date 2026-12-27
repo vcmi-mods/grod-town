@@ -1,0 +1,15 @@
+{
+ "basepath": "grod/babajagahut/bolt/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "bolt_0.png",
+    "bolt_1.png",
+    "bolt_2.png",
+    "bolt_3.png",
+    "bolt_4.png"
+   ]
+  }
+ ]
+}

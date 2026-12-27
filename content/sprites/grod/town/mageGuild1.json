@@ -1,0 +1,22 @@
+{
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "mageGuild1_00.png",
+    "mageGuild1_01.png",
+    "mageGuild1_02.png",
+    "mageGuild1_03.png",
+    "mageGuild1_04.png",
+    "mageGuild1_05.png",
+    "mageGuild1_06.png",
+    "mageGuild1_07.png",
+    "mageGuild1_08.png",
+    "mageGuild1_09.png",
+    "mageGuild1_10.png",
+    "mageGuild1_11.png"
+   ]
+  }
+ ]
+}

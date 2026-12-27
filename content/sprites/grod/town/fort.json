@@ -1,0 +1,22 @@
+{
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "fort_00.png",
+    "fort_01.png",
+    "fort_02.png",
+    "fort_03.png",
+    "fort_04.png",
+    "fort_05.png",
+    "fort_06.png",
+    "fort_07.png",
+    "fort_08.png",
+    "fort_09.png",
+    "fort_10.png",
+    "fort_11.png"
+   ]
+  }
+ ]
+}

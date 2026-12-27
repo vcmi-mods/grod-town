@@ -1,0 +1,18 @@
+{
+ "basepath": "grod/mapdw/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "jaga_00.png",
+    "jaga_01.png",
+    "jaga_02.png",
+    "jaga_03.png",
+    "jaga_04.png",
+    "jaga_05.png",
+    "jaga_06.png",
+    "jaga_07.png"
+   ]
+  }
+ ]
+}

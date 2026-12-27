@@ -1,0 +1,11 @@
+{
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "special3_00.png"
+   ]
+  }
+ ]
+}
