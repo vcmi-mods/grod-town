@@ -1,22 +1,22 @@
 {
- "basepath": "grod/town/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "tavern_00.png",
-    "tavern_01.png",
-    "tavern_02.png",
-    "tavern_03.png",
-    "tavern_04.png",
-    "tavern_05.png",
-    "tavern_06.png",
-    "tavern_07.png",
-    "tavern_08.png",
-    "tavern_09.png",
-    "tavern_10.png",
-    "tavern_11.png"
-   ]
-  }
- ]
+	"basepath" : "grod/town/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"tavern_00.png",
+				"tavern_01.png",
+				"tavern_02.png",
+				"tavern_03.png",
+				"tavern_04.png",
+				"tavern_05.png",
+				"tavern_06.png",
+				"tavern_07.png",
+				"tavern_08.png",
+				"tavern_09.png",
+				"tavern_10.png",
+				"tavern_11.png"
+			]
+		}
+	]
 }

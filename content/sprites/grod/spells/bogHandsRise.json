@@ -1,21 +1,21 @@
 {
- "basepath": "grod/spells/bogHandsRise/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "rise_00.png",
-    "rise_01.png",
-    "rise_02.png",
-    "rise_03.png",
-    "rise_04.png",
-    "rise_05.png",
-    "rise_06.png",
-    "rise_07.png",
-    "rise_08.png",
-    "rise_09.png",
-    "rise_10.png"
-   ]
-  }
- ]
+	"basepath" : "grod/spells/bogHandsRise/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"rise_00.png",
+				"rise_01.png",
+				"rise_02.png",
+				"rise_03.png",
+				"rise_04.png",
+				"rise_05.png",
+				"rise_06.png",
+				"rise_07.png",
+				"rise_08.png",
+				"rise_09.png",
+				"rise_10.png"
+			]
+		}
+	]
 }

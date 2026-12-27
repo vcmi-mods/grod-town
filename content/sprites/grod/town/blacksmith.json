@@ -1,22 +1,22 @@
 {
- "basepath": "grod/town/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "blacksmith_00.png",
-    "blacksmith_01.png",
-    "blacksmith_02.png",
-    "blacksmith_03.png",
-    "blacksmith_04.png",
-    "blacksmith_05.png",
-    "blacksmith_06.png",
-    "blacksmith_07.png",
-    "blacksmith_08.png",
-    "blacksmith_09.png",
-    "blacksmith_10.png",
-    "blacksmith_11.png"
-   ]
-  }
- ]
+	"basepath" : "grod/town/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"blacksmith_00.png",
+				"blacksmith_01.png",
+				"blacksmith_02.png",
+				"blacksmith_03.png",
+				"blacksmith_04.png",
+				"blacksmith_05.png",
+				"blacksmith_06.png",
+				"blacksmith_07.png",
+				"blacksmith_08.png",
+				"blacksmith_09.png",
+				"blacksmith_10.png",
+				"blacksmith_11.png"
+			]
+		}
+	]
 }

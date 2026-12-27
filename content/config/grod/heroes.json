@@ -1,854 +1,854 @@
 {
- "janusz": {
-  "class": "szlachcic",
-  "female": false,
-  "texts": {
-   "name": "Janusz",
-   "biography": "Janusz drank and gambled away his estate. Now he spends other people's money.",
-   "specialty": {
-    "name": "Offense",
-    "description": "Increases the Offense skill bonus by 5% per level.",
-    "tooltip": "{Offense}\n\nIncreases the Offense skill bonus by 5% per level."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/janusz_large.png",
-   "small": "grod/heroes/janusz_small.png",
-   "specialtyLarge": "UN44.def:0:102",
-   "specialtySmall": "UN32.def:0:102"
-  },
-  "skills": [
-   {
-    "skill": "pathfinding",
-    "level": "basic"
-   },
-   {
-    "skill": "offence",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 25
-   },
-   {
-    "creature": "topielec",
-    "min": 4,
-    "max": 7
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   }
-  ],
-  "specialty": {
-   "secondary": "offence"
-  }
- },
- "boguslaw": {
-  "class": "szlachcic",
-  "female": false,
-  "texts": {
-   "name": "Bogdan",
-   "biography": "Bogdan is the lord of a manor at the edge of the bog. Nobody asks what he feeds the Broomlings.",
-   "specialty": {
-    "name": "Broomlings",
-    "description": "Broomlings and Mucklings get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
-    "tooltip": "{Broomlings}\n\nBroomlings and Mucklings get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/boguslaw_large.png",
-   "small": "grod/heroes/boguslaw_small.png",
-   "specialtyLarge": "grod/heroes/boguslaw_spec44.png",
-   "specialtySmall": "grod/heroes/boguslaw_spec32.png"
-  },
-  "skills": [
-   {
-    "skill": "leadership",
-    "level": "basic"
-   },
-   {
-    "skill": "estates",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 20,
-    "max": 30
-   },
-   {
-    "creature": "kocmeuch",
-    "min": 4,
-    "max": 8
-   },
-   {
-    "creature": "topielec",
-    "min": 3,
-    "max": 5
-   }
-  ],
-  "specialty": {
-   "creature": "plameta"
-  }
- },
- "waclaw": {
-  "class": "szlachcic",
-  "female": false,
-  "texts": {
-   "name": "Wenceslas",
-   "biography": "Wenceslas drowned in his own well and climbed out again. The dead of the bog follow him, and he is still thirsty.",
-   "specialty": {
-    "name": "Drowners",
-    "description": "Drowners and Bolotniks get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
-    "tooltip": "{Drowners}\n\nDrowners and Bolotniks get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/waclaw_large.png",
-   "small": "grod/heroes/waclaw_small.png",
-   "specialtyLarge": "grod/heroes/waclaw_spec44.png",
-   "specialtySmall": "grod/heroes/waclaw_spec32.png"
-  },
-  "skills": [
-   {
-    "skill": "armorer",
-    "level": "basic"
-   },
-   {
-    "skill": "pathfinding",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "topielec",
-    "min": 6,
-    "max": 9
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   },
-   {
-    "creature": "topielec",
-    "min": 3,
-    "max": 5
-   }
-  ],
-  "specialty": {
-   "creature": "topielec"
-  }
- },
- "grazyna": {
-  "class": "szlachcic",
-  "female": true,
-  "texts": {
-   "name": "Halka",
-   "biography": "Halka sank into the bog looking for Janusz, her husband. Now she keeps the town's books.",
-   "specialty": {
-    "name": "Gold",
-    "description": "Brings in 350 gold per day.",
-    "tooltip": "{Gold}\n\nBrings in 350 gold per day."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/grazyna_large.png",
-   "small": "grod/heroes/grazyna_small.png",
-   "specialtyLarge": "UN44.def:0:15",
-   "specialtySmall": "UN32.def:0:15"
-  },
-  "skills": [
-   {
-    "skill": "estates",
-    "level": "basic"
-   },
-   {
-    "skill": "resistance",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 25
-   },
-   {
-    "creature": "topielec",
-    "min": 4,
-    "max": 7
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   }
-  ],
-  "specialty": {
-   "bonuses": {
-    "gold": {
-     "type": "GENERATE_RESOURCE",
-     "subtype": "resource.gold",
-     "val": 350
-    }
-   }
-  }
- },
- "twardowski": {
-  "class": "szlachcic",
-  "female": false,
-  "texts": {
-   "name": "Twardowski",
-   "biography": "Twardowski sold his soul to the devil and fled to the moon. The devil is still looking for him.",
-   "specialty": {
-    "name": "Logistics",
-    "description": "Increases the Logistics skill bonus by 5% per level.",
-    "tooltip": "{Logistics}\n\nIncreases the Logistics skill bonus by 5% per level."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/twardowski_large.png",
-   "small": "grod/heroes/twardowski_small.png",
-   "specialtyLarge": "UN44.def:0:85",
-   "specialtySmall": "UN32.def:0:85"
-  },
-  "skills": [
-   {
-    "skill": "logistics",
-    "level": "basic"
-   },
-   {
-    "skill": "wisdom",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 25
-   },
-   {
-    "creature": "topielec",
-    "min": 4,
-    "max": 7
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   }
-  ],
-  "specialty": {
-   "secondary": "logistics"
-  },
-  "spellbook": [
-   "haste"
-  ]
- },
- "skarbnik": {
-  "class": "szlachcic",
-  "female": false,
-  "texts": {
-   "name": "Skarbnik",
-   "biography": "Skarbnik is the old spirit of the mines. He knows every tunnel and every trick with ropes, wheels and timber, and the machines he builds hit harder with every year.",
-   "specialty": {
-    "name": "Ballista",
-    "description": "Attack and defense of the Ballista grow with every level of the hero.",
-    "tooltip": "{Ballista}\n\nAttack and defense of the Ballista grow with every level of the hero."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/skarbnik_large.png",
-   "small": "grod/heroes/skarbnik_small.png",
-   "specialtyLarge": "UN44.def:0:6",
-   "specialtySmall": "UN32.def:0:6"
-  },
-  "skills": [
-   {
-    "skill": "artillery",
-    "level": "basic"
-   },
-   {
-    "skill": "armorer",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "bludnik",
-    "min": 2,
-    "max": 4
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   },
-   {
-    "creature": "topielec",
-    "min": 3,
-    "max": 5
-   }
-  ],
-  "specialty": {
-   "creature": "ballista",
-   "creatureLevel": 5
-  }
- },
- "wilczynski": {
-  "class": "szlachcic",
-  "female": false,
-  "texts": {
-   "name": "Wilk",
-   "biography": "Wilk is a squire who turns into a wolf at full moon. The crawling hands run with him.",
-   "specialty": {
-    "name": "Wapas",
-    "description": "Wapas and Black Wapas get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
-    "tooltip": "{Wapas}\n\nWapas and Black Wapas get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/wilczynski_large.png",
-   "small": "grod/heroes/wilczynski_small.png",
-   "specialtyLarge": "grod/heroes/wilczynski_spec44.png",
-   "specialtySmall": "grod/heroes/wilczynski_spec32.png"
-  },
-  "skills": [
-   {
-    "skill": "offence",
-    "level": "basic"
-   },
-   {
-    "skill": "logistics",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "lapa",
-    "min": 2,
-    "max": 3
-   },
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 20
-   },
-   {
-    "creature": "topielec",
-    "min": 3,
-    "max": 5
-   }
-  ],
-  "specialty": {
-   "creature": "lapa"
-  }
- },
- "kazio": {
-  "class": "szlachcic",
-  "female": false,
-  "texts": {
-   "name": "Kazio",
-   "biography": "Kazio came down with a storm one night and never went back up. Now the storms come to him.",
-   "specialty": {
-    "name": "Kitelings",
-    "description": "Kitelings and Planetniks get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
-    "tooltip": "{Kitelings}\n\nKitelings and Planetniks get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/kazio_large.png",
-   "small": "grod/heroes/kazio_small.png",
-   "specialtyLarge": "grod/heroes/kazio_spec44.png",
-   "specialtySmall": "grod/heroes/kazio_spec32.png"
-  },
-  "skills": [
-   {
-    "skill": "tactics",
-    "level": "basic"
-   },
-   {
-    "skill": "offence",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 25
-   },
-   {
-    "creature": "topielec",
-    "min": 4,
-    "max": 7
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   }
-  ],
-  "specialty": {
-   "creature": "latawiec"
-  },
-  "spellbook": [
-   "lightningBolt"
-  ]
- },
- "jaga": {
-  "class": "szeptucha",
-  "female": true,
-  "texts": {
-   "name": "Jaga",
-   "biography": "Jaga is the old witch of the forest clearing. Her huts walk when she tells them to.",
-   "specialty": {
-    "name": "Kuronogi",
-    "description": "Kuronogi and Kuromory get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
-    "tooltip": "{Kuronogi}\n\nKuronogi and Kuromory get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/jaga_large.png",
-   "small": "grod/heroes/jaga_small.png",
-   "specialtyLarge": "grod/heroes/jaga_spec44.png",
-   "specialtySmall": "grod/heroes/jaga_spec32.png"
-  },
-  "skills": [
-   {
-    "skill": "wisdom",
-    "level": "basic"
-   },
-   {
-    "skill": "earthMagic",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "topielec",
-    "min": 4,
-    "max": 6
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   },
-   {
-    "creature": "bludnik",
-    "min": 2,
-    "max": 4
-   }
-  ],
-  "specialty": {
-   "creature": "walkingHut"
-  },
-  "spellbook": [
-   "stoneSkin"
-  ]
- },
- "dobroslawa": {
-  "class": "szeptucha",
-  "female": true,
-  "texts": {
-   "name": "Dobrawa",
-   "biography": "Dobrawa heals with herbs and whispered prayers. Her hands are very cold.",
-   "specialty": {
-    "name": "First Aid",
-    "description": "Increases the First Aid skill bonus by 5% per level.",
-    "tooltip": "{First Aid}\n\nIncreases the First Aid skill bonus by 5% per level."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/dobroslawa_large.png",
-   "small": "grod/heroes/dobroslawa_small.png",
-   "specialtyLarge": "UN44.def:0:8",
-   "specialtySmall": "UN32.def:0:8"
-  },
-  "skills": [
-   {
-    "skill": "firstAid",
-    "level": "basic"
-   },
-   {
-    "skill": "waterMagic",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 25
-   },
-   {
-    "creature": "topielec",
-    "min": 4,
-    "max": 7
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   }
-  ],
-  "specialty": {
-   "secondary": "firstAid"
-  },
-  "spellbook": [
-   "cure"
-  ]
- },
- "zmora": {
-  "class": "szeptucha",
-  "female": true,
-  "texts": {
-   "name": "Zmora",
-   "biography": "Nobody came when Zmora drowned. Now she comes for them, one at a time, and none of them has the strength to fight back.",
-   "specialty": {
-    "name": "Weakness",
-    "description": "Casts Weakness with increased effect, the more so the lower the level of the target unit.",
-    "tooltip": "{Weakness}\n\nCasts Weakness with increased effect, the more so the lower the level of the target unit."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/zmora_large.png",
-   "small": "grod/heroes/zmora_small.png",
-   "specialtyLarge": "UN44.def:0:59",
-   "specialtySmall": "UN32.def:0:59"
-  },
-  "skills": [
-   {
-    "skill": "wisdom",
-    "level": "basic"
-   },
-   {
-    "skill": "mysticism",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "bludnik",
-    "min": 2,
-    "max": 4
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   },
-   {
-    "creature": "topielec",
-    "min": 3,
-    "max": 5
-   }
-  ],
-  "specialty": {
-   "bonuses": {
-    "weakness": {
-     "type": "SPECIAL_PECULIAR_ENCHANT",
-     "subtype": "spell.weakness",
-     "addInfo": [
-      4,
-      4,
-      6,
-      6,
-      8,
-      8,
-      10
-     ]
-    }
-   }
-  },
-  "spellbook": [
-   "weakness"
-  ]
- },
- "lilka": {
-  "class": "szeptucha",
-  "female": true,
-  "texts": {
-   "name": "Lilka",
-   "biography": "Bogdan drowned Lilka the night before her wedding. The river never left her bones, so she turned to fire, looking to be warm again.",
-   "specialty": {
-    "name": "Misfortune",
-    "description": "Casts Misfortune with increased effect, the more so the lower the level of the target unit.",
-    "tooltip": "{Misfortune}\n\nCasts Misfortune with increased effect, the more so the lower the level of the target unit."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/lilka_large.png",
-   "small": "grod/heroes/lilka_small.png",
-   "specialtyLarge": "SPELLINT.def:0:53",
-   "specialtySmall": "SPELLINT.def:0:53"
-  },
-  "skills": [
-   {
-    "skill": "wisdom",
-    "level": "basic"
-   },
-   {
-    "skill": "fireMagic",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 25
-   },
-   {
-    "creature": "topielec",
-    "min": 4,
-    "max": 7
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   }
-  ],
-  "specialty": {
-   "bonuses": {
-    "misfortune": {
-     "type": "SPECIAL_PECULIAR_ENCHANT",
-     "subtype": "spell.misfortune"
-    }
-   }
-  },
-  "spellbook": [
-   "misfortune"
-  ]
- },
- "jadwiga": {
-  "class": "szeptucha",
-  "female": true,
-  "texts": {
-   "name": "Jadwiga",
-   "biography": "They burned Jadwiga's field at harvest time. Now she walks at noon and leads her sisters of the rye out to burn the fields of her enemies.",
-   "specialty": {
-    "name": "Noonwraiths",
-    "description": "Noonwraiths and Nightwraiths get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
-    "tooltip": "{Noonwraiths}\n\nNoonwraiths and Nightwraiths get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/jadwiga_large.png",
-   "small": "grod/heroes/jadwiga_small.png",
-   "specialtyLarge": "grod/heroes/jadwiga_spec44.png",
-   "specialtySmall": "grod/heroes/jadwiga_spec32.png"
-  },
-  "skills": [
-   {
-    "skill": "wisdom",
-    "level": "basic"
-   },
-   {
-    "skill": "fireMagic",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 20
-   },
-   {
-    "creature": "bludnik",
-    "min": 2,
-    "max": 3
-   },
-   {
-    "creature": "topielec",
-    "min": 3,
-    "max": 5
-   }
-  ],
-  "specialty": {
-   "creature": "poludnica"
-  },
-  "spellbook": [
-   "bloodlust"
-  ]
- },
- "boruta": {
-  "class": "szeptucha",
-  "female": false,
-  "texts": {
-   "name": "Boruta",
-   "biography": "Boruta is a Muckling who found a nobleman's clothes. His title may be fake, but his magic is real.",
-   "specialty": {
-    "name": "Sorcery",
-    "description": "Increases the Sorcery skill bonus by 5% per level.",
-    "tooltip": "{Sorcery}\n\nIncreases the Sorcery skill bonus by 5% per level."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/boruta_large.png",
-   "small": "grod/heroes/boruta_small.png",
-   "specialtyLarge": "UN44.def:0:62",
-   "specialtySmall": "UN32.def:0:62"
-  },
-  "skills": [
-   {
-    "skill": "sorcery",
-    "level": "basic"
-   },
-   {
-    "skill": "intelligence",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "kocmeuch",
-    "min": 10,
-    "max": 15
-   },
-   {
-    "creature": "lapa",
-    "min": 2,
-    "max": 3
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   }
-  ],
-  "specialty": {
-   "secondary": "sorcery"
-  },
-  "spellbook": [
-   "magicArrow"
-  ]
- },
- "mszczuj": {
-  "class": "szeptucha",
-  "female": false,
-  "texts": {
-   "name": "Mieszko",
-   "biography": "Mieszko was a hermit who prayed for strength as the bog swallowed him. Something answered, and the mud became his body.",
-   "specialty": {
-    "name": "Bog Hands",
-    "description": "Casts Bog Hands with increased effect, based on his level compared to the level of the target unit (the bonus is greater when used against lower-level units).",
-    "tooltip": "{Bog Hands}\n\nCasts Bog Hands with increased effect, based on his level compared to the level of the target unit (the bonus is greater when used against lower-level units)."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/mszczuj_large.png",
-   "small": "grod/heroes/mszczuj_small.png",
-   "specialtyLarge": "grod/heroes/mszczuj_spec44.png",
-   "specialtySmall": "grod/heroes/mszczuj_spec32.png"
-  },
-  "skills": [
-   {
-    "skill": "earthMagic",
-    "level": "basic"
-   },
-   {
-    "skill": "resistance",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "topielec",
-    "min": 6,
-    "max": 9
-   },
-   {
-    "creature": "plameta",
-    "min": 10,
-    "max": 15
-   },
-   {
-    "creature": "topielec",
-    "min": 3,
-    "max": 5
-   }
-  ],
-  "specialty": {
-   "bonuses": {
-    "bogHands": {
-     "type": "SPECIAL_SPELL_LEV",
-     "subtype": "spell.bogHandsTrigger",
-     "updater": "TIMES_HERO_LEVEL",
-     "val": 3
-    }
-   }
-  },
-  "spellbook": [
-   "bogHands"
-  ]
- },
- "nocnica": {
-  "class": "szeptucha",
-  "female": true,
-  "texts": {
-   "name": "Nocnica",
-   "biography": "When Jadwiga's field burned, her older sister swore never to sleep again. Now nobody else does either.",
-   "specialty": {
-    "name": "Sorrow",
-    "description": "Casts Sorrow with increased effect, the more so the lower the level of the target unit.",
-    "tooltip": "{Sorrow}\n\nCasts Sorrow with increased effect, the more so the lower the level of the target unit."
-   }
-  },
-  "images": {
-   "large": "grod/heroes/nocnica_large.png",
-   "small": "grod/heroes/nocnica_small.png",
-   "specialtyLarge": "SPELLINT.def:0:51",
-   "specialtySmall": "SPELLINT.def:0:51"
-  },
-  "skills": [
-   {
-    "skill": "wisdom",
-    "level": "basic"
-   },
-   {
-    "skill": "intelligence",
-    "level": "basic"
-   }
-  ],
-  "army": [
-   {
-    "creature": "plameta",
-    "min": 15,
-    "max": 20
-   },
-   {
-    "creature": "bludnik",
-    "min": 2,
-    "max": 3
-   },
-   {
-    "creature": "topielec",
-    "min": 3,
-    "max": 5
-   }
-  ],
-  "specialty": {
-   "bonuses": {
-    "sorrow": {
-     "type": "SPECIAL_PECULIAR_ENCHANT",
-     "subtype": "spell.sorrow"
-    }
-   }
-  },
-  "spellbook": [
-   "sorrow"
-  ]
- }
+	"janusz" : {
+		"class" : "szlachcic",
+		"female" : false,
+		"texts" : {
+			"name" : "Janusz",
+			"biography" : "Janusz drank and gambled away his estate. Now he spends other people's money.",
+			"specialty" : {
+				"name" : "Offense",
+				"description" : "Increases the Offense skill bonus by 5% per level.",
+				"tooltip" : "{Offense}\n\nIncreases the Offense skill bonus by 5% per level."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/janusz_large.png",
+			"small" : "grod/heroes/janusz_small.png",
+			"specialtyLarge" : "UN44.def:0:102",
+			"specialtySmall" : "UN32.def:0:102"
+		},
+		"skills" : [
+			{
+				"skill" : "pathfinding",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "topielec",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			}
+		],
+		"specialty" : {
+			"secondary" : "offence"
+		}
+	},
+	"boguslaw" : {
+		"class" : "szlachcic",
+		"female" : false,
+		"texts" : {
+			"name" : "Bogdan",
+			"biography" : "Bogdan is the lord of a manor at the edge of the bog. Nobody asks what he feeds the Broomlings.",
+			"specialty" : {
+				"name" : "Broomlings",
+				"description" : "Broomlings and Mucklings get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
+				"tooltip" : "{Broomlings}\n\nBroomlings and Mucklings get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/boguslaw_large.png",
+			"small" : "grod/heroes/boguslaw_small.png",
+			"specialtyLarge" : "grod/heroes/boguslaw_spec44.png",
+			"specialtySmall" : "grod/heroes/boguslaw_spec32.png"
+		},
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "estates",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "kocmeuch",
+				"min" : 4,
+				"max" : 8
+			},
+			{
+				"creature" : "topielec",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"creature" : "plameta"
+		}
+	},
+	"waclaw" : {
+		"class" : "szlachcic",
+		"female" : false,
+		"texts" : {
+			"name" : "Wenceslas",
+			"biography" : "Wenceslas drowned in his own well and climbed out again. The dead of the bog follow him, and he is still thirsty.",
+			"specialty" : {
+				"name" : "Drowners",
+				"description" : "Drowners and Bolotniks get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
+				"tooltip" : "{Drowners}\n\nDrowners and Bolotniks get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/waclaw_large.png",
+			"small" : "grod/heroes/waclaw_small.png",
+			"specialtyLarge" : "grod/heroes/waclaw_spec44.png",
+			"specialtySmall" : "grod/heroes/waclaw_spec32.png"
+		},
+		"skills" : [
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			},
+			{
+				"skill" : "pathfinding",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "topielec",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "topielec",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"creature" : "topielec"
+		}
+	},
+	"grazyna" : {
+		"class" : "szlachcic",
+		"female" : true,
+		"texts" : {
+			"name" : "Halka",
+			"biography" : "Halka sank into the bog looking for Janusz, her husband. Now she keeps the town's books.",
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Brings in 350 gold per day.",
+				"tooltip" : "{Gold}\n\nBrings in 350 gold per day."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/grazyna_large.png",
+			"small" : "grod/heroes/grazyna_small.png",
+			"specialtyLarge" : "UN44.def:0:15",
+			"specialtySmall" : "UN32.def:0:15"
+		},
+		"skills" : [
+			{
+				"skill" : "estates",
+				"level" : "basic"
+			},
+			{
+				"skill" : "resistance",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "topielec",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 350
+				}
+			}
+		}
+	},
+	"twardowski" : {
+		"class" : "szlachcic",
+		"female" : false,
+		"texts" : {
+			"name" : "Twardowski",
+			"biography" : "Twardowski sold his soul to the devil and fled to the moon. The devil is still looking for him.",
+			"specialty" : {
+				"name" : "Logistics",
+				"description" : "Increases the Logistics skill bonus by 5% per level.",
+				"tooltip" : "{Logistics}\n\nIncreases the Logistics skill bonus by 5% per level."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/twardowski_large.png",
+			"small" : "grod/heroes/twardowski_small.png",
+			"specialtyLarge" : "UN44.def:0:85",
+			"specialtySmall" : "UN32.def:0:85"
+		},
+		"skills" : [
+			{
+				"skill" : "logistics",
+				"level" : "basic"
+			},
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "topielec",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			}
+		],
+		"specialty" : {
+			"secondary" : "logistics"
+		},
+		"spellbook" : [
+			"haste"
+		]
+	},
+	"skarbnik" : {
+		"class" : "szlachcic",
+		"female" : false,
+		"texts" : {
+			"name" : "Skarbnik",
+			"biography" : "Skarbnik is the old spirit of the mines. He knows every tunnel and every trick with ropes, wheels and timber, and the machines he builds hit harder with every year.",
+			"specialty" : {
+				"name" : "Ballista",
+				"description" : "Attack and defense of the Ballista grow with every level of the hero.",
+				"tooltip" : "{Ballista}\n\nAttack and defense of the Ballista grow with every level of the hero."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/skarbnik_large.png",
+			"small" : "grod/heroes/skarbnik_small.png",
+			"specialtyLarge" : "UN44.def:0:6",
+			"specialtySmall" : "UN32.def:0:6"
+		},
+		"skills" : [
+			{
+				"skill" : "artillery",
+				"level" : "basic"
+			},
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "bludnik",
+				"min" : 2,
+				"max" : 4
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "topielec",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"creature" : "ballista",
+			"creatureLevel" : 5
+		}
+	},
+	"wilczynski" : {
+		"class" : "szlachcic",
+		"female" : false,
+		"texts" : {
+			"name" : "Wilk",
+			"biography" : "Wilk is a squire who turns into a wolf at full moon. The crawling hands run with him.",
+			"specialty" : {
+				"name" : "Wapas",
+				"description" : "Wapas and Black Wapas get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
+				"tooltip" : "{Wapas}\n\nWapas and Black Wapas get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/wilczynski_large.png",
+			"small" : "grod/heroes/wilczynski_small.png",
+			"specialtyLarge" : "grod/heroes/wilczynski_spec44.png",
+			"specialtySmall" : "grod/heroes/wilczynski_spec32.png"
+		},
+		"skills" : [
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			},
+			{
+				"skill" : "logistics",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "lapa",
+				"min" : 2,
+				"max" : 3
+			},
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 20
+			},
+			{
+				"creature" : "topielec",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"creature" : "lapa"
+		}
+	},
+	"kazio" : {
+		"class" : "szlachcic",
+		"female" : false,
+		"texts" : {
+			"name" : "Kazio",
+			"biography" : "Kazio came down with a storm one night and never went back up. Now the storms come to him.",
+			"specialty" : {
+				"name" : "Kitelings",
+				"description" : "Kitelings and Planetniks get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
+				"tooltip" : "{Kitelings}\n\nKitelings and Planetniks get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/kazio_large.png",
+			"small" : "grod/heroes/kazio_small.png",
+			"specialtyLarge" : "grod/heroes/kazio_spec44.png",
+			"specialtySmall" : "grod/heroes/kazio_spec32.png"
+		},
+		"skills" : [
+			{
+				"skill" : "tactics",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "topielec",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			}
+		],
+		"specialty" : {
+			"creature" : "latawiec"
+		},
+		"spellbook" : [
+			"lightningBolt"
+		]
+	},
+	"jaga" : {
+		"class" : "szeptucha",
+		"female" : true,
+		"texts" : {
+			"name" : "Jaga",
+			"biography" : "Jaga is the old witch of the forest clearing. Her huts walk when she tells them to.",
+			"specialty" : {
+				"name" : "Kuronogi",
+				"description" : "Kuronogi and Kuromory get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
+				"tooltip" : "{Kuronogi}\n\nKuronogi and Kuromory get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/jaga_large.png",
+			"small" : "grod/heroes/jaga_small.png",
+			"specialtyLarge" : "grod/heroes/jaga_spec44.png",
+			"specialtySmall" : "grod/heroes/jaga_spec32.png"
+		},
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "earthMagic",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "topielec",
+				"min" : 4,
+				"max" : 6
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "bludnik",
+				"min" : 2,
+				"max" : 4
+			}
+		],
+		"specialty" : {
+			"creature" : "walkingHut"
+		},
+		"spellbook" : [
+			"stoneSkin"
+		]
+	},
+	"dobroslawa" : {
+		"class" : "szeptucha",
+		"female" : true,
+		"texts" : {
+			"name" : "Dobrawa",
+			"biography" : "Dobrawa heals with herbs and whispered prayers. Her hands are very cold.",
+			"specialty" : {
+				"name" : "First Aid",
+				"description" : "Increases the First Aid skill bonus by 5% per level.",
+				"tooltip" : "{First Aid}\n\nIncreases the First Aid skill bonus by 5% per level."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/dobroslawa_large.png",
+			"small" : "grod/heroes/dobroslawa_small.png",
+			"specialtyLarge" : "UN44.def:0:8",
+			"specialtySmall" : "UN32.def:0:8"
+		},
+		"skills" : [
+			{
+				"skill" : "firstAid",
+				"level" : "basic"
+			},
+			{
+				"skill" : "waterMagic",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "topielec",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			}
+		],
+		"specialty" : {
+			"secondary" : "firstAid"
+		},
+		"spellbook" : [
+			"cure"
+		]
+	},
+	"zmora" : {
+		"class" : "szeptucha",
+		"female" : true,
+		"texts" : {
+			"name" : "Zmora",
+			"biography" : "Nobody came when Zmora drowned. Now she comes for them, one at a time, and none of them has the strength to fight back.",
+			"specialty" : {
+				"name" : "Weakness",
+				"description" : "Casts Weakness with increased effect, the more so the lower the level of the target unit.",
+				"tooltip" : "{Weakness}\n\nCasts Weakness with increased effect, the more so the lower the level of the target unit."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/zmora_large.png",
+			"small" : "grod/heroes/zmora_small.png",
+			"specialtyLarge" : "UN44.def:0:59",
+			"specialtySmall" : "UN32.def:0:59"
+		},
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "mysticism",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "bludnik",
+				"min" : 2,
+				"max" : 4
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "topielec",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"weakness" : {
+					"type" : "SPECIAL_PECULIAR_ENCHANT",
+					"subtype" : "spell.weakness",
+					"addInfo" : [
+						4,
+						4,
+						6,
+						6,
+						8,
+						8,
+						10
+					]
+				}
+			}
+		},
+		"spellbook" : [
+			"weakness"
+		]
+	},
+	"lilka" : {
+		"class" : "szeptucha",
+		"female" : true,
+		"texts" : {
+			"name" : "Lilka",
+			"biography" : "Bogdan drowned Lilka the night before her wedding. The river never left her bones, so she turned to fire, looking to be warm again.",
+			"specialty" : {
+				"name" : "Misfortune",
+				"description" : "Casts Misfortune with increased effect, the more so the lower the level of the target unit.",
+				"tooltip" : "{Misfortune}\n\nCasts Misfortune with increased effect, the more so the lower the level of the target unit."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/lilka_large.png",
+			"small" : "grod/heroes/lilka_small.png",
+			"specialtyLarge" : "SPELLINT.def:0:53",
+			"specialtySmall" : "SPELLINT.def:0:53"
+		},
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "fireMagic",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "topielec",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"misfortune" : {
+					"type" : "SPECIAL_PECULIAR_ENCHANT",
+					"subtype" : "spell.misfortune"
+				}
+			}
+		},
+		"spellbook" : [
+			"misfortune"
+		]
+	},
+	"jadwiga" : {
+		"class" : "szeptucha",
+		"female" : true,
+		"texts" : {
+			"name" : "Jadwiga",
+			"biography" : "They burned Jadwiga's field at harvest time. Now she walks at noon and leads her sisters of the rye out to burn the fields of her enemies.",
+			"specialty" : {
+				"name" : "Noonwraiths",
+				"description" : "Noonwraiths and Nightwraiths get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed.",
+				"tooltip" : "{Noonwraiths}\n\nNoonwraiths and Nightwraiths get the creature specialty bonus: more attack and defense as the hero levels up, and +1 speed."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/jadwiga_large.png",
+			"small" : "grod/heroes/jadwiga_small.png",
+			"specialtyLarge" : "grod/heroes/jadwiga_spec44.png",
+			"specialtySmall" : "grod/heroes/jadwiga_spec32.png"
+		},
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "fireMagic",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 20
+			},
+			{
+				"creature" : "bludnik",
+				"min" : 2,
+				"max" : 3
+			},
+			{
+				"creature" : "topielec",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"creature" : "poludnica"
+		},
+		"spellbook" : [
+			"bloodlust"
+		]
+	},
+	"boruta" : {
+		"class" : "szeptucha",
+		"female" : false,
+		"texts" : {
+			"name" : "Boruta",
+			"biography" : "Boruta is a Muckling who found a nobleman's clothes. His title may be fake, but his magic is real.",
+			"specialty" : {
+				"name" : "Sorcery",
+				"description" : "Increases the Sorcery skill bonus by 5% per level.",
+				"tooltip" : "{Sorcery}\n\nIncreases the Sorcery skill bonus by 5% per level."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/boruta_large.png",
+			"small" : "grod/heroes/boruta_small.png",
+			"specialtyLarge" : "UN44.def:0:62",
+			"specialtySmall" : "UN32.def:0:62"
+		},
+		"skills" : [
+			{
+				"skill" : "sorcery",
+				"level" : "basic"
+			},
+			{
+				"skill" : "intelligence",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "kocmeuch",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "lapa",
+				"min" : 2,
+				"max" : 3
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			}
+		],
+		"specialty" : {
+			"secondary" : "sorcery"
+		},
+		"spellbook" : [
+			"magicArrow"
+		]
+	},
+	"mszczuj" : {
+		"class" : "szeptucha",
+		"female" : false,
+		"texts" : {
+			"name" : "Mieszko",
+			"biography" : "Mieszko was a hermit who prayed for strength as the bog swallowed him. Something answered, and the mud became his body.",
+			"specialty" : {
+				"name" : "Bog Hands",
+				"description" : "Casts Bog Hands with increased effect, based on his level compared to the level of the target unit (the bonus is greater when used against lower-level units).",
+				"tooltip" : "{Bog Hands}\n\nCasts Bog Hands with increased effect, based on his level compared to the level of the target unit (the bonus is greater when used against lower-level units)."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/mszczuj_large.png",
+			"small" : "grod/heroes/mszczuj_small.png",
+			"specialtyLarge" : "grod/heroes/mszczuj_spec44.png",
+			"specialtySmall" : "grod/heroes/mszczuj_spec32.png"
+		},
+		"skills" : [
+			{
+				"skill" : "earthMagic",
+				"level" : "basic"
+			},
+			{
+				"skill" : "resistance",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "topielec",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "plameta",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "topielec",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"bogHands" : {
+					"type" : "SPECIAL_SPELL_LEV",
+					"subtype" : "spell.bogHandsTrigger",
+					"updater" : "TIMES_HERO_LEVEL",
+					"val" : 3
+				}
+			}
+		},
+		"spellbook" : [
+			"bogHands"
+		]
+	},
+	"nocnica" : {
+		"class" : "szeptucha",
+		"female" : true,
+		"texts" : {
+			"name" : "Nocnica",
+			"biography" : "When Jadwiga's field burned, her older sister swore never to sleep again. Now nobody else does either.",
+			"specialty" : {
+				"name" : "Sorrow",
+				"description" : "Casts Sorrow with increased effect, the more so the lower the level of the target unit.",
+				"tooltip" : "{Sorrow}\n\nCasts Sorrow with increased effect, the more so the lower the level of the target unit."
+			}
+		},
+		"images" : {
+			"large" : "grod/heroes/nocnica_large.png",
+			"small" : "grod/heroes/nocnica_small.png",
+			"specialtyLarge" : "SPELLINT.def:0:51",
+			"specialtySmall" : "SPELLINT.def:0:51"
+		},
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "intelligence",
+				"level" : "basic"
+			}
+		],
+		"army" : [
+			{
+				"creature" : "plameta",
+				"min" : 15,
+				"max" : 20
+			},
+			{
+				"creature" : "bludnik",
+				"min" : 2,
+				"max" : 3
+			},
+			{
+				"creature" : "topielec",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"sorrow" : {
+					"type" : "SPECIAL_PECULIAR_ENCHANT",
+					"subtype" : "spell.sorrow"
+				}
+			}
+		},
+		"spellbook" : [
+			"sorrow"
+		]
+	}
 }

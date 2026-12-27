@@ -1,22 +1,22 @@
 {
- "basepath": "grod/town/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "cityHall_00.png",
-    "cityHall_01.png",
-    "cityHall_02.png",
-    "cityHall_03.png",
-    "cityHall_04.png",
-    "cityHall_05.png",
-    "cityHall_06.png",
-    "cityHall_07.png",
-    "cityHall_08.png",
-    "cityHall_09.png",
-    "cityHall_10.png",
-    "cityHall_11.png"
-   ]
-  }
- ]
+	"basepath" : "grod/town/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"cityHall_00.png",
+				"cityHall_01.png",
+				"cityHall_02.png",
+				"cityHall_03.png",
+				"cityHall_04.png",
+				"cityHall_05.png",
+				"cityHall_06.png",
+				"cityHall_07.png",
+				"cityHall_08.png",
+				"cityHall_09.png",
+				"cityHall_10.png",
+				"cityHall_11.png"
+			]
+		}
+	]
 }
