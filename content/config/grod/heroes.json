@@ -783,9 +783,8 @@
 		"specialty" : {
 			"bonuses" : {
 				"bogHands" : {
-					"type" : "SPECIAL_SPELL_LEV",
+					"type" : "SPECIAL_SPELL_SCALING",
 					"subtype" : "spell.bogHandsTrigger",
-					"updater" : "TIMES_HERO_LEVEL",
 					"val" : 3
 				}
 			}
