@@ -40,7 +40,7 @@
 		"bonuses" : {
 			"gate" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "grod:raskovnik",
+				"subtype" : "grod-town:raskovnik",
 				"val" : 0
 			}
 		}
@@ -100,7 +100,7 @@
 		"bonuses" : {
 			"mirror" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "grod:mirrorCloak",
+				"subtype" : "grod-town:mirrorCloak",
 				"val" : 0
 			},
 			"safe" : {
@@ -216,7 +216,7 @@
 		"bonuses" : {
 			"drain" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "grod:aspenStake",
+				"subtype" : "grod-town:aspenStake",
 				"val" : 0,
 				"limiters" : [
 					"OPPOSITE_SIDE"
@@ -257,7 +257,7 @@
 		"bonuses" : {
 			"sleep" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "grod:handOfGlory",
+				"subtype" : "grod-town:handOfGlory",
 				"val" : 0
 			}
 		}
@@ -282,7 +282,7 @@
 		"bonuses" : {
 			"needle" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "grod:koscheiNeedle",
+				"subtype" : "grod-town:koscheiNeedle",
 				"val" : 0
 			}
 		}

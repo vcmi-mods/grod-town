@@ -489,7 +489,7 @@
 						]
 					}
 				},
-				"battleground" : "grod:baldMountain"
+				"battleground" : "grod-town:baldMountain"
 			},
 			"grodDrownedMill" : {
 				"name" : "Drowned Mill",

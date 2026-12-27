@@ -307,7 +307,7 @@
 			},
 			"light" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "grod:wispLight",
+				"subtype" : "grod-town:wispLight",
 				"val" : 30
 			}
 		},
@@ -686,7 +686,7 @@
 			},
 			"sunstroke" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "grod:sunstroke",
+				"subtype" : "grod-town:sunstroke",
 				"val" : 15
 			}
 		},
