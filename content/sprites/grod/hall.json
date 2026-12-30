@@ -1,149 +1,149 @@
 {
- "basepath": "grod/hall/",
- "images": [
-  {
-   "frame": 10,
-   "file": "hall_villageHall.png"
-  },
-  {
-   "frame": 11,
-   "file": "hall_townHall.png"
-  },
-  {
-   "frame": 12,
-   "file": "hall_cityHall.png"
-  },
-  {
-   "frame": 13,
-   "file": "hall_capitol.png"
-  },
-  {
-   "frame": 7,
-   "file": "hall_fort.png"
-  },
-  {
-   "frame": 8,
-   "file": "hall_citadel.png"
-  },
-  {
-   "frame": 9,
-   "file": "hall_castle.png"
-  },
-  {
-   "frame": 5,
-   "file": "hall_tavern.png"
-  },
-  {
-   "frame": 16,
-   "file": "hall_blacksmith.png"
-  },
-  {
-   "frame": 14,
-   "file": "hall_marketplace.png"
-  },
-  {
-   "frame": 15,
-   "file": "hall_resourceSilo.png"
-  },
-  {
-   "frame": 0,
-   "file": "hall_mageGuild1.png"
-  },
-  {
-   "frame": 1,
-   "file": "hall_mageGuild2.png"
-  },
-  {
-   "frame": 2,
-   "file": "hall_mageGuild3.png"
-  },
-  {
-   "frame": 6,
-   "file": "hall_shipyard.png"
-  },
-  {
-   "frame": 18,
-   "file": "hall_horde1.png"
-  },
-  {
-   "frame": 19,
-   "file": "hall_horde1Upgr.png"
-  },
-  {
-   "frame": 17,
-   "file": "hall_special1.png"
-  },
-  {
-   "frame": 21,
-   "file": "hall_special2.png"
-  },
-  {
-   "frame": 22,
-   "file": "hall_special3.png"
-  },
-  {
-   "frame": 23,
-   "file": "hall_special4.png"
-  },
-  {
-   "frame": 26,
-   "file": "hall_grail.png"
-  },
-  {
-   "frame": 30,
-   "file": "hall_dwellingLvl1.png"
-  },
-  {
-   "frame": 31,
-   "file": "hall_dwellingLvl2.png"
-  },
-  {
-   "frame": 32,
-   "file": "hall_dwellingLvl3.png"
-  },
-  {
-   "frame": 33,
-   "file": "hall_dwellingLvl4.png"
-  },
-  {
-   "frame": 34,
-   "file": "hall_dwellingLvl5.png"
-  },
-  {
-   "frame": 35,
-   "file": "hall_dwellingLvl6.png"
-  },
-  {
-   "frame": 36,
-   "file": "hall_dwellingLvl7.png"
-  },
-  {
-   "frame": 37,
-   "file": "hall_dwellingUpLvl1.png"
-  },
-  {
-   "frame": 38,
-   "file": "hall_dwellingUpLvl2.png"
-  },
-  {
-   "frame": 39,
-   "file": "hall_dwellingUpLvl3.png"
-  },
-  {
-   "frame": 40,
-   "file": "hall_dwellingUpLvl4.png"
-  },
-  {
-   "frame": 41,
-   "file": "hall_dwellingUpLvl5.png"
-  },
-  {
-   "frame": 42,
-   "file": "hall_dwellingUpLvl6.png"
-  },
-  {
-   "frame": 43,
-   "file": "hall_dwellingUpLvl7.png"
-  }
- ]
+	"basepath" : "grod/hall/",
+	"images" : [
+		{
+			"frame" : 10,
+			"file" : "hall_villageHall.png"
+		},
+		{
+			"frame" : 11,
+			"file" : "hall_townHall.png"
+		},
+		{
+			"frame" : 12,
+			"file" : "hall_cityHall.png"
+		},
+		{
+			"frame" : 13,
+			"file" : "hall_capitol.png"
+		},
+		{
+			"frame" : 7,
+			"file" : "hall_fort.png"
+		},
+		{
+			"frame" : 8,
+			"file" : "hall_citadel.png"
+		},
+		{
+			"frame" : 9,
+			"file" : "hall_castle.png"
+		},
+		{
+			"frame" : 5,
+			"file" : "hall_tavern.png"
+		},
+		{
+			"frame" : 16,
+			"file" : "hall_blacksmith.png"
+		},
+		{
+			"frame" : 14,
+			"file" : "hall_marketplace.png"
+		},
+		{
+			"frame" : 15,
+			"file" : "hall_resourceSilo.png"
+		},
+		{
+			"frame" : 0,
+			"file" : "hall_mageGuild1.png"
+		},
+		{
+			"frame" : 1,
+			"file" : "hall_mageGuild2.png"
+		},
+		{
+			"frame" : 2,
+			"file" : "hall_mageGuild3.png"
+		},
+		{
+			"frame" : 6,
+			"file" : "hall_shipyard.png"
+		},
+		{
+			"frame" : 18,
+			"file" : "hall_horde1.png"
+		},
+		{
+			"frame" : 19,
+			"file" : "hall_horde1Upgr.png"
+		},
+		{
+			"frame" : 17,
+			"file" : "hall_special1.png"
+		},
+		{
+			"frame" : 21,
+			"file" : "hall_special2.png"
+		},
+		{
+			"frame" : 22,
+			"file" : "hall_special3.png"
+		},
+		{
+			"frame" : 23,
+			"file" : "hall_special4.png"
+		},
+		{
+			"frame" : 26,
+			"file" : "hall_grail.png"
+		},
+		{
+			"frame" : 30,
+			"file" : "hall_dwellingLvl1.png"
+		},
+		{
+			"frame" : 31,
+			"file" : "hall_dwellingLvl2.png"
+		},
+		{
+			"frame" : 32,
+			"file" : "hall_dwellingLvl3.png"
+		},
+		{
+			"frame" : 33,
+			"file" : "hall_dwellingLvl4.png"
+		},
+		{
+			"frame" : 34,
+			"file" : "hall_dwellingLvl5.png"
+		},
+		{
+			"frame" : 35,
+			"file" : "hall_dwellingLvl6.png"
+		},
+		{
+			"frame" : 36,
+			"file" : "hall_dwellingLvl7.png"
+		},
+		{
+			"frame" : 37,
+			"file" : "hall_dwellingUpLvl1.png"
+		},
+		{
+			"frame" : 38,
+			"file" : "hall_dwellingUpLvl2.png"
+		},
+		{
+			"frame" : 39,
+			"file" : "hall_dwellingUpLvl3.png"
+		},
+		{
+			"frame" : 40,
+			"file" : "hall_dwellingUpLvl4.png"
+		},
+		{
+			"frame" : 41,
+			"file" : "hall_dwellingUpLvl5.png"
+		},
+		{
+			"frame" : 42,
+			"file" : "hall_dwellingUpLvl6.png"
+		},
+		{
+			"frame" : 43,
+			"file" : "hall_dwellingUpLvl7.png"
+		}
+	]
 }

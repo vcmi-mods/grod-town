@@ -1,21 +1,21 @@
 {
- "basepath": "grod/spells/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "screamingTreeQ_00.png",
-    "screamingTreeQ_01.png",
-    "screamingTreeQ_02.png",
-    "screamingTreeQ_03.png",
-    "screamingTreeQ_04.png",
-    "screamingTreeQ_05.png",
-    "screamingTreeQ_06.png",
-    "screamingTreeQ_07.png",
-    "screamingTreeQ_08.png",
-    "screamingTreeQ_09.png",
-    "screamingTreeQ_10.png"
-   ]
-  }
- ]
+	"basepath" : "grod/spells/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"screamingTreeQ_00.png",
+				"screamingTreeQ_01.png",
+				"screamingTreeQ_02.png",
+				"screamingTreeQ_03.png",
+				"screamingTreeQ_04.png",
+				"screamingTreeQ_05.png",
+				"screamingTreeQ_06.png",
+				"screamingTreeQ_07.png",
+				"screamingTreeQ_08.png",
+				"screamingTreeQ_09.png",
+				"screamingTreeQ_10.png"
+			]
+		}
+	]
 }

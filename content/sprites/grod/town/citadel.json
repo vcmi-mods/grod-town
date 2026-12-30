@@ -1,22 +1,22 @@
 {
- "basepath": "grod/town/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "citadel_00.png",
-    "citadel_01.png",
-    "citadel_02.png",
-    "citadel_03.png",
-    "citadel_04.png",
-    "citadel_05.png",
-    "citadel_06.png",
-    "citadel_07.png",
-    "citadel_08.png",
-    "citadel_09.png",
-    "citadel_10.png",
-    "citadel_11.png"
-   ]
-  }
- ]
+	"basepath" : "grod/town/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"citadel_00.png",
+				"citadel_01.png",
+				"citadel_02.png",
+				"citadel_03.png",
+				"citadel_04.png",
+				"citadel_05.png",
+				"citadel_06.png",
+				"citadel_07.png",
+				"citadel_08.png",
+				"citadel_09.png",
+				"citadel_10.png",
+				"citadel_11.png"
+			]
+		}
+	]
 }

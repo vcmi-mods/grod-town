@@ -1,19 +1,19 @@
 {
- "images": [
-  {
-   "group": 0,
-   "frame": 106,
-   "file": "grod/spells/summonBolotniki_int.png"
-  },
-  {
-   "group": 0,
-   "frame": 107,
-   "file": "grod/spells/summonTopielce_int.png"
-  },
-  {
-   "group": 0,
-   "frame": 109,
-   "file": "grod/spells/bogHands_small.png"
-  }
- ]
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 106,
+			"file" : "grod/spells/summonBolotniki_int.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 107,
+			"file" : "grod/spells/summonTopielce_int.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 109,
+			"file" : "grod/spells/bogHands_small.png"
+		}
+	]
 }

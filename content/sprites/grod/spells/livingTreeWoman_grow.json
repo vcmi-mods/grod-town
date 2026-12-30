@@ -1,39 +1,39 @@
 {
- "basepath": "grod/spells/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "livingTreeWoman_00.png",
-    "livingTreeWoman_01.png",
-    "livingTreeWoman_02.png",
-    "livingTreeWoman_03.png",
-    "livingTreeWoman_04.png",
-    "livingTreeWoman_05.png",
-    "livingTreeWoman_06.png",
-    "livingTreeWoman_07.png",
-    "livingTreeWoman_08.png",
-    "livingTreeWoman_09.png",
-    "livingTreeWoman_10.png",
-    "livingTreeWoman_11.png",
-    "livingTreeWoman_12.png",
-    "livingTreeWoman_13.png",
-    "livingTreeWoman_14.png",
-    "livingTreeWoman_15.png",
-    "livingTreeWoman_16.png",
-    "livingTreeWoman_17.png",
-    "livingTreeWoman_18.png",
-    "livingTreeWoman_19.png",
-    "livingTreeWoman_20.png",
-    "livingTreeWoman_21.png",
-    "livingTreeWoman_22.png",
-    "livingTreeWoman_23.png",
-    "livingTreeWoman_24.png",
-    "livingTreeWoman_25.png",
-    "livingTreeWoman_26.png",
-    "livingTreeWoman_27.png",
-    "livingTreeWoman_28.png"
-   ]
-  }
- ]
+	"basepath" : "grod/spells/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"livingTreeWoman_00.png",
+				"livingTreeWoman_01.png",
+				"livingTreeWoman_02.png",
+				"livingTreeWoman_03.png",
+				"livingTreeWoman_04.png",
+				"livingTreeWoman_05.png",
+				"livingTreeWoman_06.png",
+				"livingTreeWoman_07.png",
+				"livingTreeWoman_08.png",
+				"livingTreeWoman_09.png",
+				"livingTreeWoman_10.png",
+				"livingTreeWoman_11.png",
+				"livingTreeWoman_12.png",
+				"livingTreeWoman_13.png",
+				"livingTreeWoman_14.png",
+				"livingTreeWoman_15.png",
+				"livingTreeWoman_16.png",
+				"livingTreeWoman_17.png",
+				"livingTreeWoman_18.png",
+				"livingTreeWoman_19.png",
+				"livingTreeWoman_20.png",
+				"livingTreeWoman_21.png",
+				"livingTreeWoman_22.png",
+				"livingTreeWoman_23.png",
+				"livingTreeWoman_24.png",
+				"livingTreeWoman_25.png",
+				"livingTreeWoman_26.png",
+				"livingTreeWoman_27.png",
+				"livingTreeWoman_28.png"
+			]
+		}
+	]
 }

@@ -1,916 +1,916 @@
 {
- "core:creatureGeneratorCommon": {
-  "types": {
-   "grodSmokeHut": {
-    "name": "Smoke Hut",
-    "creatures": [
-     [
-      "plameta"
-     ]
-    ],
-    "sounds": {
-     "ambient": [
-      "LOOPFIRE"
-     ],
-     "visit": [
-      "MILITARY"
-     ]
-    },
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/hut.json",
-      "mask": [
-       "VVV",
-       "VBV",
-       "VAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ]
-     }
-    }
-   },
-   "grodDrowningPool": {
-    "name": "Drowning Pool",
-    "creatures": [
-     [
-      "topielec"
-     ]
-    ],
-    "sounds": {
-     "ambient": [
-      "LOOPHYDR"
-     ],
-     "visit": [
-      "MILITARY"
-     ]
-    },
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/pool.json",
-      "mask": [
-       "VVV",
-       "VBV",
-       "VAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ]
-     }
-    }
-   },
-   "grodWanderingWoods": {
-    "name": "Wandering Woods",
-    "creatures": [
-     [
-      "bludnik"
-     ]
-    ],
-    "sounds": {
-     "ambient": [
-      "LOOPUNIC"
-     ],
-     "visit": [
-      "MILITARY"
-     ]
-    },
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/wisps.json",
-      "mask": [
-       "VVV",
-       "VBB",
-       "VAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ]
-     }
-    }
-   },
-   "grodGallows": {
-    "name": "Gallows",
-    "creatures": [
-     [
-      "lapa"
-     ]
-    ],
-    "sounds": {
-     "ambient": [
-      "LOOPDEAD"
-     ],
-     "visit": [
-      "MILITARY"
-     ]
-    },
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/gallows.json",
-      "mask": [
-       "VVV",
-       "VBV",
-       "VAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ]
-     }
-    }
-   },
-   "grodNest": {
-    "name": "Nest",
-    "creatures": [
-     [
-      "latawiec"
-     ]
-    ],
-    "sounds": {
-     "ambient": [
-      "LOOPAIR"
-     ],
-     "visit": [
-      "MILITARY"
-     ]
-    },
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/nest.json",
-      "mask": [
-       "VVV",
-       "VBV",
-       "VAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ]
-     }
-    }
-   },
-   "grodRyeField": {
-    "name": "Rye Field",
-    "creatures": [
-     [
-      "poludnica"
-     ]
-    ],
-    "sounds": {
-     "ambient": [
-      "LOOPMILL"
-     ],
-     "visit": [
-      "MILITARY"
-     ]
-    },
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/rye.json",
-      "mask": [
-       "VVV",
-       "VBV",
-       "VAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ]
-     }
-    }
-   },
-   "grodJagasClearing": {
-    "name": "Jaga's Clearing",
-    "creatures": [
-     [
-      "walkingHut"
-     ]
-    ],
-    "sounds": {
-     "ambient": [
-      "LOOPCAVE"
-     ],
-     "visit": [
-      "MILITARY"
-     ]
-    },
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/jaga.json",
-      "mask": [
-       "VVV",
-       "VBB",
-       "VAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ]
-     }
-    }
-   },
-   "grodLeshyHollow": {
-    "name": "Leshy's Hollow",
-    "creatures": [
-     [
-      "leshy"
-     ]
-    ],
-    "bannedForRandomDwelling": true,
-    "guards": [
-     {
-      "type": "leshy",
-      "amount": 3
-     },
-     {
-      "type": "livingTree",
-      "amount": 4
-     },
-     {
-      "type": "livingTreeBig",
-      "amount": 4
-     }
-    ],
-    "sounds": {
-     "ambient": [
-      "LOOPUNIC"
-     ],
-     "visit": [
-      "TREEDFND"
-     ]
-    },
-    "rmg": {
-     "value": 9000,
-     "rarity": 40,
-     "zoneLimit": 1
-    },
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/leshyHollow.json",
-      "mask": [
-       "VVV",
-       "VBV",
-       "VAV"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ],
-      "allowedTerrains": [
-       "dirt",
-       "sand",
-       "grass",
-       "snow",
-       "swamp",
-       "rough",
-       "subterra"
-      ]
-     }
-    }
-   }
-  }
- },
- "marzannaPyre": {
-  "name": "Marzanna's Pyre",
-  "handler": "configurable",
-  "base": {
-   "sounds": {
-    "ambient": [
-     "LOOPFIRE"
-    ],
-    "visit": [
-     "STORE"
-    ]
-   }
-  },
-  "types": {
-   "object": {
-    "name": "Marzanna's Pyre",
-    "aiValue": 600,
-    "rmg": {
-     "zoneLimit": 1,
-     "value": 1500,
-     "rarity": 150
-    },
-    "description": "A bonfire with a straw Marzanna on top. Heroes burn her to open the roads for a week, and the village women sell new dolls here.",
-    "visitMode": "bonus",
-    "selectMode": "selectPlayer",
-    "canRefuse": true,
-    "onSelectMessage": "The village women have dressed a new Marzanna. Burn her to open the roads ahead, or buy one of their dolls to take into battle?",
-    "onVisitedMessage": "The fire has burned down. Come back when the week is over.",
-    "rewards": [
-     {
-      "message": "You throw the straw Marzanna into the fire and winter burns away with her. Spring opens the roads ahead of you for the rest of the week.",
-      "movePoints": 400,
-      "bonuses": [
-       {
-        "type": "MOVEMENT",
-        "subtype": "heroMovementLand",
-        "val": 400,
-        "valueType": "ADDITIVE_VALUE",
-        "stacking": "stables",
-        "duration": "ONE_WEEK"
-       }
-      ]
-     },
-     {
-      "message": "You buy a Marzanna Doll for 1000 gold. She will stand with your army in battle.",
-      "limiter": {
-       "resources": {
-        "gold": 1000
-       },
-       "noneOf": [
-        {
-         "artifacts": [
-          "marzannaDoll"
-         ]
-        }
-       ]
-      },
-      "resources": {
-       "gold": -1000
-      },
-      "artifacts": [
-       "marzannaDoll"
-      ]
-     }
-    ],
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/marzanna.json",
-      "mask": [
-       "VVV",
-       "VVV",
-       "VAV"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ],
-      "allowedTerrains": [
-       "swamp"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:creatureBank": {
-  "types": {
-   "grodBaldMountain": {
-    "name": "Bald Mountain",
-    "aiValue": 3000,
-    "rmg": {
-     "value": 3000,
-     "rarity": 400,
-     "zoneLimit": 2
-    },
-    "sounds": {
-     "ambient": [
-      "LOOPFIRE"
-     ],
-     "visit": [
-      "ROGUE"
-     ]
-    },
-    "onGuardedMessage": "A ring of old stones stands on the bare hilltop, and a fire burns in the middle of it. Pale women dance around a cauldron. If you go up there, you will be right in their midst, and they will be in yours. Do you wish to climb Bald Mountain?",
-    "onVisitedMessage": "The fire is cold and the cauldron is empty. Whoever danced here will not come back before the next sabbath.",
-    "visitMode": "once",
-    "selectMode": "selectFirst",
-    "guardsLayout": "grodHill",
-    "rewards": [
-     {
-      "message": "The last of the witches falls and the fire dies down. Under the cauldron you find the gifts that people have left on this hill for a hundred years.",
-      "appearChance": {
-       "min": 0,
-       "max": 30
-      },
-      "guards": [
-       {
-        "type": "poludnica",
-        "amount": 3
-       },
-       {
-        "type": "poludnica",
-        "amount": 3
-       },
-       {
-        "type": "poludnica",
-        "amount": 3
-       },
-       {
-        "type": "polnocnica",
-        "amount": 1
-       }
-      ],
-      "resources": {
-       "mercury": 5,
-       "sulfur": 5,
-       "gold": 5000
-      },
-      "artifacts": [
-       {
-        "class": "MINOR"
-       }
-      ]
-     },
-     {
-      "message": "The last of the witches falls and the fire dies down. Under the cauldron you find the gifts that people have left on this hill for a hundred years.",
-      "appearChance": {
-       "min": 30,
-       "max": 60
-      },
-      "guards": [
-       {
-        "type": "poludnica",
-        "amount": 5
-       },
-       {
-        "type": "poludnica",
-        "amount": 5
-       },
-       {
-        "type": "poludnica",
-        "amount": 5
-       },
-       {
-        "type": "polnocnica",
-        "amount": 2
-       }
-      ],
-      "resources": {
-       "mercury": 8,
-       "sulfur": 8,
-       "gold": 10000
-      },
-      "artifacts": [
-       {
-        "class": "MINOR"
-       }
-      ]
-     },
-     {
-      "message": "The last of the witches falls and the fire dies down. Under the cauldron you find the gifts that people have left on this hill for a hundred years.",
-      "appearChance": {
-       "min": 60,
-       "max": 90
-      },
-      "guards": [
-       {
-        "type": "poludnica",
-        "amount": 6
-       },
-       {
-        "type": "poludnica",
-        "amount": 6
-       },
-       {
-        "type": "poludnica",
-        "amount": 6
-       },
-       {
-        "type": "polnocnica",
-        "amount": 4
-       }
-      ],
-      "resources": {
-       "mercury": 10,
-       "sulfur": 10,
-       "gold": 12000
-      },
-      "artifacts": [
-       {
-        "class": "MAJOR"
-       }
-      ]
-     },
-     {
-      "message": "The last of the witches falls and the fire dies down. Under the cauldron you find the gifts that people have left on this hill for a hundred years.",
-      "appearChance": {
-       "min": 90,
-       "max": 100
-      },
-      "guards": [
-       {
-        "type": "polnocnica",
-        "amount": 6
-       },
-       {
-        "type": "polnocnica",
-        "amount": 6
-       },
-       {
-        "type": "polnocnica",
-        "amount": 6
-       },
-       {
-        "type": "polnocnica",
-        "amount": 6
-       }
-      ],
-      "resources": {
-       "mercury": 12,
-       "sulfur": 12,
-       "gold": 15000
-      },
-      "artifacts": [
-       {
-        "class": "MAJOR"
-       }
-      ]
-     }
-    ],
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/lysa_gora_map.json",
-      "mask": [
-       "VVV",
-       "BBB",
-       "BAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+-+",
-       "+++"
-      ],
-      "allowedTerrains": [
-       "swamp"
-      ]
-     }
-    },
-    "battleground": "grod-town:baldMountain"
-   },
-   "grodDrownedMill": {
-    "name": "Drowned Mill",
-    "aiValue": 1500,
-    "rmg": {
-     "value": 1500,
-     "rarity": 400,
-     "zoneLimit": 3
-    },
-    "sounds": {
-     "ambient": [
-      "LOOPMILL"
-     ],
-     "visit": [
-      "ROGUE"
-     ]
-    },
-    "onGuardedMessage": "The wheel of the old mill still turns, although nobody has brought grain here for years. Something moves under the black water around it. Do you wish to go inside?",
-    "onVisitedMessage": "The mill is silent and the water around it is still. There is nothing left to take.",
-    "visitMode": "once",
-    "selectMode": "selectFirst",
-    "guardsLayout": "grodMill",
-    "rewards": [
-     {
-      "message": "The water lets go of its dead. In the miller's cellar you find what he was so afraid to lose.",
-      "appearChance": {
-       "min": 0,
-       "max": 30
-      },
-      "guards": [
-       {
-        "type": "topielec",
-        "amount": 10
-       },
-       {
-        "type": "topielec",
-        "amount": 10
-       },
-       {
-        "type": "topielec",
-        "amount": 10
-       },
-       {
-        "type": "topielec",
-        "amount": 10
-       },
-       {
-        "type": "bolotnik",
-        "amount": 10
-       }
-      ],
-      "resources": {
-       "wood": 10,
-       "gold": 2500
-      }
-     },
-     {
-      "message": "The water lets go of its dead. In the miller's cellar you find what he was so afraid to lose.",
-      "appearChance": {
-       "min": 30,
-       "max": 60
-      },
-      "guards": [
-       {
-        "type": "topielec",
-        "amount": 15
-       },
-       {
-        "type": "topielec",
-        "amount": 15
-       },
-       {
-        "type": "topielec",
-        "amount": 15
-       },
-       {
-        "type": "topielec",
-        "amount": 15
-       },
-       {
-        "type": "bolotnik",
-        "amount": 15
-       }
-      ],
-      "resources": {
-       "wood": 12,
-       "gold": 4000
-      }
-     },
-     {
-      "message": "The water lets go of its dead. In the miller's cellar you find what he was so afraid to lose.",
-      "appearChance": {
-       "min": 60,
-       "max": 90
-      },
-      "guards": [
-       {
-        "type": "topielec",
-        "amount": 20
-       },
-       {
-        "type": "topielec",
-        "amount": 20
-       },
-       {
-        "type": "topielec",
-        "amount": 20
-       },
-       {
-        "type": "topielec",
-        "amount": 20
-       },
-       {
-        "type": "bolotnik",
-        "amount": 20
-       }
-      ],
-      "resources": {
-       "wood": 14,
-       "gems": 4,
-       "gold": 5000
-      }
-     },
-     {
-      "message": "The water lets go of its dead. In the miller's cellar you find what he was so afraid to lose.",
-      "appearChance": {
-       "min": 90,
-       "max": 100
-      },
-      "guards": [
-       {
-        "type": "bolotnik",
-        "amount": 20
-       },
-       {
-        "type": "bolotnik",
-        "amount": 20
-       },
-       {
-        "type": "bolotnik",
-        "amount": 20
-       },
-       {
-        "type": "bolotnik",
-        "amount": 20
-       },
-       {
-        "type": "bolotnik",
-        "amount": 20
-       }
-      ],
-      "resources": {
-       "wood": 16,
-       "gems": 6,
-       "gold": 7000
-      },
-      "creatures": [
-       {
-        "type": "bolotnik",
-        "amount": 5
-       }
-      ]
-     }
-    ],
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/drowned_mill_map.json",
-      "mask": [
-       "VVV",
-       "BBB",
-       "BAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+-+",
-       "+++"
-      ],
-      "allowedTerrains": [
-       "swamp"
-      ]
-     }
-    }
-   },
-   "grodSacredGrove": {
-    "name": "Sacred Grove",
-    "aiValue": 11000,
-    "rmg": {
-     "value": 12000,
-     "rarity": 60,
-     "zoneLimit": 1
-    },
-    "sounds": {
-     "ambient": [
-      "LOOPUNIC"
-     ],
-     "visit": [
-      "TREEDFND"
-     ]
-    },
-    "onGuardedMessage": "Forty men with axes went into this wood once. Nobody came back, and the trees stand closer together now than they did before. Something with antlers is watching you from between them. Do you wish to enter the Sacred Grove?",
-    "onVisitedMessage": "The grove is quiet. The Leshy has given his word, and the old ones keep theirs.",
-    "visitMode": "once",
-    "selectMode": "selectFirst",
-    "guardsLayout": "grodGrove",
-    "rewards": [
-     {
-      "message": "The last tree comes down and the wood goes quiet. The Leshy looks at you for a long time. Then he kneels, and it sounds like a barn falling over.\n\nUnder the roots lie the purses of everyone who ever left the path. Where the oldest tree stood, a fern is in bloom.",
-      "guards": [
-       {
-        "type": "leshy",
-        "amount": 6
-       },
-       {
-        "type": "leshy",
-        "amount": 6
-       },
-       {
-        "type": "leshy",
-        "amount": 6
-       },
-       {
-        "type": "livingTree",
-        "amount": 8
-       },
-       {
-        "type": "livingTreeBig",
-        "amount": 8
-       },
-       {
-        "type": "livingTreeWoman",
-        "amount": 8
-       },
-       {
-        "type": "livingTreeBig",
-        "amount": 8
-       }
-      ],
-      "resources": {
-       "gold": 25000,
-       "wood": 20,
-       "gems": 10
-      },
-      "artifacts": [
-       "fernFlower"
-      ]
-     }
-    ],
-    "templates": {
-     "normal": {
-      "animation": "grod/mapdw/grove.json",
-      "mask": [
-       "VVV",
-       "BBB",
-       "BAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+++",
-       "+++"
-      ],
-      "allowedTerrains": [
-       "dirt",
-       "sand",
-       "grass",
-       "snow",
-       "swamp",
-       "rough",
-       "subterra"
-      ]
-     }
-    }
-   },
-   "grodPopielsTower": {
-    "name": "Popiel's Tower",
-    "aiValue": 1500,
-    "rmg": {
-     "value": 1500,
-     "rarity": 100
-    },
-    "sounds": {
-     "visit": [
-      "ROGUE"
-     ]
-    },
-    "onGuardedMessage": "An old stone tower stands alone in the weeds, and its door is open. King Popiel once locked himself in here, away from his people and from the mice. The door has been gnawed through from below. Do you wish to go inside?",
-    "onVisitedMessage": "The tower is quiet. King Popiel still lies on the floor, but nobody keeps him company any more.",
-    "visitMode": "once",
-    "selectMode": "selectFirst",
-    "guardsLayout": "grodTower",
-    "rewards": [
-     {
-      "message": "The last rats vanish into the cracks. King Popiel lies where they left him, and what he would not share with anybody is yours now.",
-      "appearChance": {
-       "min": 0,
-       "max": 60
-      },
-      "guards": [
-       {
-        "type": "ratKing",
-        "amount": 1
-       }
-      ],
-      "resources": {
-       "gold": 2000
-      },
-      "artifacts": [
-       {
-        "class": "MINOR"
-       }
-      ]
-     },
-     {
-      "message": "The last rats vanish into the cracks. King Popiel lies where they left him, and what he would not share with anybody is yours now.",
-      "appearChance": {
-       "min": 60,
-       "max": 100
-      },
-      "guards": [
-       {
-        "type": "ratKing",
-        "amount": 2
-       }
-      ],
-      "resources": {
-       "gold": 3500
-      },
-      "artifacts": [
-       {
-        "class": "MINOR"
-       }
-      ]
-     }
-    ],
-    "templates": {
-     "normal": {
-      "animation": "ratking/AVXgrrt.def",
-      "mask": [
-       "VVVVV",
-       "VVVVV",
-       "VVVBB",
-       "VVBAB"
-      ],
-      "visitableFrom": [
-       "---",
-       "+-+",
-       "+++"
-      ],
-      "allowedTerrains": [
-       "dirt",
-       "sand",
-       "grass",
-       "snow",
-       "swamp",
-       "rough",
-       "subterra",
-       "lava"
-      ]
-     }
-    },
-    "battleground": "grod-town:popielsTower"
-   }
-  }
- }
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"grodSmokeHut" : {
+				"name" : "Smoke Hut",
+				"creatures" : [
+					[
+						"plameta"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPFIRE"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/hut.json",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"grodDrowningPool" : {
+				"name" : "Drowning Pool",
+				"creatures" : [
+					[
+						"topielec"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPHYDR"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/pool.json",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"grodWanderingWoods" : {
+				"name" : "Wandering Woods",
+				"creatures" : [
+					[
+						"bludnik"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPUNIC"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/wisps.json",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"grodGallows" : {
+				"name" : "Gallows",
+				"creatures" : [
+					[
+						"lapa"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPDEAD"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/gallows.json",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"grodNest" : {
+				"name" : "Nest",
+				"creatures" : [
+					[
+						"latawiec"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPAIR"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/nest.json",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"grodRyeField" : {
+				"name" : "Rye Field",
+				"creatures" : [
+					[
+						"poludnica"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPMILL"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/rye.json",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"grodJagasClearing" : {
+				"name" : "Jaga's Clearing",
+				"creatures" : [
+					[
+						"walkingHut"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPCAVE"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/jaga.json",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"grodLeshyHollow" : {
+				"name" : "Leshy's Hollow",
+				"creatures" : [
+					[
+						"leshy"
+					]
+				],
+				"bannedForRandomDwelling" : true,
+				"guards" : [
+					{
+						"type" : "leshy",
+						"amount" : 3
+					},
+					{
+						"type" : "livingTree",
+						"amount" : 4
+					},
+					{
+						"type" : "livingTreeBig",
+						"amount" : 4
+					}
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPUNIC"
+					],
+					"visit" : [
+						"TREEDFND"
+					]
+				},
+				"rmg" : {
+					"value" : 9000,
+					"rarity" : 40,
+					"zoneLimit" : 1
+				},
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/leshyHollow.json",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAV"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"allowedTerrains" : [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra"
+						]
+					}
+				}
+			}
+		}
+	},
+	"marzannaPyre" : {
+		"name" : "Marzanna's Pyre",
+		"handler" : "configurable",
+		"base" : {
+			"sounds" : {
+				"ambient" : [
+					"LOOPFIRE"
+				],
+				"visit" : [
+					"STORE"
+				]
+			}
+		},
+		"types" : {
+			"object" : {
+				"name" : "Marzanna's Pyre",
+				"aiValue" : 600,
+				"rmg" : {
+					"zoneLimit" : 1,
+					"value" : 1500,
+					"rarity" : 150
+				},
+				"description" : "A bonfire with a straw Marzanna on top. Heroes burn her to open the roads for a week, and the village women sell new dolls here.",
+				"visitMode" : "bonus",
+				"selectMode" : "selectPlayer",
+				"canRefuse" : true,
+				"onSelectMessage" : "The village women have dressed a new Marzanna. Burn her to open the roads ahead, or buy one of their dolls to take into battle?",
+				"onVisitedMessage" : "The fire has burned down. Come back when the week is over.",
+				"rewards" : [
+					{
+						"message" : "You throw the straw Marzanna into the fire and winter burns away with her. Spring opens the roads ahead of you for the rest of the week.",
+						"movePoints" : 400,
+						"bonuses" : [
+							{
+								"type" : "MOVEMENT",
+								"subtype" : "heroMovementLand",
+								"val" : 400,
+								"valueType" : "ADDITIVE_VALUE",
+								"stacking" : "stables",
+								"duration" : "ONE_WEEK"
+							}
+						]
+					},
+					{
+						"message" : "You buy a Marzanna Doll for 1000 gold. She will stand with your army in battle.",
+						"limiter" : {
+							"resources" : {
+								"gold" : 1000
+							},
+							"noneOf" : [
+								{
+									"artifacts" : [
+										"marzannaDoll"
+									]
+								}
+							]
+						},
+						"resources" : {
+							"gold" : -1000
+						},
+						"artifacts" : [
+							"marzannaDoll"
+						]
+					}
+				],
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/marzanna.json",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAV"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"allowedTerrains" : [
+							"swamp"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:creatureBank" : {
+		"types" : {
+			"grodBaldMountain" : {
+				"name" : "Bald Mountain",
+				"aiValue" : 3000,
+				"rmg" : {
+					"value" : 3000,
+					"rarity" : 400,
+					"zoneLimit" : 2
+				},
+				"sounds" : {
+					"ambient" : [
+						"LOOPFIRE"
+					],
+					"visit" : [
+						"ROGUE"
+					]
+				},
+				"onGuardedMessage" : "A ring of old stones stands on the bare hilltop, and a fire burns in the middle of it. Pale women dance around a cauldron. If you go up there, you will be right in their midst, and they will be in yours. Do you wish to climb Bald Mountain?",
+				"onVisitedMessage" : "The fire is cold and the cauldron is empty. Whoever danced here will not come back before the next sabbath.",
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"guardsLayout" : "grodHill",
+				"rewards" : [
+					{
+						"message" : "The last of the witches falls and the fire dies down. Under the cauldron you find the gifts that people have left on this hill for a hundred years.",
+						"appearChance" : {
+							"min" : 0,
+							"max" : 30
+						},
+						"guards" : [
+							{
+								"type" : "poludnica",
+								"amount" : 3
+							},
+							{
+								"type" : "poludnica",
+								"amount" : 3
+							},
+							{
+								"type" : "poludnica",
+								"amount" : 3
+							},
+							{
+								"type" : "polnocnica",
+								"amount" : 1
+							}
+						],
+						"resources" : {
+							"mercury" : 5,
+							"sulfur" : 5,
+							"gold" : 5000
+						},
+						"artifacts" : [
+							{
+								"class" : "MINOR"
+							}
+						]
+					},
+					{
+						"message" : "The last of the witches falls and the fire dies down. Under the cauldron you find the gifts that people have left on this hill for a hundred years.",
+						"appearChance" : {
+							"min" : 30,
+							"max" : 60
+						},
+						"guards" : [
+							{
+								"type" : "poludnica",
+								"amount" : 5
+							},
+							{
+								"type" : "poludnica",
+								"amount" : 5
+							},
+							{
+								"type" : "poludnica",
+								"amount" : 5
+							},
+							{
+								"type" : "polnocnica",
+								"amount" : 2
+							}
+						],
+						"resources" : {
+							"mercury" : 8,
+							"sulfur" : 8,
+							"gold" : 10000
+						},
+						"artifacts" : [
+							{
+								"class" : "MINOR"
+							}
+						]
+					},
+					{
+						"message" : "The last of the witches falls and the fire dies down. Under the cauldron you find the gifts that people have left on this hill for a hundred years.",
+						"appearChance" : {
+							"min" : 60,
+							"max" : 90
+						},
+						"guards" : [
+							{
+								"type" : "poludnica",
+								"amount" : 6
+							},
+							{
+								"type" : "poludnica",
+								"amount" : 6
+							},
+							{
+								"type" : "poludnica",
+								"amount" : 6
+							},
+							{
+								"type" : "polnocnica",
+								"amount" : 4
+							}
+						],
+						"resources" : {
+							"mercury" : 10,
+							"sulfur" : 10,
+							"gold" : 12000
+						},
+						"artifacts" : [
+							{
+								"class" : "MAJOR"
+							}
+						]
+					},
+					{
+						"message" : "The last of the witches falls and the fire dies down. Under the cauldron you find the gifts that people have left on this hill for a hundred years.",
+						"appearChance" : {
+							"min" : 90,
+							"max" : 100
+						},
+						"guards" : [
+							{
+								"type" : "polnocnica",
+								"amount" : 6
+							},
+							{
+								"type" : "polnocnica",
+								"amount" : 6
+							},
+							{
+								"type" : "polnocnica",
+								"amount" : 6
+							},
+							{
+								"type" : "polnocnica",
+								"amount" : 6
+							}
+						],
+						"resources" : {
+							"mercury" : 12,
+							"sulfur" : 12,
+							"gold" : 15000
+						},
+						"artifacts" : [
+							{
+								"class" : "MAJOR"
+							}
+						]
+					}
+				],
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/lysa_gora_map.json",
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"allowedTerrains" : [
+							"swamp"
+						]
+					}
+				},
+				"battleground" : "grod-town:baldMountain"
+			},
+			"grodDrownedMill" : {
+				"name" : "Drowned Mill",
+				"aiValue" : 1500,
+				"rmg" : {
+					"value" : 1500,
+					"rarity" : 400,
+					"zoneLimit" : 3
+				},
+				"sounds" : {
+					"ambient" : [
+						"LOOPMILL"
+					],
+					"visit" : [
+						"ROGUE"
+					]
+				},
+				"onGuardedMessage" : "The wheel of the old mill still turns, although nobody has brought grain here for years. Something moves under the black water around it. Do you wish to go inside?",
+				"onVisitedMessage" : "The mill is silent and the water around it is still. There is nothing left to take.",
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"guardsLayout" : "grodMill",
+				"rewards" : [
+					{
+						"message" : "The water lets go of its dead. In the miller's cellar you find what he was so afraid to lose.",
+						"appearChance" : {
+							"min" : 0,
+							"max" : 30
+						},
+						"guards" : [
+							{
+								"type" : "topielec",
+								"amount" : 10
+							},
+							{
+								"type" : "topielec",
+								"amount" : 10
+							},
+							{
+								"type" : "topielec",
+								"amount" : 10
+							},
+							{
+								"type" : "topielec",
+								"amount" : 10
+							},
+							{
+								"type" : "bolotnik",
+								"amount" : 10
+							}
+						],
+						"resources" : {
+							"wood" : 10,
+							"gold" : 2500
+						}
+					},
+					{
+						"message" : "The water lets go of its dead. In the miller's cellar you find what he was so afraid to lose.",
+						"appearChance" : {
+							"min" : 30,
+							"max" : 60
+						},
+						"guards" : [
+							{
+								"type" : "topielec",
+								"amount" : 15
+							},
+							{
+								"type" : "topielec",
+								"amount" : 15
+							},
+							{
+								"type" : "topielec",
+								"amount" : 15
+							},
+							{
+								"type" : "topielec",
+								"amount" : 15
+							},
+							{
+								"type" : "bolotnik",
+								"amount" : 15
+							}
+						],
+						"resources" : {
+							"wood" : 12,
+							"gold" : 4000
+						}
+					},
+					{
+						"message" : "The water lets go of its dead. In the miller's cellar you find what he was so afraid to lose.",
+						"appearChance" : {
+							"min" : 60,
+							"max" : 90
+						},
+						"guards" : [
+							{
+								"type" : "topielec",
+								"amount" : 20
+							},
+							{
+								"type" : "topielec",
+								"amount" : 20
+							},
+							{
+								"type" : "topielec",
+								"amount" : 20
+							},
+							{
+								"type" : "topielec",
+								"amount" : 20
+							},
+							{
+								"type" : "bolotnik",
+								"amount" : 20
+							}
+						],
+						"resources" : {
+							"wood" : 14,
+							"gems" : 4,
+							"gold" : 5000
+						}
+					},
+					{
+						"message" : "The water lets go of its dead. In the miller's cellar you find what he was so afraid to lose.",
+						"appearChance" : {
+							"min" : 90,
+							"max" : 100
+						},
+						"guards" : [
+							{
+								"type" : "bolotnik",
+								"amount" : 20
+							},
+							{
+								"type" : "bolotnik",
+								"amount" : 20
+							},
+							{
+								"type" : "bolotnik",
+								"amount" : 20
+							},
+							{
+								"type" : "bolotnik",
+								"amount" : 20
+							},
+							{
+								"type" : "bolotnik",
+								"amount" : 20
+							}
+						],
+						"resources" : {
+							"wood" : 16,
+							"gems" : 6,
+							"gold" : 7000
+						},
+						"creatures" : [
+							{
+								"type" : "bolotnik",
+								"amount" : 5
+							}
+						]
+					}
+				],
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/drowned_mill_map.json",
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"allowedTerrains" : [
+							"swamp"
+						]
+					}
+				}
+			},
+			"grodSacredGrove" : {
+				"name" : "Sacred Grove",
+				"aiValue" : 11000,
+				"rmg" : {
+					"value" : 12000,
+					"rarity" : 60,
+					"zoneLimit" : 1
+				},
+				"sounds" : {
+					"ambient" : [
+						"LOOPUNIC"
+					],
+					"visit" : [
+						"TREEDFND"
+					]
+				},
+				"onGuardedMessage" : "Forty men with axes went into this wood once. Nobody came back, and the trees stand closer together now than they did before. Something with antlers is watching you from between them. Do you wish to enter the Sacred Grove?",
+				"onVisitedMessage" : "The grove is quiet. The Leshy has given his word, and the old ones keep theirs.",
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"guardsLayout" : "grodGrove",
+				"rewards" : [
+					{
+						"message" : "The last tree comes down and the wood goes quiet. The Leshy looks at you for a long time. Then he kneels, and it sounds like a barn falling over.\n\nUnder the roots lie the purses of everyone who ever left the path. Where the oldest tree stood, a fern is in bloom.",
+						"guards" : [
+							{
+								"type" : "leshy",
+								"amount" : 6
+							},
+							{
+								"type" : "leshy",
+								"amount" : 6
+							},
+							{
+								"type" : "leshy",
+								"amount" : 6
+							},
+							{
+								"type" : "livingTree",
+								"amount" : 8
+							},
+							{
+								"type" : "livingTreeBig",
+								"amount" : 8
+							},
+							{
+								"type" : "livingTreeWoman",
+								"amount" : 8
+							},
+							{
+								"type" : "livingTreeBig",
+								"amount" : 8
+							}
+						],
+						"resources" : {
+							"gold" : 25000,
+							"wood" : 20,
+							"gems" : 10
+						},
+						"artifacts" : [
+							"fernFlower"
+						]
+					}
+				],
+				"templates" : {
+					"normal" : {
+						"animation" : "grod/mapdw/grove.json",
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"allowedTerrains" : [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra"
+						]
+					}
+				}
+			},
+			"grodPopielsTower" : {
+				"name" : "Popiel's Tower",
+				"aiValue" : 1500,
+				"rmg" : {
+					"value" : 1500,
+					"rarity" : 100
+				},
+				"sounds" : {
+					"visit" : [
+						"ROGUE"
+					]
+				},
+				"onGuardedMessage" : "An old stone tower stands alone in the weeds, and its door is open. King Popiel once locked himself in here, away from his people and from the mice. The door has been gnawed through from below. Do you wish to go inside?",
+				"onVisitedMessage" : "The tower is quiet. King Popiel still lies on the floor, but nobody keeps him company any more.",
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"guardsLayout" : "grodTower",
+				"rewards" : [
+					{
+						"message" : "The last rats vanish into the cracks. King Popiel lies where they left him, and what he would not share with anybody is yours now.",
+						"appearChance" : {
+							"min" : 0,
+							"max" : 60
+						},
+						"guards" : [
+							{
+								"type" : "ratKing",
+								"amount" : 1
+							}
+						],
+						"resources" : {
+							"gold" : 2000
+						},
+						"artifacts" : [
+							{
+								"class" : "MINOR"
+							}
+						]
+					},
+					{
+						"message" : "The last rats vanish into the cracks. King Popiel lies where they left him, and what he would not share with anybody is yours now.",
+						"appearChance" : {
+							"min" : 60,
+							"max" : 100
+						},
+						"guards" : [
+							{
+								"type" : "ratKing",
+								"amount" : 2
+							}
+						],
+						"resources" : {
+							"gold" : 3500
+						},
+						"artifacts" : [
+							{
+								"class" : "MINOR"
+							}
+						]
+					}
+				],
+				"templates" : {
+					"normal" : {
+						"animation" : "ratking/AVXgrrt.def",
+						"mask" : [
+							"VVVVV",
+							"VVVVV",
+							"VVVBB",
+							"VVBAB"
+						],
+						"visitableFrom" : [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"allowedTerrains" : [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra",
+							"lava"
+						]
+					}
+				},
+				"battleground" : "grod-town:popielsTower"
+			}
+		}
+	}
 }

@@ -1,1181 +1,1181 @@
 {
- "bogGrip": {
-  "type": "ability",
-  "targetType": "NO_TARGET",
-  "name": "Bog Grip",
-  "school": {},
-  "level": 0,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {
-   "affect": [
-    {
-     "defName": "C09SPE0",
-     "verticalPosition": "bottom"
-    }
-   ]
-  },
-  "sounds": {
-   "cast": "MUCKMIRE"
-  },
-  "levels": {
-   "base": {
-    "range": "0",
-    "battleEffects": {
-     "binding": {
-      "type": "core:timed",
-      "bonus": {
-       "bindEffect": {
-        "val": 0,
-        "type": "BIND_EFFECT",
-        "duration": "PERMANENT",
-        "addInfo": -1
-       }
-      }
-     }
-    }
-   },
-   "none": {
-    "description": "Binds the target in bog mud: it cannot move while the Drowner is next to it.",
-    "cost": 0,
-    "power": 0
-   },
-   "basic": {
-    "description": "Binds the target in bog mud: it cannot move while the Drowner is next to it.",
-    "cost": 0,
-    "power": 0
-   },
-   "advanced": {
-    "description": "Binds the target in bog mud: it cannot move while the Drowner is next to it.",
-    "cost": 0,
-    "power": 0
-   },
-   "expert": {
-    "description": "Binds the target in bog mud: it cannot move while the Drowner is next to it.",
-    "cost": 0,
-    "power": 0
-   }
-  },
-  "flags": {
-   "nonMagical": true,
-   "indifferent": true
-  },
-  "graphics": {}
- },
- "summonBolotniki": {
-  "type": "ability",
-  "targetType": "NO_TARGET",
-  "name": "Call the Bolotniks",
-  "school": {},
-  "level": 1,
-  "power": 1,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {},
-  "sounds": {
-   "cast": "SUMNELM"
-  },
-  "graphics": {
-   "iconEffect": "grod/spells/summonBolotniki.png"
-  },
-  "levels": {
-   "base": {
-    "description": "The hut calls 2 moss-grown Bolotniks per hut from the mud for this battle. They appear in your top corner.",
-    "power": 1,
-    "cost": 0,
-    "range": "X",
-    "battleEffects": {
-     "summon": {
-      "type": "core:summon",
-      "id": "bolotnik",
-      "permanent": false,
-      "exclusive": false
-     }
-    }
-   },
-   "none": {},
-   "basic": {},
-   "advanced": {},
-   "expert": {}
-  },
-  "flags": {
-   "indifferent": true
-  }
- },
- "summonTopielce": {
-  "type": "ability",
-  "targetType": "NO_TARGET",
-  "name": "Call the Drowners",
-  "school": {},
-  "level": 1,
-  "power": 1,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {},
-  "sounds": {
-   "cast": "SUMNELM"
-  },
-  "graphics": {
-   "iconEffect": "grod/spells/summonTopielce.png"
-  },
-  "levels": {
-   "base": {
-    "description": "The hut calls 2 Drowners per hut from the mud for this battle. They appear in your top corner.",
-    "power": 1,
-    "cost": 0,
-    "range": "X",
-    "battleEffects": {
-     "summon": {
-      "type": "core:summon",
-      "id": "topielec",
-      "permanent": false,
-      "exclusive": false
-     }
-    }
-   },
-   "none": {},
-   "basic": {},
-   "advanced": {},
-   "expert": {}
-  },
-  "flags": {
-   "indifferent": true
-  }
- },
- "bogHandsTrigger": {
-  "targetType": "CREATURE",
-  "type": "combat",
-  "name": "Bog Hands",
-  "school": {
-   "earth": true
-  },
-  "level": 3,
-  "power": 10,
-  "gainChance": {},
-  "defaultGainChance": 0,
-  "animation": {
-   "hit": [
-    {
-     "defName": "grod/spells/bogHandsGrab.json",
-     "verticalPosition": "bottom"
-    }
-   ]
-  },
-  "sounds": {
-   "cast": "ZOMBATTK"
-  },
-  "levels": {
-   "base": {
-    "power": 25,
-    "range": "0",
-    "cost": 0,
-    "description": "Drowned hands burst from the mud and claw at the creature that stepped on them.",
-    "battleEffects": {
-     "directDamage": {
-      "type": "core:damage"
-     }
-    },
-    "targetModifier": {
-     "smart": false
-    }
-   },
-   "none": {
-    "power": 25
-   },
-   "basic": {
-    "power": 25
-   },
-   "advanced": {
-    "power": 50
-   },
-   "expert": {
-    "power": 100
-   }
-  },
-  "flags": {
-   "damage": true,
-   "negative": true,
-   "special": true
-  },
-  "targetCondition": {},
-  "graphics": {
-   "iconImmune": "grod/spells/bogHands_small.png",
-   "iconEffect": "grod/spells/bogHands_small.png"
-  }
- },
- "bogHands": {
-  "targetType": "NO_TARGET",
-  "type": "combat",
-  "name": "Bog Hands",
-  "school": {
-   "earth": true
-  },
-  "level": 3,
-  "power": 10,
-  "defaultGainChance": 1,
-  "gainChance": {
-   "grod": 27
-  },
-  "sounds": {
-   "cast": "MUCKMIRE"
-  },
-  "levels": {
-   "base": {
-    "range": "X",
-    "cost": 18,
-    "power": 10,
-    "description": "Hides 4 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it.",
-    "battleEffects": {
-     "obstacle": {
-      "type": "grod-town:bogHands",
-      "hidden": true,
-      "passable": true,
-      "trap": false,
-      "triggerAbility": "grod-town:bogHandsTrigger",
-      "removeOnTrigger": true,
-      "patchCount": 4,
-      "turnsRemaining": -1,
-      "attacker": {
-       "animation": "grod/spells/bogHandsTrap.json",
-       "appearAnimation": "grod/spells/bogHandsRise.json",
-       "appearSound": "MUCKMIRE"
-      },
-      "defender": {
-       "animation": "grod/spells/bogHandsTrap.json",
-       "appearAnimation": "grod/spells/bogHandsRise.json",
-       "appearSound": "MUCKMIRE"
-      },
-      "hideNative": true
-     }
-    }
-   },
-   "none": {
-    "cost": 18,
-    "power": 10,
-    "description": "Hides 4 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it."
-   },
-   "basic": {
-    "cost": 18,
-    "power": 10,
-    "description": "Hides 4 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it."
-   },
-   "advanced": {
-    "cost": 15,
-    "power": 10,
-    "description": "Hides 6 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it.",
-    "battleEffects": {
-     "obstacle": {
-      "patchCount": 6
-     }
-    }
-   },
-   "expert": {
-    "cost": 15,
-    "power": 10,
-    "description": "Hides 8 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it.",
-    "battleEffects": {
-     "obstacle": {
-      "patchCount": 8
-     }
-    }
-   }
-  },
-  "flags": {
-   "damage": true,
-   "indifferent": true
-  },
-  "targetCondition": {},
-  "graphics": {
-   "iconBook": "grod/spells/bogHands_book.png",
-   "iconScroll": "grod/spells/bogHands_scroll.png",
-   "iconScenarioBonus": "grod/spells/bogHands_bonus.png",
-   "iconEffect": "grod/spells/bogHands_small.png",
-   "iconImmune": "grod/spells/bogHands_small.png"
-  }
- },
- "grodMoat": {
-  "targetType": "NO_TARGET",
-  "type": "ability",
-  "name": "",
-  "school": {},
-  "level": 0,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "levels": {
-   "base": {
-    "description": "",
-    "power": 0,
-    "cost": 0,
-    "range": "X",
-    "targetModifier": {
-     "smart": false
-    },
-    "battleEffects": {
-     "bog": {
-      "type": "core:moat",
-      "hidden": false,
-      "trap": true,
-      "dispellable": false,
-      "removeOnTrigger": false,
-      "moatDamage": 0,
-      "moatHexes": [
-       [
-        9,
-        10,
-        11,
-        26,
-        27,
-        28,
-        42,
-        43,
-        44,
-        59,
-        60,
-        61,
-        75,
-        76,
-        77,
-        109,
-        110,
-        111,
-        127,
-        128,
-        129,
-        144,
-        145,
-        146,
-        162,
-        163,
-        164,
-        179,
-        180,
-        181
-       ]
-      ],
-      "defender": {},
-      "bonus": {
-       "primarySkill": {
-        "val": -3,
-        "type": "PRIMARY_SKILL",
-        "subtype": "primarySkill.defence",
-        "valueType": "ADDITIVE_VALUE"
-       }
-      }
-     },
-     "hands": {
-      "type": "core:moat",
-      "hidden": true,
-      "trap": false,
-      "dispellable": false,
-      "removeOnTrigger": true,
-      "moatDamage": 100,
-      "triggerAbility": "grod-town:bogHandsTrigger",
-      "moatHexes": [
-       [
-        77
-       ],
-       [
-        110
-       ],
-       [
-        111
-       ],
-       [
-        127
-       ],
-       [
-        162
-       ],
-       [
-        163
-       ],
-       [
-        179
-       ],
-       [
-        181
-       ]
-      ],
-      "defender": {
-       "animation": "grod/spells/bogHandsTrap.json",
-       "appearAnimation": "grod/spells/bogHandsRise.json"
-      }
-     }
-    }
-   },
-   "none": {},
-   "basic": {},
-   "advanced": {},
-   "expert": {}
-  },
-  "flags": {
-   "nonMagical": true,
-   "indifferent": true
-  },
-  "targetCondition": {}
- },
- "core:bless": {
-  "gainChance": {
-   "grod": 6
-  }
- },
- "core:bloodlust": {
-  "gainChance": {
-   "grod": 5
-  }
- },
- "core:cure": {
-  "gainChance": {
-   "grod": 6
-  }
- },
- "core:curse": {
-  "gainChance": {
-   "grod": 16
-  }
- },
- "core:dispel": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:haste": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:magicArrow": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:protectFire": {
-  "gainChance": {
-   "grod": 6
-  }
- },
- "core:protectWater": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:shield": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:slow": {
-  "gainChance": {
-   "grod": 14
-  }
- },
- "core:stoneSkin": {
-  "gainChance": {
-   "grod": 12
-  }
- },
- "core:summonBoat": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:viewAir": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:viewEarth": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:blind": {
-  "gainChance": {
-   "grod": 12
-  }
- },
- "core:deathRipple": {
-  "gainChance": {
-   "grod": 25
-  }
- },
- "core:disguise": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:fireWall": {
-  "gainChance": {
-   "grod": 5
-  }
- },
- "core:fortune": {
-  "gainChance": {
-   "grod": 6
-  }
- },
- "core:iceBolt": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:lightningBolt": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:precision": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:protectAir": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:protectEarth": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:quicksand": {
-  "gainChance": {
-   "grod": 14
-  }
- },
- "core:removeObstacle": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:scuttleBoat": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:visions": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:weakness": {
-  "gainChance": {
-   "grod": 16
-  }
- },
- "core:airShield": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:animateDead": {
-  "gainChance": {
-   "grod": 25
-  }
- },
- "core:antiMagic": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:destroyUndead": {
-  "gainChance": {
-   "grod": 3
-  }
- },
- "core:earthquake": {
-  "gainChance": {
-   "grod": 12
-  }
- },
- "core:fireball": {
-  "gainChance": {
-   "grod": 5
-  }
- },
- "core:forgetfulness": {
-  "gainChance": {
-   "grod": 12
-  }
- },
- "core:frostRing": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:hypnotize": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:landMine": {
-  "gainChance": {
-   "grod": 0
-  }
- },
- "core:mirth": {
-  "gainChance": {
-   "grod": 4
-  }
- },
- "core:misfortune": {
-  "gainChance": {
-   "grod": 16
-  }
- },
- "core:teleport": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:berserk": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:chainLightning": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:clone": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:counterstrike": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:fireShield": {
-  "gainChance": {
-   "grod": 5
-  }
- },
- "core:frenzy": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:inferno": {
-  "gainChance": {
-   "grod": 4
-  }
- },
- "core:meteorShower": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:prayer": {
-  "gainChance": {
-   "grod": 6
-  }
- },
- "core:resurrection": {
-  "gainChance": {
-   "grod": 4
-  }
- },
- "core:slayer": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:sorrow": {
-  "gainChance": {
-   "grod": 16
-  }
- },
- "core:townPortal": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:waterWalk": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:armageddon": {
-  "gainChance": {
-   "grod": 4
-  }
- },
- "core:dimensionDoor": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:fly": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:implosion": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:magicMirror": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:sacrifice": {
-  "gainChance": {
-   "grod": 14
-  }
- },
- "bogMud": {
-  "type": "ability",
-  "targetType": "LOCATION",
-  "name": "Bog Mud",
-  "school": {},
-  "level": 1,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "sounds": {
-   "cast": "MUCKMIRE"
-  },
-  "levels": {
-   "base": {
-    "range": "0",
-    "description": "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
-    "cost": 0,
-    "power": 0,
-    "battleEffects": {
-     "obstacle": {
-      "type": "core:obstacle",
-      "hidden": false,
-      "passable": true,
-      "trap": false,
-      "triggerAbility": "grod-town:bogMudTrigger",
-      "turnsRemaining": 2,
-      "attacker": {
-       "shape": [
-        [
-         ""
-        ]
-       ],
-       "range": [
-        [
-         ""
-        ],
-        [
-         "TL"
-        ],
-        [
-         "TR"
-        ],
-        [
-         "R"
-        ],
-        [
-         "BR"
-        ],
-        [
-         "BL"
-        ],
-        [
-         "L"
-        ]
-       ],
-       "animation": "grod/spells/bogMud.json",
-       "appearAnimation": "grod/spells/bogMudAppear.json",
-       "appearSound": "MUCKMIRE"
-      },
-      "defender": {
-       "shape": [
-        [
-         ""
-        ]
-       ],
-       "range": [
-        [
-         ""
-        ],
-        [
-         "TL"
-        ],
-        [
-         "TR"
-        ],
-        [
-         "R"
-        ],
-        [
-         "BR"
-        ],
-        [
-         "BL"
-        ],
-        [
-         "L"
-        ]
-       ],
-       "animation": "grod/spells/bogMud.json",
-       "appearAnimation": "grod/spells/bogMudAppear.json",
-       "appearSound": "MUCKMIRE"
-      }
-     }
-    }
-   },
-   "none": {
-    "description": "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
-    "cost": 0,
-    "power": 0
-   },
-   "basic": {
-    "description": "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
-    "cost": 0,
-    "power": 0
-   },
-   "advanced": {
-    "description": "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
-    "cost": 0,
-    "power": 0
-   },
-   "expert": {
-    "description": "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
-    "cost": 0,
-    "power": 0
-   }
-  },
-  "flags": {
-   "indifferent": true
-  },
-  "targetCondition": {},
-  "graphics": {
-   "iconEffect": "grod/spells/bogMud_icon.png"
-  },
-  "animation": {
-   "projectile": [
-    {
-     "minimumAngle": 0,
-     "defName": "grod/spells/bogMudLump.json"
-    }
-   ],
-   "hit": [
-    {
-     "defName": "grod/spells/bogMudSplat.json",
-     "verticalPosition": "bottom"
-    }
-   ]
-  }
- },
- "bogMudTrigger": {
-  "type": "ability",
-  "targetType": "CREATURE",
-  "name": "Bog Mud",
-  "school": {},
-  "level": 1,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {
-   "affect": [
-    {
-     "defName": "C09SPE0",
-     "verticalPosition": "bottom"
-    }
-   ]
-  },
-  "sounds": {
-   "cast": "MUCKMIRE"
-  },
-  "levels": {
-   "base": {
-    "range": "0",
-    "description": "Bog mud clings to this creature's legs: speed reduced by 25%.",
-    "cost": 0,
-    "power": 0,
-    "targetModifier": {
-     "smart": false
-    },
-    "battleEffects": {
-     "slowed": {
-      "type": "core:timed",
-      "bonus": {
-       "bogMudSlow": {
-        "type": "STACKS_SPEED",
-        "val": -25,
-        "valueType": "PERCENT_TO_ALL",
-        "duration": "N_TURNS",
-        "turns": 2
-       }
-      }
-     }
-    }
-   },
-   "none": {
-    "description": "Bog mud clings to this creature's legs: speed reduced by 25%.",
-    "cost": 0,
-    "power": 0
-   },
-   "basic": {
-    "description": "Bog mud clings to this creature's legs: speed reduced by 25%.",
-    "cost": 0,
-    "power": 0
-   },
-   "advanced": {
-    "description": "Bog mud clings to this creature's legs: speed reduced by 25%.",
-    "cost": 0,
-    "power": 0
-   },
-   "expert": {
-    "description": "Bog mud clings to this creature's legs: speed reduced by 25%.",
-    "cost": 0,
-    "power": 0
-   }
-  },
-  "flags": {
-   "negative": true,
-   "special": true
-  },
-  "targetCondition": {
-   "noneOf": {
-    "bonus.SIEGE_WEAPON": "absolute"
-   }
-  },
-  "graphics": {
-   "iconEffect": "grod/spells/bogMud_icon.png",
-   "iconImmune": "grod/spells/bogMud_icon.png"
-  }
- },
- "fleshTreeA": {
-  "type": "ability",
-  "targetType": "NO_TARGET",
-  "name": "Flesh to Wood",
-  "school": {},
-  "level": 0,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {},
-  "sounds": {},
-  "graphics": {},
-  "flags": {
-   "indifferent": true,
-   "nonMagical": true
-  },
-  "levels": {
-   "base": {
-    "range": "0",
-    "cost": 0,
-    "power": 0
-   },
-   "none": {
-    "description": "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
-    "cost": 0,
-    "power": 0
-   },
-   "basic": {
-    "description": "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
-    "cost": 0,
-    "power": 0
-   },
-   "advanced": {
-    "description": "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
-    "cost": 0,
-    "power": 0
-   },
-   "expert": {
-    "description": "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
-    "cost": 0,
-    "power": 0
-   }
-  }
- },
- "fleshTreeB": {
-  "type": "ability",
-  "targetType": "NO_TARGET",
-  "name": "Flesh to Wood",
-  "school": {},
-  "level": 0,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {},
-  "sounds": {},
-  "graphics": {},
-  "flags": {
-   "indifferent": true,
-   "nonMagical": true
-  },
-  "levels": {
-   "base": {
-    "range": "0",
-    "cost": 0,
-    "power": 0
-   },
-   "none": {
-    "description": "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
-    "cost": 0,
-    "power": 0
-   },
-   "basic": {
-    "description": "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
-    "cost": 0,
-    "power": 0
-   },
-   "advanced": {
-    "description": "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
-    "cost": 0,
-    "power": 0
-   },
-   "expert": {
-    "description": "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
-    "cost": 0,
-    "power": 0
-   }
-  }
- },
- "forestTree": {
-  "type": "ability",
-  "targetType": "NO_TARGET",
-  "name": "Living Trees",
-  "school": {},
-  "level": 0,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {},
-  "sounds": {},
-  "graphics": {},
-  "flags": {
-   "indifferent": true,
-   "nonMagical": true
-  },
-  "levels": {
-   "base": {
-    "range": "0",
-    "cost": 0,
-    "power": 0
-   },
-   "none": {
-    "description": "The forest takes the fallen. A new tree stands where they died.",
-    "cost": 0,
-    "power": 0
-   },
-   "basic": {
-    "description": "The forest takes the fallen. A new tree stands where they died.",
-    "cost": 0,
-    "power": 0
-   },
-   "advanced": {
-    "description": "The forest takes the fallen. A new tree stands where they died.",
-    "cost": 0,
-    "power": 0
-   },
-   "expert": {
-    "description": "The forest takes the fallen. A new tree stands where they died.",
-    "cost": 0,
-    "power": 0
-   }
-  }
- },
- "core:disruptingRay": {
-  "gainChance": {
-   "grod": 10
-  }
- },
- "core:forceField": {
-  "gainChance": {
-   "grod": 8
-  }
- },
- "ratWordsA": {
-  "type": "ability",
-  "targetType": "NO_TARGET",
-  "name": "Rat King",
-  "school": {},
-  "level": 0,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {},
-  "sounds": {},
-  "graphics": {},
-  "flags": {
-   "indifferent": true,
-   "nonMagical": true
-  },
-  "levels": {
-   "base": {
-    "range": "0",
-    "cost": 0,
-    "power": 0
-   },
-   "none": {
-    "description": "The Rat King is torn in half. Both halves get up.",
-    "cost": 0,
-    "power": 0
-   },
-   "basic": {
-    "description": "The Rat King comes apart. Two get up.",
-    "cost": 0,
-    "power": 0
-   },
-   "advanced": {
-    "description": "The Rat Kings scatter and gather again in two packs.",
-    "cost": 0,
-    "power": 0
-   },
-   "expert": {
-    "description": "The Rat Kings crawl into one another.",
-    "cost": 0,
-    "power": 0
-   }
-  }
- },
- "ratWordsB": {
-  "type": "ability",
-  "targetType": "NO_TARGET",
-  "name": "Rat King",
-  "school": {},
-  "level": 0,
-  "power": 0,
-  "defaultGainChance": 0,
-  "gainChance": {},
-  "animation": {},
-  "sounds": {},
-  "graphics": {},
-  "flags": {
-   "indifferent": true,
-   "nonMagical": true
-  },
-  "levels": {
-   "base": {
-    "range": "0",
-    "cost": 0,
-    "power": 0
-   },
-   "none": {
-    "description": "Some of the rats get away and climb into the others.",
-    "cost": 0,
-    "power": 0
-   },
-   "basic": {
-    "description": "Some of the rats get away and climb into the others.",
-    "cost": 0,
-    "power": 0
-   },
-   "advanced": {
-    "description": "Some of the rats get away and climb into the others.",
-    "cost": 0,
-    "power": 0
-   },
-   "expert": {
-    "description": "Some of the rats get away and climb into the others.",
-    "cost": 0,
-    "power": 0
-   }
-  }
- }
+	"bogGrip" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Bog Grip",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"affect" : [
+				{
+					"defName" : "C09SPE0",
+					"verticalPosition" : "bottom"
+				}
+			]
+		},
+		"sounds" : {
+			"cast" : "MUCKMIRE"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"battleEffects" : {
+					"binding" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"bindEffect" : {
+								"val" : 0,
+								"type" : "BIND_EFFECT",
+								"duration" : "PERMANENT",
+								"addInfo" : -1
+							}
+						}
+					}
+				}
+			},
+			"none" : {
+				"description" : "Binds the target in bog mud: it cannot move while the Drowner is next to it.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"basic" : {
+				"description" : "Binds the target in bog mud: it cannot move while the Drowner is next to it.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"advanced" : {
+				"description" : "Binds the target in bog mud: it cannot move while the Drowner is next to it.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"expert" : {
+				"description" : "Binds the target in bog mud: it cannot move while the Drowner is next to it.",
+				"cost" : 0,
+				"power" : 0
+			}
+		},
+		"flags" : {
+			"nonMagical" : true,
+			"indifferent" : true
+		},
+		"graphics" : {}
+	},
+	"summonBolotniki" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Call the Bolotniks",
+		"school" : {},
+		"level" : 1,
+		"power" : 1,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "SUMNELM"
+		},
+		"graphics" : {
+			"iconEffect" : "grod/spells/summonBolotniki.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "The hut calls 2 moss-grown Bolotniks per hut from the mud for this battle. They appear in your top corner.",
+				"power" : 1,
+				"cost" : 0,
+				"range" : "X",
+				"battleEffects" : {
+					"summon" : {
+						"type" : "core:summon",
+						"id" : "bolotnik",
+						"permanent" : false,
+						"exclusive" : false
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"indifferent" : true
+		}
+	},
+	"summonTopielce" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Call the Drowners",
+		"school" : {},
+		"level" : 1,
+		"power" : 1,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "SUMNELM"
+		},
+		"graphics" : {
+			"iconEffect" : "grod/spells/summonTopielce.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "The hut calls 2 Drowners per hut from the mud for this battle. They appear in your top corner.",
+				"power" : 1,
+				"cost" : 0,
+				"range" : "X",
+				"battleEffects" : {
+					"summon" : {
+						"type" : "core:summon",
+						"id" : "topielec",
+						"permanent" : false,
+						"exclusive" : false
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"indifferent" : true
+		}
+	},
+	"bogHandsTrigger" : {
+		"targetType" : "CREATURE",
+		"type" : "combat",
+		"name" : "Bog Hands",
+		"school" : {
+			"earth" : true
+		},
+		"level" : 3,
+		"power" : 10,
+		"gainChance" : {},
+		"defaultGainChance" : 0,
+		"animation" : {
+			"hit" : [
+				{
+					"defName" : "grod/spells/bogHandsGrab.json",
+					"verticalPosition" : "bottom"
+				}
+			]
+		},
+		"sounds" : {
+			"cast" : "ZOMBATTK"
+		},
+		"levels" : {
+			"base" : {
+				"power" : 25,
+				"range" : "0",
+				"cost" : 0,
+				"description" : "Drowned hands burst from the mud and claw at the creature that stepped on them.",
+				"battleEffects" : {
+					"directDamage" : {
+						"type" : "core:damage"
+					}
+				},
+				"targetModifier" : {
+					"smart" : false
+				}
+			},
+			"none" : {
+				"power" : 25
+			},
+			"basic" : {
+				"power" : 25
+			},
+			"advanced" : {
+				"power" : 50
+			},
+			"expert" : {
+				"power" : 100
+			}
+		},
+		"flags" : {
+			"damage" : true,
+			"negative" : true,
+			"special" : true
+		},
+		"targetCondition" : {},
+		"graphics" : {
+			"iconImmune" : "grod/spells/bogHands_small.png",
+			"iconEffect" : "grod/spells/bogHands_small.png"
+		}
+	},
+	"bogHands" : {
+		"targetType" : "NO_TARGET",
+		"type" : "combat",
+		"name" : "Bog Hands",
+		"school" : {
+			"earth" : true
+		},
+		"level" : 3,
+		"power" : 10,
+		"defaultGainChance" : 1,
+		"gainChance" : {
+			"grod" : 27
+		},
+		"sounds" : {
+			"cast" : "MUCKMIRE"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "X",
+				"cost" : 18,
+				"power" : 10,
+				"description" : "Hides 4 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it.",
+				"battleEffects" : {
+					"obstacle" : {
+						"type" : "grod-town:bogHands",
+						"hidden" : true,
+						"passable" : true,
+						"trap" : false,
+						"triggerAbility" : "grod-town:bogHandsTrigger",
+						"removeOnTrigger" : true,
+						"patchCount" : 4,
+						"turnsRemaining" : -1,
+						"attacker" : {
+							"animation" : "grod/spells/bogHandsTrap.json",
+							"appearAnimation" : "grod/spells/bogHandsRise.json",
+							"appearSound" : "MUCKMIRE"
+						},
+						"defender" : {
+							"animation" : "grod/spells/bogHandsTrap.json",
+							"appearAnimation" : "grod/spells/bogHandsRise.json",
+							"appearSound" : "MUCKMIRE"
+						},
+						"hideNative" : true
+					}
+				}
+			},
+			"none" : {
+				"cost" : 18,
+				"power" : 10,
+				"description" : "Hides 4 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it."
+			},
+			"basic" : {
+				"cost" : 18,
+				"power" : 10,
+				"description" : "Hides 4 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it."
+			},
+			"advanced" : {
+				"cost" : 15,
+				"power" : 10,
+				"description" : "Hides 6 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it.",
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 6
+					}
+				}
+			},
+			"expert" : {
+				"cost" : 15,
+				"power" : 10,
+				"description" : "Hides 8 drowned hands in the mud of random hexes. They stay hidden from the enemy until something steps on them, then grab and claw it.",
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 8
+					}
+				}
+			}
+		},
+		"flags" : {
+			"damage" : true,
+			"indifferent" : true
+		},
+		"targetCondition" : {},
+		"graphics" : {
+			"iconBook" : "grod/spells/bogHands_book.png",
+			"iconScroll" : "grod/spells/bogHands_scroll.png",
+			"iconScenarioBonus" : "grod/spells/bogHands_bonus.png",
+			"iconEffect" : "grod/spells/bogHands_small.png",
+			"iconImmune" : "grod/spells/bogHands_small.png"
+		}
+	},
+	"grodMoat" : {
+		"targetType" : "NO_TARGET",
+		"type" : "ability",
+		"name" : "",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"levels" : {
+			"base" : {
+				"description" : "",
+				"power" : 0,
+				"cost" : 0,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : false
+				},
+				"battleEffects" : {
+					"bog" : {
+						"type" : "core:moat",
+						"hidden" : false,
+						"trap" : true,
+						"dispellable" : false,
+						"removeOnTrigger" : false,
+						"moatDamage" : 0,
+						"moatHexes" : [
+							[
+								9,
+								10,
+								11,
+								26,
+								27,
+								28,
+								42,
+								43,
+								44,
+								59,
+								60,
+								61,
+								75,
+								76,
+								77,
+								109,
+								110,
+								111,
+								127,
+								128,
+								129,
+								144,
+								145,
+								146,
+								162,
+								163,
+								164,
+								179,
+								180,
+								181
+							]
+						],
+						"defender" : {},
+						"bonus" : {
+							"primarySkill" : {
+								"val" : -3,
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.defence",
+								"valueType" : "ADDITIVE_VALUE"
+							}
+						}
+					},
+					"hands" : {
+						"type" : "core:moat",
+						"hidden" : true,
+						"trap" : false,
+						"dispellable" : false,
+						"removeOnTrigger" : true,
+						"moatDamage" : 100,
+						"triggerAbility" : "grod-town:bogHandsTrigger",
+						"moatHexes" : [
+							[
+								77
+							],
+							[
+								110
+							],
+							[
+								111
+							],
+							[
+								127
+							],
+							[
+								162
+							],
+							[
+								163
+							],
+							[
+								179
+							],
+							[
+								181
+							]
+						],
+						"defender" : {
+							"animation" : "grod/spells/bogHandsTrap.json",
+							"appearAnimation" : "grod/spells/bogHandsRise.json"
+						}
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"nonMagical" : true,
+			"indifferent" : true
+		},
+		"targetCondition" : {}
+	},
+	"core:bless" : {
+		"gainChance" : {
+			"grod" : 6
+		}
+	},
+	"core:bloodlust" : {
+		"gainChance" : {
+			"grod" : 5
+		}
+	},
+	"core:cure" : {
+		"gainChance" : {
+			"grod" : 6
+		}
+	},
+	"core:curse" : {
+		"gainChance" : {
+			"grod" : 16
+		}
+	},
+	"core:dispel" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:haste" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:magicArrow" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:protectFire" : {
+		"gainChance" : {
+			"grod" : 6
+		}
+	},
+	"core:protectWater" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:shield" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:slow" : {
+		"gainChance" : {
+			"grod" : 14
+		}
+	},
+	"core:stoneSkin" : {
+		"gainChance" : {
+			"grod" : 12
+		}
+	},
+	"core:summonBoat" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:viewAir" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:viewEarth" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:blind" : {
+		"gainChance" : {
+			"grod" : 12
+		}
+	},
+	"core:deathRipple" : {
+		"gainChance" : {
+			"grod" : 25
+		}
+	},
+	"core:disguise" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:fireWall" : {
+		"gainChance" : {
+			"grod" : 5
+		}
+	},
+	"core:fortune" : {
+		"gainChance" : {
+			"grod" : 6
+		}
+	},
+	"core:iceBolt" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:lightningBolt" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:precision" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:protectAir" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:protectEarth" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:quicksand" : {
+		"gainChance" : {
+			"grod" : 14
+		}
+	},
+	"core:removeObstacle" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:scuttleBoat" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:visions" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:weakness" : {
+		"gainChance" : {
+			"grod" : 16
+		}
+	},
+	"core:airShield" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:animateDead" : {
+		"gainChance" : {
+			"grod" : 25
+		}
+	},
+	"core:antiMagic" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:destroyUndead" : {
+		"gainChance" : {
+			"grod" : 3
+		}
+	},
+	"core:earthquake" : {
+		"gainChance" : {
+			"grod" : 12
+		}
+	},
+	"core:fireball" : {
+		"gainChance" : {
+			"grod" : 5
+		}
+	},
+	"core:forgetfulness" : {
+		"gainChance" : {
+			"grod" : 12
+		}
+	},
+	"core:frostRing" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:hypnotize" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:landMine" : {
+		"gainChance" : {
+			"grod" : 0
+		}
+	},
+	"core:mirth" : {
+		"gainChance" : {
+			"grod" : 4
+		}
+	},
+	"core:misfortune" : {
+		"gainChance" : {
+			"grod" : 16
+		}
+	},
+	"core:teleport" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:berserk" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:chainLightning" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:clone" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:counterstrike" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:fireShield" : {
+		"gainChance" : {
+			"grod" : 5
+		}
+	},
+	"core:frenzy" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:inferno" : {
+		"gainChance" : {
+			"grod" : 4
+		}
+	},
+	"core:meteorShower" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:prayer" : {
+		"gainChance" : {
+			"grod" : 6
+		}
+	},
+	"core:resurrection" : {
+		"gainChance" : {
+			"grod" : 4
+		}
+	},
+	"core:slayer" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:sorrow" : {
+		"gainChance" : {
+			"grod" : 16
+		}
+	},
+	"core:townPortal" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:waterWalk" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:armageddon" : {
+		"gainChance" : {
+			"grod" : 4
+		}
+	},
+	"core:dimensionDoor" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:fly" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:implosion" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:magicMirror" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:sacrifice" : {
+		"gainChance" : {
+			"grod" : 14
+		}
+	},
+	"bogMud" : {
+		"type" : "ability",
+		"targetType" : "LOCATION",
+		"name" : "Bog Mud",
+		"school" : {},
+		"level" : 1,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"sounds" : {
+			"cast" : "MUCKMIRE"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"description" : "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
+				"cost" : 0,
+				"power" : 0,
+				"battleEffects" : {
+					"obstacle" : {
+						"type" : "core:obstacle",
+						"hidden" : false,
+						"passable" : true,
+						"trap" : false,
+						"triggerAbility" : "grod-town:bogMudTrigger",
+						"turnsRemaining" : 2,
+						"attacker" : {
+							"shape" : [
+								[
+									""
+								]
+							],
+							"range" : [
+								[
+									""
+								],
+								[
+									"TL"
+								],
+								[
+									"TR"
+								],
+								[
+									"R"
+								],
+								[
+									"BR"
+								],
+								[
+									"BL"
+								],
+								[
+									"L"
+								]
+							],
+							"animation" : "grod/spells/bogMud.json",
+							"appearAnimation" : "grod/spells/bogMudAppear.json",
+							"appearSound" : "MUCKMIRE"
+						},
+						"defender" : {
+							"shape" : [
+								[
+									""
+								]
+							],
+							"range" : [
+								[
+									""
+								],
+								[
+									"TL"
+								],
+								[
+									"TR"
+								],
+								[
+									"R"
+								],
+								[
+									"BR"
+								],
+								[
+									"BL"
+								],
+								[
+									"L"
+								]
+							],
+							"animation" : "grod/spells/bogMud.json",
+							"appearAnimation" : "grod/spells/bogMudAppear.json",
+							"appearSound" : "MUCKMIRE"
+						}
+					}
+				}
+			},
+			"none" : {
+				"description" : "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"basic" : {
+				"description" : "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"advanced" : {
+				"description" : "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"expert" : {
+				"description" : "Spreads bog mud over 7 hexes for 2 rounds. Any creature that wades into it is slowed by 25% for 2 rounds.",
+				"cost" : 0,
+				"power" : 0
+			}
+		},
+		"flags" : {
+			"indifferent" : true
+		},
+		"targetCondition" : {},
+		"graphics" : {
+			"iconEffect" : "grod/spells/bogMud_icon.png"
+		},
+		"animation" : {
+			"projectile" : [
+				{
+					"minimumAngle" : 0,
+					"defName" : "grod/spells/bogMudLump.json"
+				}
+			],
+			"hit" : [
+				{
+					"defName" : "grod/spells/bogMudSplat.json",
+					"verticalPosition" : "bottom"
+				}
+			]
+		}
+	},
+	"bogMudTrigger" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Bog Mud",
+		"school" : {},
+		"level" : 1,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"affect" : [
+				{
+					"defName" : "C09SPE0",
+					"verticalPosition" : "bottom"
+				}
+			]
+		},
+		"sounds" : {
+			"cast" : "MUCKMIRE"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"description" : "Bog mud clings to this creature's legs: speed reduced by 25%.",
+				"cost" : 0,
+				"power" : 0,
+				"targetModifier" : {
+					"smart" : false
+				},
+				"battleEffects" : {
+					"slowed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"bogMudSlow" : {
+								"type" : "STACKS_SPEED",
+								"val" : -25,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "N_TURNS",
+								"turns" : 2
+							}
+						}
+					}
+				}
+			},
+			"none" : {
+				"description" : "Bog mud clings to this creature's legs: speed reduced by 25%.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"basic" : {
+				"description" : "Bog mud clings to this creature's legs: speed reduced by 25%.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"advanced" : {
+				"description" : "Bog mud clings to this creature's legs: speed reduced by 25%.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"expert" : {
+				"description" : "Bog mud clings to this creature's legs: speed reduced by 25%.",
+				"cost" : 0,
+				"power" : 0
+			}
+		},
+		"flags" : {
+			"negative" : true,
+			"special" : true
+		},
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.SIEGE_WEAPON" : "absolute"
+			}
+		},
+		"graphics" : {
+			"iconEffect" : "grod/spells/bogMud_icon.png",
+			"iconImmune" : "grod/spells/bogMud_icon.png"
+		}
+	},
+	"fleshTreeA" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Flesh to Wood",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {},
+		"flags" : {
+			"indifferent" : true,
+			"nonMagical" : true
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {
+				"description" : "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"basic" : {
+				"description" : "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"advanced" : {
+				"description" : "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"expert" : {
+				"description" : "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
+				"cost" : 0,
+				"power" : 0
+			}
+		}
+	},
+	"fleshTreeB" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Flesh to Wood",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {},
+		"flags" : {
+			"indifferent" : true,
+			"nonMagical" : true
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {
+				"description" : "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"basic" : {
+				"description" : "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"advanced" : {
+				"description" : "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"expert" : {
+				"description" : "Roots burst from the mud and drag the dying down. Skin hardens into bark, and the screams end in the creak of timber.",
+				"cost" : 0,
+				"power" : 0
+			}
+		}
+	},
+	"forestTree" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Living Trees",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {},
+		"flags" : {
+			"indifferent" : true,
+			"nonMagical" : true
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {
+				"description" : "The forest takes the fallen. A new tree stands where they died.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"basic" : {
+				"description" : "The forest takes the fallen. A new tree stands where they died.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"advanced" : {
+				"description" : "The forest takes the fallen. A new tree stands where they died.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"expert" : {
+				"description" : "The forest takes the fallen. A new tree stands where they died.",
+				"cost" : 0,
+				"power" : 0
+			}
+		}
+	},
+	"core:disruptingRay" : {
+		"gainChance" : {
+			"grod" : 10
+		}
+	},
+	"core:forceField" : {
+		"gainChance" : {
+			"grod" : 8
+		}
+	},
+	"ratWordsA" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Rat King",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {},
+		"flags" : {
+			"indifferent" : true,
+			"nonMagical" : true
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {
+				"description" : "The Rat King is torn in half. Both halves get up.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"basic" : {
+				"description" : "The Rat King comes apart. Two get up.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"advanced" : {
+				"description" : "The Rat Kings scatter and gather again in two packs.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"expert" : {
+				"description" : "The Rat Kings crawl into one another.",
+				"cost" : 0,
+				"power" : 0
+			}
+		}
+	},
+	"ratWordsB" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Rat King",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {},
+		"flags" : {
+			"indifferent" : true,
+			"nonMagical" : true
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {
+				"description" : "Some of the rats get away and climb into the others.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"basic" : {
+				"description" : "Some of the rats get away and climb into the others.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"advanced" : {
+				"description" : "Some of the rats get away and climb into the others.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"expert" : {
+				"description" : "Some of the rats get away and climb into the others.",
+				"cost" : 0,
+				"power" : 0
+			}
+		}
+	}
 }

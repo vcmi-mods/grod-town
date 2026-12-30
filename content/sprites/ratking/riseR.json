@@ -1,20 +1,20 @@
 {
- "basepath": "ratking/fx/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "riseR_00.png",
-    "riseR_01.png",
-    "riseR_02.png",
-    "riseR_03.png",
-    "riseR_04.png",
-    "riseR_05.png",
-    "riseR_06.png",
-    "riseR_07.png",
-    "riseR_08.png",
-    "riseR_09.png"
-   ]
-  }
- ]
+	"basepath" : "ratking/fx/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"riseR_00.png",
+				"riseR_01.png",
+				"riseR_02.png",
+				"riseR_03.png",
+				"riseR_04.png",
+				"riseR_05.png",
+				"riseR_06.png",
+				"riseR_07.png",
+				"riseR_08.png",
+				"riseR_09.png"
+			]
+		}
+	]
 }

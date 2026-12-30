@@ -1,280 +1,280 @@
 {
- "raskovnik": {
-  "implements": "battleEvent",
-  "script": "grod/raskovnik",
-  "patches": [],
-  "priority": 0,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "handOfGlory": {
-  "implements": "battleEvent",
-  "script": "grod/handOfGlory",
-  "patches": [],
-  "priority": 10,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "mirrorCloak": {
-  "implements": "battleEvent",
-  "script": "grod/mirrorCloak",
-  "patches": [],
-  "priority": 20,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "koscheiNeedle": {
-  "implements": "battleEvent",
-  "script": "grod/koscheiNeedle",
-  "patches": [],
-  "priority": 50,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "aspenStake": {
-  "implements": "battleEvent",
-  "script": "grod/aspenStake",
-  "patches": [],
-  "priority": 0,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "wispLight": {
-  "implements": "battleEvent",
-  "script": "grod/wispLight",
-  "patches": [],
-  "priority": 60,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": "{Wisp light}\n${val}% chance that a shooter who hits it forgets how to shoot"
- },
- "sunstroke": {
-  "implements": "battleEvent",
-  "script": "grod/sunstroke",
-  "patches": [],
-  "priority": 60,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": "{Sunstroke}\nEach one that is killed burns her killers for ${val} damage"
- },
- "core:lifeDrain": {
-  "patches": [
-   "grod/noDrain"
-  ]
- },
- "fleshToWood": {
-  "implements": "battleEvent",
-  "script": "grod/fleshToWood",
-  "patches": [],
-  "priority": 90,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "turnToWood": {
-  "implements": "battleEvent",
-  "script": "grod/turnToWood",
-  "patches": [],
-  "priority": 90,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "leshyForest": {
-  "implements": "battleEvent",
-  "script": "grod/leshyForest",
-  "patches": [],
-  "priority": 20,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": "{The Forest}\nLiving troops he strikes down become trees on his side, and nobody can harm him while one of them stands"
- },
- "leshyTree": {
-  "implements": "battleEvent",
-  "script": "grod/leshyTree",
-  "patches": [],
-  "priority": 50,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "bogHands": {
-  "implements": "spellEffect",
-  "script": "grod/bogHands",
-  "patches": [],
-  "schema": {
-   "properties": {
-    "type": {},
-    "indirect": {},
-    "optional": {},
-    "hidden": {
-     "type": "boolean"
-    },
-    "passable": {
-     "type": "boolean"
-    },
-    "trap": {
-     "type": "boolean"
-    },
-    "removeOnTrigger": {
-     "type": "boolean"
-    },
-    "hideNative": {
-     "type": "boolean"
-    },
-    "patchCount": {
-     "type": "number"
-    },
-    "turnsRemaining": {
-     "type": "number"
-    },
-    "triggerAbility": {
-     "type": "string"
-    },
-    "attacker": {
-     "type": "object",
-     "additionalProperties": false,
-     "description": "Per-side appearance and placement of the obstacle",
-     "properties": {
-      "animation": {
-       "type": "string",
-       "description": "Looping animation shown while the obstacle is on the battlefield"
-      },
-      "appearAnimation": {
-       "type": "string",
-       "description": "Animation played when the obstacle appears"
-      },
-      "appearSound": {
-       "type": "string",
-       "description": "Sound played when the obstacle appears"
-      },
-      "removalAnimation": {
-       "type": "string",
-       "description": "Animation played when the obstacle is removed. Falls back to appearAnimation if empty"
-      },
-      "offsetY": {
-       "deprecated": "offsetY is no longer used, obstacle images are aligned to the bottom of their hex"
-      },
-      "shape": {
-       "type": "array",
-       "description": "Hexes occupied by the obstacle, as direction paths from the anchor hex",
-       "items": {
-        "type": "array",
-        "items": {
-         "type": "string"
-        }
-       }
-      },
-      "range": {
-       "type": "array",
-       "description": "Hexes the obstacle may be placed on, as direction paths from the target hex",
-       "items": {
-        "type": "array",
-        "items": {
-         "type": "string"
-        }
-       }
-      }
-     }
-    },
-    "defender": {
-     "type": "object",
-     "additionalProperties": false,
-     "description": "Per-side appearance and placement of the obstacle",
-     "properties": {
-      "animation": {
-       "type": "string",
-       "description": "Looping animation shown while the obstacle is on the battlefield"
-      },
-      "appearAnimation": {
-       "type": "string",
-       "description": "Animation played when the obstacle appears"
-      },
-      "appearSound": {
-       "type": "string",
-       "description": "Sound played when the obstacle appears"
-      },
-      "removalAnimation": {
-       "type": "string",
-       "description": "Animation played when the obstacle is removed. Falls back to appearAnimation if empty"
-      },
-      "offsetY": {
-       "deprecated": "offsetY is no longer used, obstacle images are aligned to the bottom of their hex"
-      },
-      "shape": {
-       "type": "array",
-       "description": "Hexes occupied by the obstacle, as direction paths from the anchor hex",
-       "items": {
-        "type": "array",
-        "items": {
-         "type": "string"
-        }
-       }
-      },
-      "range": {
-       "type": "array",
-       "description": "Hexes the obstacle may be placed on, as direction paths from the target hex",
-       "items": {
-        "type": "array",
-        "items": {
-         "type": "string"
-        }
-       }
-      }
-     }
-    }
-   },
-   "additionalProperties": false
-  },
-  "description": ""
- },
- "ratKing": {
-  "implements": "battleEvent",
-  "script": "grod/ratKing",
-  "patches": [],
-  "priority": 95,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": "{The Pack}\nMelee hits split him in two. Next to another Rat King he can defend to merge with him. When a stack dies, some of its rats heal the others"
- },
- "ratLast": {
-  "implements": "battleEvent",
-  "script": "grod/ratLast",
-  "patches": [],
-  "priority": 99,
-  "schema": {
-   "properties": {},
-   "additionalProperties": false
-  },
-  "description": ""
- }
+	"raskovnik" : {
+		"implements" : "battleEvent",
+		"script" : "grod/raskovnik",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"handOfGlory" : {
+		"implements" : "battleEvent",
+		"script" : "grod/handOfGlory",
+		"patches" : [],
+		"priority" : 10,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"mirrorCloak" : {
+		"implements" : "battleEvent",
+		"script" : "grod/mirrorCloak",
+		"patches" : [],
+		"priority" : 20,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"koscheiNeedle" : {
+		"implements" : "battleEvent",
+		"script" : "grod/koscheiNeedle",
+		"patches" : [],
+		"priority" : 50,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"aspenStake" : {
+		"implements" : "battleEvent",
+		"script" : "grod/aspenStake",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"wispLight" : {
+		"implements" : "battleEvent",
+		"script" : "grod/wispLight",
+		"patches" : [],
+		"priority" : 60,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Wisp light}\n${val}% chance that a shooter who hits it forgets how to shoot"
+	},
+	"sunstroke" : {
+		"implements" : "battleEvent",
+		"script" : "grod/sunstroke",
+		"patches" : [],
+		"priority" : 60,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Sunstroke}\nEach one that is killed burns her killers for ${val} damage"
+	},
+	"core:lifeDrain" : {
+		"patches" : [
+			"grod/noDrain"
+		]
+	},
+	"fleshToWood" : {
+		"implements" : "battleEvent",
+		"script" : "grod/fleshToWood",
+		"patches" : [],
+		"priority" : 90,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"turnToWood" : {
+		"implements" : "battleEvent",
+		"script" : "grod/turnToWood",
+		"patches" : [],
+		"priority" : 90,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"leshyForest" : {
+		"implements" : "battleEvent",
+		"script" : "grod/leshyForest",
+		"patches" : [],
+		"priority" : 20,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{The Forest}\nLiving troops he strikes down become trees on his side, and nobody can harm him while one of them stands"
+	},
+	"leshyTree" : {
+		"implements" : "battleEvent",
+		"script" : "grod/leshyTree",
+		"patches" : [],
+		"priority" : 50,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"bogHands" : {
+		"implements" : "spellEffect",
+		"script" : "grod/bogHands",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {},
+				"hidden" : {
+					"type" : "boolean"
+				},
+				"passable" : {
+					"type" : "boolean"
+				},
+				"trap" : {
+					"type" : "boolean"
+				},
+				"removeOnTrigger" : {
+					"type" : "boolean"
+				},
+				"hideNative" : {
+					"type" : "boolean"
+				},
+				"patchCount" : {
+					"type" : "number"
+				},
+				"turnsRemaining" : {
+					"type" : "number"
+				},
+				"triggerAbility" : {
+					"type" : "string"
+				},
+				"attacker" : {
+					"type" : "object",
+					"additionalProperties" : false,
+					"description" : "Per-side appearance and placement of the obstacle",
+					"properties" : {
+						"animation" : {
+							"type" : "string",
+							"description" : "Looping animation shown while the obstacle is on the battlefield"
+						},
+						"appearAnimation" : {
+							"type" : "string",
+							"description" : "Animation played when the obstacle appears"
+						},
+						"appearSound" : {
+							"type" : "string",
+							"description" : "Sound played when the obstacle appears"
+						},
+						"removalAnimation" : {
+							"type" : "string",
+							"description" : "Animation played when the obstacle is removed. Falls back to appearAnimation if empty"
+						},
+						"offsetY" : {
+							"deprecated" : "offsetY is no longer used, obstacle images are aligned to the bottom of their hex"
+						},
+						"shape" : {
+							"type" : "array",
+							"description" : "Hexes occupied by the obstacle, as direction paths from the anchor hex",
+							"items" : {
+								"type" : "array",
+								"items" : {
+									"type" : "string"
+								}
+							}
+						},
+						"range" : {
+							"type" : "array",
+							"description" : "Hexes the obstacle may be placed on, as direction paths from the target hex",
+							"items" : {
+								"type" : "array",
+								"items" : {
+									"type" : "string"
+								}
+							}
+						}
+					}
+				},
+				"defender" : {
+					"type" : "object",
+					"additionalProperties" : false,
+					"description" : "Per-side appearance and placement of the obstacle",
+					"properties" : {
+						"animation" : {
+							"type" : "string",
+							"description" : "Looping animation shown while the obstacle is on the battlefield"
+						},
+						"appearAnimation" : {
+							"type" : "string",
+							"description" : "Animation played when the obstacle appears"
+						},
+						"appearSound" : {
+							"type" : "string",
+							"description" : "Sound played when the obstacle appears"
+						},
+						"removalAnimation" : {
+							"type" : "string",
+							"description" : "Animation played when the obstacle is removed. Falls back to appearAnimation if empty"
+						},
+						"offsetY" : {
+							"deprecated" : "offsetY is no longer used, obstacle images are aligned to the bottom of their hex"
+						},
+						"shape" : {
+							"type" : "array",
+							"description" : "Hexes occupied by the obstacle, as direction paths from the anchor hex",
+							"items" : {
+								"type" : "array",
+								"items" : {
+									"type" : "string"
+								}
+							}
+						},
+						"range" : {
+							"type" : "array",
+							"description" : "Hexes the obstacle may be placed on, as direction paths from the target hex",
+							"items" : {
+								"type" : "array",
+								"items" : {
+									"type" : "string"
+								}
+							}
+						}
+					}
+				}
+			},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"ratKing" : {
+		"implements" : "battleEvent",
+		"script" : "grod/ratKing",
+		"patches" : [],
+		"priority" : 95,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{The Pack}\nMelee hits split him in two. Next to another Rat King he can defend to merge with him. When a stack dies, some of its rats heal the others"
+	},
+	"ratLast" : {
+		"implements" : "battleEvent",
+		"script" : "grod/ratLast",
+		"patches" : [],
+		"priority" : 99,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	}
 }

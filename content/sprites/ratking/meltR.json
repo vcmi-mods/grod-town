@@ -1,20 +1,20 @@
 {
- "basepath": "ratking/fx/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "meltR_00.png",
-    "meltR_01.png",
-    "meltR_02.png",
-    "meltR_03.png",
-    "meltR_04.png",
-    "meltR_05.png",
-    "meltR_06.png",
-    "meltR_07.png",
-    "meltR_08.png",
-    "meltR_09.png"
-   ]
-  }
- ]
+	"basepath" : "ratking/fx/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"meltR_00.png",
+				"meltR_01.png",
+				"meltR_02.png",
+				"meltR_03.png",
+				"meltR_04.png",
+				"meltR_05.png",
+				"meltR_06.png",
+				"meltR_07.png",
+				"meltR_08.png",
+				"meltR_09.png"
+			]
+		}
+	]
 }
