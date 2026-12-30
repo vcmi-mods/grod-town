@@ -1,135 +1,241 @@
 {
-	"name" : "Rise of the Forgotten: Grod",
-	"version" : "0.6.2",
-	"author" : "The RotF team",
-	"modType" : "Town",
-	"description" : "Grod is a town of dark creatures from Polish folklore, who come out of the bogs and forests to take back what was theirs. It is its own faction with seven creature lines, two hero classes and sixteen heroes. Beta version. Website: https://alexpietrow.github.io/Rise-of-the-Forgotten/ The town music was rendered with the GeneralUser GS SoundFont by S. Christian Collins.",
-	"compatibility" : {
-		"min" : "1.8.0"
-	},
-	"factions" : [
-		"config/grod/faction.json"
-	],
-	"creatures" : [
-		"config/grod/creatures.json"
-	],
-	"spells" : [
-		"config/grod/spells.json"
-	],
-	"heroClasses" : [
-		"config/grod/heroClasses.json"
-	],
-	"heroes" : [
-		"config/grod/heroes.json"
-	],
-	"changelog" : {
-		"0.5.0" : [
-			"Own faction 'Grod' instead of Castle slots: town buildings with Grod costs (wood and ore instead of rare resources), Bog Paths, Kurhan (+1 luck until the next battle), Kamien Welesa (sacrifice troops for resources), Kopalnia Skarbnika (+500 gold per day), Stos Marzanny horde, Dab Welesa grail; Mage Guild up to level 3",
-			"Hero classes Szlachcic (might) and Szeptucha (magic), eight heroes with placeholder portraits",
-			"New creature sets for levels 1, 2, 4 and 6 (Dec 19-20)",
-			"Own town music: an original slow Slavic folk theme (pan flute, gusli harp, fiddle, choir, frame drum)",
-			"Town screen from the new Blender town, rendered per building (animated fires, smoke, wisps, storm, drowned hands)"
-		],
-		"0.5.1" : [
-			"Stos Marzanny is now its own building: it sells the Marzanna Doll, a new war machine (Ammo Cart slot, 1000 gold, enemies -1 speed while she stands, burns to ash when destroyed)",
-			"The Stos Marzanny horde bonus is gone; Plameta and Kocmeuchy grow 22 per week instead of 14",
-			"Own puzzle map, own town hall background with frames for Grod's rows, new Stos Marzanny and Burzowe Gniazdo hall pictures"
-		],
-		"0.5.2" : [
-			"Level 2 swapped: Topielec (the drowned man, now caked in bog mud) is the base and Bolotnik the upgrade; both travel through the mud, Bolotnik also has Bog Grip and slightly better stats",
-			"New Topielec model and animations: mud-caked drowned man with a sink-and-rise mud pool; the Walking Hut now calls Topielce, the upgraded hut Bolotniki"
-		],
-		"0.6.0" : [
-			"For VCMI 1.8",
-			"New art: hero figures, creature portraits, Kuromora, Oak of Weles, Bog Hands, repaired town and map pictures",
-			"New names and stories, the same as in Rise of the Forgotten for Horn of the Abyss",
-			"Balance: stronger Kuromora, Nightwraith without life drain, the Blacksmith sells the Ballista, Bog Paths is weaker",
-			"Ten artifacts from Slavic legends",
-			"Bald Mountain and the Drowned Mill, two guarded places in the swamp",
-			"Shooters who hit a Wisp may forget how to shoot, and a dying Noonwraith burns her killer",
-			"The Resource Silo makes two wood and two ore a day"
-		],
-		"0.6.1" : [
-			"Polish and Russian translation"
-		],
-		"0.6.2" : [
-			"New town screen, build pictures and town icons, the same as RotF 0.37 for HotA"
-		]
-	},
-	"artifacts" : [
-		"config/grod/artifacts.json"
-	],
-	"objects" : [
-		"config/grod/mapobjects.json"
-	],
-	"contact" : "https://discord.gg/v3eUazBkd",
-	"battlefields" : [
-		"config/grod/battlefields.json"
-	],
-	"scripts" : [
-		"config/grod/scripts.json"
-	],
-	"settings" : {
-		"combat" : {
-			"layouts" : {
-				"grodHill" : {
-					"tacticsAllowed" : false,
-					"obstaclesAllowed" : false,
-					"attackerCommander" : 59,
-					"attackerUnits" : [
-						19,
-						25,
-						31,
-						86,
-						100,
-						156,
-						166
-					],
-					"defenderUnits" : [
-						92,
-						94,
-						111,
-						76
-					]
-				},
-				"grodMill" : {
-					"tacticsAllowed" : false,
-					"obstaclesAllowed" : false,
-					"attackerCommander" : 59,
-					"attackerUnits" : [
-						19,
-						25,
-						31,
-						86,
-						100,
-						156,
-						166
-					],
-					"defenderUnits" : [
-						92,
-						94,
-						111,
-						75,
-						93
-					]
-				}
-			}
-		}
-	},
-	"polish" : {
-		"name" : "Rise of the Forgotten: Gród",
-		"description" : "Gród to miasto mrocznych istot z polskiego folkloru, które wychodzą z bagien i lasów, żeby odzyskać to, co kiedyś było ich. To osobna frakcja z siedmioma liniami stworzeń, dwiema klasami i szesnastoma bohaterami. Wersja beta. Strona: https://alexpietrow.github.io/Rise-of-the-Forgotten/ Muzykę miasta nagrano z użyciem GeneralUser GS SoundFont (S. Christian Collins).",
-		"author" : "Zespół RotF",
-		"translations" : [
-			"translation/polish.json"
-		]
-	},
-	"russian" : {
-		"name" : "Rise of the Forgotten: Грод",
-		"description" : "Грод - город тёмных существ из польского фольклора, которые выходят из болот и лесов, чтобы вернуть то, что когда-то было их. Это отдельная фракция с семью линиями существ, двумя классами и шестнадцатью героями. Бета-версия. Сайт: https://alexpietrow.github.io/Rise-of-the-Forgotten/ Музыка города записана с GeneralUser GS SoundFont (S. Christian Collins).",
-		"author" : "Команда RotF",
-		"translations" : [
-			"translation/russian.json"
-		]
-	}
+ "name": "Rise of the Forgotten: Grod",
+ "version": "0.45",
+ "author": "The RotF team",
+ "modType": "Town",
+ "description": "Grod is a town of dark creatures from Polish folklore, who come out of the bogs and forests to take back what was theirs. It is its own faction with seven creature lines, two hero classes and sixteen heroes. Beta version. Website: https://alexpietrow.github.io/Rise-of-the-Forgotten/ The town music was rendered with the GeneralUser GS SoundFont by S. Christian Collins.",
+ "compatibility": {
+  "min": "1.8.0"
+ },
+ "factions": [
+  "config/grod/faction.json"
+ ],
+ "creatures": [
+  "config/grod/creatures.json"
+ ],
+ "spells": [
+  "config/grod/spells.json"
+ ],
+ "heroClasses": [
+  "config/grod/heroClasses.json"
+ ],
+ "heroes": [
+  "config/grod/heroes.json"
+ ],
+ "changelog": {
+  "0.5.0": [
+   "Own faction 'Grod' instead of Castle slots: town buildings with Grod costs (wood and ore instead of rare resources), Bog Paths, Kurhan (+1 luck until the next battle), Kamien Welesa (sacrifice troops for resources), Kopalnia Skarbnika (+500 gold per day), Stos Marzanny horde, Dab Welesa grail; Mage Guild up to level 3",
+   "Hero classes Szlachcic (might) and Szeptucha (magic), eight heroes with placeholder portraits",
+   "New creature sets for levels 1, 2, 4 and 6 (Dec 19-20)",
+   "Own town music: an original slow Slavic folk theme (pan flute, gusli harp, fiddle, choir, frame drum)",
+   "Town screen from the new Blender town, rendered per building (animated fires, smoke, wisps, storm, drowned hands)"
+  ],
+  "0.5.1": [
+   "Stos Marzanny is now its own building: it sells the Marzanna Doll, a new war machine (Ammo Cart slot, 1000 gold, enemies -1 speed while she stands, burns to ash when destroyed)",
+   "The Stos Marzanny horde bonus is gone; Plameta and Kocmeuchy grow 22 per week instead of 14",
+   "Own puzzle map, own town hall background with frames for Grod's rows, new Stos Marzanny and Burzowe Gniazdo hall pictures"
+  ],
+  "0.5.2": [
+   "Level 2 swapped: Topielec (the drowned man, now caked in bog mud) is the base and Bolotnik the upgrade; both travel through the mud, Bolotnik also has Bog Grip and slightly better stats",
+   "New Topielec model and animations: mud-caked drowned man with a sink-and-rise mud pool; the Walking Hut now calls Topielce, the upgraded hut Bolotniki"
+  ],
+  "0.6.0": [
+   "For VCMI 1.8",
+   "New art: hero figures, creature portraits, Kuromora, Oak of Weles, Bog Hands, repaired town and map pictures",
+   "New names and stories, the same as in Rise of the Forgotten for Horn of the Abyss",
+   "Balance: stronger Kuromora, Nightwraith without life drain, the Blacksmith sells the Ballista, Bog Paths is weaker",
+   "Ten artifacts from Slavic legends",
+   "Bald Mountain and the Drowned Mill, two guarded places in the swamp",
+   "Shooters who hit a Wisp may forget how to shoot, and a dying Noonwraith burns her killer",
+   "The Resource Silo makes two wood and two ore a day"
+  ],
+  "0.6.1": [
+   "Polish and Russian translation"
+  ],
+  "0.6.2": [
+   "New town screen, build pictures and town icons, the same as RotF 0.37 for HotA"
+  ],
+  "0.6.3": [
+   "Halka is a Debt Collector: creatures join her more easily, and she brings wood instead of gold",
+   "The Stone of Weles makes creatures join all your heroes more easily and gives 1 wood per day. It now needs the Marketplace",
+   "Halka and the Resource Silo each count as one more marketplace, so trading is cheaper",
+   "Flesh to wood: with the Stone of Weles or Halka, up to two living enemy troops that are wiped out turn into trees on the battlefield",
+   "Mieszko is a specialist in Slow",
+   "Bog Hands can be cast against swamp creatures"
+  ],
+  "0.40": [
+   "Same version number as the HotA version from now on",
+   "The Leshy, a new neutral creature of level 7. Living troops he strikes down become green trees on his side, and nobody can harm him while one of his trees stands",
+   "The Sacred Grove, a place for strong heroes: 18 Leshies and 32 trees guard 25000 gold, wood, gems and the Fern Flower",
+   "Leshy's Hollow, where you can hire a Leshy every week",
+   "The Fern Flower, a new artifact: +3 luck and 2000 gold a day",
+   "Enemies turn into trees only with the Stone of Weles, no longer with Halka alone, and there is no limit of two trees any more"
+  ],
+  "0.41": [
+   "These trees can be cut down now, and they wear the pictures of the HotA version",
+   "The Leshy acts late but gets anywhere on the battlefield in one turn",
+   "Zmora's Weakness weakens the enemy again, her bonus had the wrong sign",
+   "Mieszko is the Bog Hands specialist again and starts with the spell",
+   "No more daily wood from the Stone of Weles and from Halka",
+   "In Grod's mage guild Bog Hands takes the place of Land Mine, and Disrupting Ray and Force Field can appear",
+   "The Nightwraith has 120 health and costs 1600 gold",
+   "New fight and AI values for Broomlings, Wisps, Wapas, Kitelings and their upgrades, so the computer judges Grod's armies better",
+   "Skarbnik's Mine gives no gold any more. It brings 3 more Wisps a week, and with a second mine in another town its tunnels join the two and let a besieged hero flee",
+   "The beaver at the Resource Silo is new, and the strange patch of reeds around him is gone",
+   "Mieszko's Bog Hands get 10% more damage per step, and with Earth Magic he hides two more hands"
+  ],
+  "0.42": [
+   "New battle pictures for all town creatures, the Leshy, his trees, the Screaming Trees and the Marzanna Doll, with light and shadow like the game's own",
+   "Bigger figures for the Bolotnik, Kiteling and Planetnik on the adventure map",
+   "The Wisps stand in the middle of their hex now"
+  ],
+  "0.44": [
+   "The Stone of Weles no longer makes wandering creatures join your heroes more easily",
+   "The Rat King, a new neutral creature of level 7: melee hits split him, and next to another one he can merge",
+   "Popiel's Tower, a new creature bank, home of one or two Rat Kings",
+   "The Leshy no longer lowers the morale of a Grod army"
+  ],
+  "0.45": [
+   "The Hand of Glory always leaves one enemy stack awake"
+  ]
+ },
+ "artifacts": [
+  "config/grod/artifacts.json"
+ ],
+ "objects": [
+  "config/grod/mapobjects.json"
+ ],
+ "contact": "https://discord.gg/v3eUazBkd",
+ "battlefields": [
+  "config/grod/battlefields.json"
+ ],
+ "scripts": [
+  "config/grod/scripts.json"
+ ],
+ "settings": {
+  "combat": {
+   "layouts": {
+    "grodHill": {
+     "tacticsAllowed": false,
+     "obstaclesAllowed": false,
+     "attackerCommander": 59,
+     "attackerUnits": [
+      19,
+      25,
+      31,
+      86,
+      100,
+      156,
+      166
+     ],
+     "defenderUnits": [
+      92,
+      94,
+      111,
+      76
+     ]
+    },
+    "grodMill": {
+     "tacticsAllowed": false,
+     "obstaclesAllowed": false,
+     "attackerCommander": 59,
+     "attackerUnits": [
+      19,
+      25,
+      31,
+      86,
+      100,
+      156,
+      166
+     ],
+     "defenderUnits": [
+      92,
+      94,
+      111,
+      75,
+      93
+     ]
+    },
+    "grodGrove": {
+     "tacticsAllowed": false,
+     "obstaclesAllowed": false,
+     "attackerCommander": 59,
+     "attackerUnits": [
+      19,
+      25,
+      31,
+      86,
+      100,
+      156,
+      166
+     ],
+     "defenderUnits": [
+      74,
+      93,
+      108,
+      55,
+      63,
+      123,
+      131
+     ]
+    },
+    "grodTower": {
+     "tacticsAllowed": false,
+     "obstaclesAllowed": false,
+     "attackerCommander": 59,
+     "attackerUnits": [
+      19,
+      25,
+      31,
+      86,
+      100,
+      156,
+      166
+     ],
+     "defenderUnits": [
+      92,
+      94,
+      111,
+      76
+     ]
+    }
+   }
+  }
+ },
+ "polish": {
+  "name": "Rise of the Forgotten: Gród",
+  "description": "Gród to miasto mrocznych istot z polskiego folkloru, które wychodzą z bagien i lasów, żeby odzyskać to, co kiedyś było ich. To osobna frakcja z siedmioma liniami stworzeń, dwiema klasami i szesnastoma bohaterami. Wersja beta. Strona: https://alexpietrow.github.io/Rise-of-the-Forgotten/ Muzykę miasta nagrano z użyciem GeneralUser GS SoundFont (S. Christian Collins).",
+  "author": "Zespół RotF",
+  "translations": [
+   "translation/polish.json"
+  ]
+ },
+ "russian": {
+  "name": "Rise of the Forgotten: Грод",
+  "description": "Грод - город тёмных существ из польского фольклора, которые выходят из болот и лесов, чтобы вернуть то, что когда-то было их. Это отдельная фракция с семью линиями существ, двумя классами и шестнадцатью героями. Бета-версия. Сайт: https://alexpietrow.github.io/Rise-of-the-Forgotten/ Музыка города записана с GeneralUser GS SoundFont (S. Christian Collins).",
+  "author": "Команда RotF",
+  "translations": [
+   "translation/russian.json"
+  ]
+ },
+ "bonuses": {
+  "ratHurt": {
+   "hidden": true
+  },
+  "ratActed": {
+   "hidden": true
+  },
+  "ratWaited": {
+   "hidden": true
+  },
+  "ratDoubled": {
+   "hidden": true
+  },
+  "ratHalf": {
+   "hidden": true
+  },
+  "ratPeak": {
+   "hidden": true
+  }
+ }
 }

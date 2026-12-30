@@ -1,0 +1,22 @@
+{
+ "basepath": "grod/spells/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "fleshTree_b_00.png",
+    "fleshTree_b_01.png",
+    "fleshTree_b_02.png",
+    "fleshTree_b_03.png",
+    "fleshTree_b_04.png",
+    "fleshTree_b_05.png",
+    "fleshTree_b_06.png",
+    "fleshTree_b_07.png",
+    "fleshTree_b_08.png",
+    "fleshTree_b_09.png",
+    "fleshTree_b_10.png",
+    "fleshTree_b_11.png"
+   ]
+  }
+ ]
+}

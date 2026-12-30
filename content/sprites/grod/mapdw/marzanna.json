@@ -1,18 +1,18 @@
 {
-	"basepath" : "grod/mapdw/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"marzanna_00.png",
-				"marzanna_01.png",
-				"marzanna_02.png",
-				"marzanna_03.png",
-				"marzanna_04.png",
-				"marzanna_05.png",
-				"marzanna_06.png",
-				"marzanna_07.png"
-			]
-		}
-	]
+ "basepath": "grod/mapdw/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "marzanna_00.png",
+    "marzanna_01.png",
+    "marzanna_02.png",
+    "marzanna_03.png",
+    "marzanna_04.png",
+    "marzanna_05.png",
+    "marzanna_06.png",
+    "marzanna_07.png"
+   ]
+  }
+ ]
 }

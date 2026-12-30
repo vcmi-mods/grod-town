@@ -1,27 +1,27 @@
 {
-	"basepath" : "grod/spells/bogHandsGrab/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"grab_00.png",
-				"grab_01.png",
-				"grab_02.png",
-				"grab_03.png",
-				"grab_04.png",
-				"grab_05.png",
-				"grab_06.png",
-				"grab_07.png",
-				"grab_08.png",
-				"grab_09.png",
-				"grab_10.png",
-				"grab_11.png",
-				"grab_12.png",
-				"grab_13.png",
-				"grab_14.png",
-				"grab_15.png",
-				"grab_16.png"
-			]
-		}
-	]
+ "basepath": "grod/spells/bogHandsGrab/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "grab_00.png",
+    "grab_01.png",
+    "grab_02.png",
+    "grab_03.png",
+    "grab_04.png",
+    "grab_05.png",
+    "grab_06.png",
+    "grab_07.png",
+    "grab_08.png",
+    "grab_09.png",
+    "grab_10.png",
+    "grab_11.png",
+    "grab_12.png",
+    "grab_13.png",
+    "grab_14.png",
+    "grab_15.png",
+    "grab_16.png"
+   ]
+  }
+ ]
 }

@@ -1,1509 +1,1571 @@
 {
-	"grod" : {
-		"name" : "Grod",
-		"description" : "The old Slavs of the bogs and forests never accepted the baptism, the towns, the roads or the king's law. They keep faith with Weles, lord of the underworld and the marshes, and with the creatures that prey on travelers, farmers and villages.",
-		"nativeTerrain" : [
-			"swamp"
-		],
-		"alignment" : "evil",
-		"creatureBackground" : {
-			"120px" : "grod/icons/crbg120.png",
-			"130px" : "grod/icons/crbg130.png"
-		},
-		"boat" : "boatFortress",
-		"puzzleMap" : {
-			"prefix" : "PUZGRD",
-			"pieces" : [
-				{
-					"x" : 451,
-					"y" : 397,
-					"index" : 6
-				},
-				{
-					"x" : 43,
-					"y" : 19,
-					"index" : 20
-				},
-				{
-					"x" : 111,
-					"y" : 118,
-					"index" : 28
-				},
-				{
-					"x" : 342,
-					"y" : 35,
-					"index" : 36
-				},
-				{
-					"x" : 33,
-					"y" : 221,
-					"index" : 40
-				},
-				{
-					"x" : 246,
-					"y" : 297,
-					"index" : 27
-				},
-				{
-					"x" : 270,
-					"y" : 307,
-					"index" : 5
-				},
-				{
-					"x" : 7,
-					"y" : 351,
-					"index" : 34
-				},
-				{
-					"x" : 301,
-					"y" : 401,
-					"index" : 18
-				},
-				{
-					"x" : 447,
-					"y" : 233,
-					"index" : 39
-				},
-				{
-					"x" : 250,
-					"y" : 412,
-					"index" : 16
-				},
-				{
-					"x" : 286,
-					"y" : 515,
-					"index" : 33
-				},
-				{
-					"x" : 188,
-					"y" : 435,
-					"index" : 13
-				},
-				{
-					"x" : 244,
-					"y" : 43,
-					"index" : 10
-				},
-				{
-					"x" : 157,
-					"y" : 497,
-					"index" : 26
-				},
-				{
-					"x" : 472,
-					"y" : 507,
-					"index" : 35
-				},
-				{
-					"x" : 473,
-					"y" : 437,
-					"index" : 4
-				},
-				{
-					"x" : 122,
-					"y" : 56,
-					"index" : 42
-				},
-				{
-					"x" : 30,
-					"y" : 487,
-					"index" : 25
-				},
-				{
-					"x" : 7,
-					"y" : 8,
-					"index" : 11
-				},
-				{
-					"x" : 7,
-					"y" : 310,
-					"index" : 46
-				},
-				{
-					"x" : 194,
-					"y" : 377,
-					"index" : 41
-				},
-				{
-					"x" : 7,
-					"y" : 425,
-					"index" : 31
-				},
-				{
-					"x" : 84,
-					"y" : 144,
-					"index" : 1
-				},
-				{
-					"x" : 554,
-					"y" : 8,
-					"index" : 15
-				},
-				{
-					"x" : 7,
-					"y" : 179,
-					"index" : 32
-				},
-				{
-					"x" : 332,
-					"y" : 34,
-					"index" : 3
-				},
-				{
-					"x" : 112,
-					"y" : 8,
-					"index" : 22
-				},
-				{
-					"x" : 376,
-					"y" : 8,
-					"index" : 9
-				},
-				{
-					"x" : 192,
-					"y" : 8,
-					"index" : 19
-				},
-				{
-					"x" : 35,
-					"y" : 196,
-					"index" : 24
-				},
-				{
-					"x" : 163,
-					"y" : 193,
-					"index" : 45
-				},
-				{
-					"x" : 568,
-					"y" : 190,
-					"index" : 17
-				},
-				{
-					"x" : 226,
-					"y" : 264,
-					"index" : 38
-				},
-				{
-					"x" : 369,
-					"y" : 281,
-					"index" : 7
-				},
-				{
-					"x" : 248,
-					"y" : 350,
-					"index" : 48
-				},
-				{
-					"x" : 566,
-					"y" : 205,
-					"index" : 43
-				},
-				{
-					"x" : 331,
-					"y" : 126,
-					"index" : 29
-				},
-				{
-					"x" : 337,
-					"y" : 90,
-					"index" : 14
-				},
-				{
-					"x" : 121,
-					"y" : 31,
-					"index" : 12
-				},
-				{
-					"x" : 507,
-					"y" : 48,
-					"index" : 44
-				},
-				{
-					"x" : 124,
-					"y" : 359,
-					"index" : 47
-				},
-				{
-					"x" : 394,
-					"y" : 20,
-					"index" : 37
-				},
-				{
-					"x" : 574,
-					"y" : 65,
-					"index" : 23
-				},
-				{
-					"x" : 46,
-					"y" : 77,
-					"index" : 2
-				},
-				{
-					"x" : 438,
-					"y" : 362,
-					"index" : 30
-				},
-				{
-					"x" : 7,
-					"y" : 60,
-					"index" : 21
-				},
-				{
-					"x" : 222,
-					"y" : 464,
-					"index" : 8
-				}
-			]
-		},
-		"town" : {
-			"mapObject" : {
-				"templates" : {
-					"village" : {
-						"animation" : "grod/map/map_village.json",
-						"mask" : [
-							"000000",
-							"000000",
-							"0VVVV0",
-							"VVBBBV",
-							"VBBBBB",
-							"VBBABB"
-						],
-						"visitableFrom" : [
-							"---",
-							"-+-",
-							"+++"
-						]
-					},
-					"fort" : {
-						"animation" : "grod/map/map_fort.json",
-						"mask" : [
-							"000000",
-							"000000",
-							"0VVVV0",
-							"VVBBBV",
-							"VBBBBB",
-							"VBBABB"
-						],
-						"visitableFrom" : [
-							"---",
-							"-+-",
-							"+++"
-						]
-					},
-					"citadel" : {
-						"animation" : "grod/map/map_citadel.json",
-						"mask" : [
-							"000000",
-							"000000",
-							"0VVVV0",
-							"VVBBBV",
-							"VBBBBB",
-							"VBBABB"
-						],
-						"visitableFrom" : [
-							"---",
-							"-+-",
-							"+++"
-						]
-					},
-					"castle" : {
-						"animation" : "grod/map/map_castle.json",
-						"mask" : [
-							"000000",
-							"000000",
-							"0VVVV0",
-							"VVBBBV",
-							"VBBBBB",
-							"VBBABB"
-						],
-						"visitableFrom" : [
-							"---",
-							"-+-",
-							"+++"
-						]
-					},
-					"capitol" : {
-						"animation" : "grod/map/map_capitol.json",
-						"mask" : [
-							"000000",
-							"000000",
-							"0VVVV0",
-							"VVBBBV",
-							"VBBBBB",
-							"VBBABB"
-						],
-						"visitableFrom" : [
-							"---",
-							"-+-",
-							"+++"
-						]
-					}
-				}
-			},
-			"icons" : {
-				"village" : {
-					"normal" : {
-						"small" : "grod/icons/village_small.png",
-						"large" : "grod/icons/village_large.png"
-					},
-					"built" : {
-						"small" : "grod/icons/village_small.png",
-						"large" : "grod/icons/village_large.png"
-					}
-				},
-				"fort" : {
-					"normal" : {
-						"small" : "grod/icons/fort_small.png",
-						"large" : "grod/icons/fort_large.png"
-					},
-					"built" : {
-						"small" : "grod/icons/fort_small.png",
-						"large" : "grod/icons/fort_large.png"
-					}
-				}
-			},
-			"musicTheme" : [
-				"music/grod/GrodTown"
-			],
-			"structures" : {
-				"villageHall" : {
-					"animation" : "grod/town/villageHall.json",
-					"x" : 356,
-					"y" : 50,
-					"z" : 10,
-					"border" : "grod/town/border_villageHall.png",
-					"area" : "grod/town/area_villageHall.png"
-				},
-				"townHall" : {
-					"animation" : "grod/town/townHall.json",
-					"x" : 54,
-					"y" : 18,
-					"z" : 12,
-					"border" : "grod/town/border_townHall.png",
-					"area" : "grod/town/area_townHall.png"
-				},
-				"cityHall" : {
-					"animation" : "grod/town/cityHall.json",
-					"x" : 54,
-					"y" : 18,
-					"z" : 14,
-					"border" : "grod/town/border_cityHall.png",
-					"area" : "grod/town/area_cityHall.png"
-				},
-				"capitol" : {
-					"animation" : "grod/town/capitol.json",
-					"x" : 54,
-					"y" : 3,
-					"z" : 16,
-					"border" : "grod/town/border_capitol.png",
-					"area" : "grod/town/area_capitol.png"
-				},
-				"palisade1" : {
-					"animation" : "grod/town/palisade1.json",
-					"x" : 400,
-					"y" : 100,
-					"z" : 0
-				},
-				"palisade2" : {
-					"animation" : "grod/town/palisade2.json",
-					"x" : 400,
-					"y" : 100,
-					"z" : 0
-				},
-				"palisade3" : {
-					"animation" : "grod/town/palisade3.json",
-					"x" : 400,
-					"y" : 100,
-					"z" : 0
-				},
-				"fort" : {
-					"animation" : "grod/town/fort.json",
-					"x" : 300,
-					"y" : 67,
-					"z" : 18,
-					"border" : "grod/town/border_fort.png",
-					"area" : "grod/town/area_fort.png"
-				},
-				"citadel" : {
-					"animation" : "grod/town/citadel.json",
-					"x" : 300,
-					"y" : 19,
-					"z" : 20,
-					"border" : "grod/town/border_citadel.png",
-					"area" : "grod/town/area_citadel.png"
-				},
-				"castle" : {
-					"animation" : "grod/town/castle.json",
-					"x" : 300,
-					"y" : 13,
-					"z" : 22,
-					"border" : "grod/town/border_castle.png",
-					"area" : "grod/town/area_castle.png"
-				},
-				"dwellingLvl1" : {
-					"animation" : "grod/town/dwellingLvl1.json",
-					"x" : 502,
-					"y" : 152,
-					"z" : 42,
-					"border" : "grod/town/border_dwellingLvl1.png",
-					"area" : "grod/town/area_dwellingLvl1.png"
-				},
-				"dwellingLvl2" : {
-					"animation" : "grod/town/dwellingLvl2.json",
-					"x" : 66,
-					"y" : 189,
-					"z" : 64,
-					"border" : "grod/town/border_dwellingLvl2.png",
-					"area" : "grod/town/area_dwellingLvl2.png"
-				},
-				"dwellingLvl3" : {
-					"animation" : "grod/town/dwellingLvl3.json",
-					"x" : 91,
-					"y" : 74,
-					"z" : 6,
-					"border" : "grod/town/border_dwellingLvl3.png",
-					"area" : "grod/town/area_dwellingLvl3.png"
-				},
-				"dwellingLvl4" : {
-					"animation" : "grod/town/dwellingLvl4.json",
-					"x" : 314,
-					"y" : 167,
-					"z" : 52,
-					"border" : "grod/town/border_dwellingLvl4.png",
-					"area" : "grod/town/area_dwellingLvl4.png"
-				},
-				"dwellingLvl5" : {
-					"animation" : "grod/town/dwellingLvl5.json",
-					"x" : 679,
-					"y" : 58,
-					"z" : 2,
-					"border" : "grod/town/border_dwellingLvl5.png",
-					"area" : "grod/town/area_dwellingLvl5.png"
-				},
-				"dwellingLvl6" : {
-					"animation" : "grod/town/dwellingLvl6.json",
-					"x" : 590,
-					"y" : 123,
-					"z" : 38,
-					"border" : "grod/town/border_dwellingLvl6.png",
-					"area" : "grod/town/area_dwellingLvl6.png"
-				},
-				"dwellingLvl7" : {
-					"animation" : "grod/town/dwellingLvl7.json",
-					"x" : 126,
-					"y" : 138,
-					"z" : 32,
-					"border" : "grod/town/border_dwellingLvl7.png",
-					"area" : "grod/town/area_dwellingLvl7.png"
-				},
-				"tavern" : {
-					"animation" : "grod/town/tavern.json",
-					"x" : 15,
-					"y" : 38,
-					"z" : 24,
-					"border" : "grod/town/border_tavern.png",
-					"area" : "grod/town/area_tavern.png"
-				},
-				"blacksmith" : {
-					"animation" : "grod/town/blacksmith.json",
-					"x" : 419,
-					"y" : 117,
-					"z" : 40,
-					"border" : "grod/town/border_blacksmith.png",
-					"area" : "grod/town/area_blacksmith.png"
-				},
-				"mageGuild1" : {
-					"animation" : "grod/town/mageGuild1.json",
-					"x" : 113,
-					"y" : 72,
-					"z" : 26,
-					"border" : "grod/town/border_mageGuild1.png",
-					"area" : "grod/town/area_mageGuild1.png"
-				},
-				"marketplace" : {
-					"animation" : "grod/town/marketplace.json",
-					"x" : 698,
-					"y" : 157,
-					"z" : 46,
-					"border" : "grod/town/border_marketplace.png",
-					"area" : "grod/town/area_marketplace.png"
-				},
-				"resourceSilo" : {
-					"animation" : "grod/town/resourceSilo.json",
-					"x" : 489,
-					"y" : 256,
-					"z" : 58,
-					"border" : "grod/town/border_resourceSilo.png",
-					"area" : "grod/town/area_resourceSilo.png"
-				},
-				"shipyard" : {
-					"animation" : "grod/town/shipyard.json",
-					"x" : 631,
-					"y" : 251,
-					"z" : 60,
-					"border" : "grod/town/border_shipyard.png",
-					"area" : "grod/town/area_shipyard.png"
-				},
-				"grail" : {
-					"animation" : "grod/town/grail.json",
-					"x" : 561,
-					"y" : 0,
-					"z" : 0,
-					"border" : "grod/town/border_grail.png",
-					"area" : "grod/town/area_grail.png"
-				},
-				"special1" : {
-					"animation" : "grod/town/special1.json",
-					"x" : 327,
-					"y" : 261,
-					"z" : 68,
-					"border" : "grod/town/border_special1.png",
-					"area" : "grod/town/area_special1.png"
-				},
-				"special2" : {
-					"animation" : "grod/town/special2.json",
-					"x" : 472,
-					"y" : 142,
-					"z" : 50,
-					"border" : "grod/town/border_special2.png",
-					"area" : "grod/town/area_special2.png"
-				},
-				"special3" : {
-					"animation" : "grod/town/special3.json",
-					"x" : 404,
-					"y" : 192,
-					"z" : 51,
-					"border" : "grod/town/border_special3.png",
-					"area" : "grod/town/area_special3.png"
-				},
-				"special4" : {
-					"animation" : "grod/town/special4.json",
-					"x" : 24,
-					"y" : 159,
-					"z" : 48,
-					"border" : "grod/town/border_special4.png",
-					"area" : "grod/town/area_special4.png"
-				},
-				"dwellingUpLvl1" : {
-					"animation" : "grod/town/dwellingUpLvl1.json",
-					"x" : 501,
-					"y" : 119,
-					"z" : 44,
-					"border" : "grod/town/border_dwellingUpLvl1.png",
-					"area" : "grod/town/area_dwellingUpLvl1.png"
-				},
-				"dwellingUpLvl2" : {
-					"animation" : "grod/town/dwellingUpLvl2.json",
-					"x" : 19,
-					"y" : 189,
-					"z" : 66,
-					"border" : "grod/town/border_dwellingUpLvl2.png",
-					"area" : "grod/town/area_dwellingUpLvl2.png"
-				},
-				"dwellingUpLvl3" : {
-					"animation" : "grod/town/dwellingUpLvl3.json",
-					"x" : 91,
-					"y" : 69,
-					"z" : 8,
-					"border" : "grod/town/border_dwellingUpLvl3.png",
-					"area" : "grod/town/area_dwellingUpLvl3.png"
-				},
-				"dwellingUpLvl4" : {
-					"animation" : "grod/town/dwellingUpLvl4.json",
-					"x" : 313,
-					"y" : 161,
-					"z" : 54,
-					"border" : "grod/town/border_dwellingUpLvl4.png",
-					"area" : "grod/town/area_dwellingUpLvl4.png"
-				},
-				"horde1" : {
-					"animation" : "grod/town/horde1.json",
-					"x" : 251,
-					"y" : 182,
-					"z" : 56,
-					"border" : "grod/town/border_horde1.png",
-					"area" : "grod/town/area_horde1.png"
-				},
-				"dwellingUpLvl5" : {
-					"animation" : "grod/town/dwellingUpLvl5.json",
-					"x" : 651,
-					"y" : 0,
-					"z" : 4,
-					"border" : "grod/town/border_dwellingUpLvl5.png",
-					"area" : "grod/town/area_dwellingUpLvl5.png"
-				},
-				"dwellingUpLvl6" : {
-					"animation" : "grod/town/dwellingUpLvl6.json",
-					"x" : 592,
-					"y" : 121,
-					"z" : 36,
-					"border" : "grod/town/border_dwellingUpLvl6.png",
-					"area" : "grod/town/area_dwellingUpLvl6.png"
-				},
-				"dwellingUpLvl7" : {
-					"animation" : "grod/town/dwellingUpLvl7.json",
-					"x" : 121,
-					"y" : 121,
-					"z" : 34,
-					"border" : "grod/town/border_dwellingUpLvl7.png",
-					"area" : "grod/town/area_dwellingUpLvl7.png"
-				},
-				"mageGuild3" : {
-					"animation" : "grod/town/mageGuild3.json",
-					"x" : 113,
-					"y" : 59,
-					"z" : 30,
-					"border" : "grod/town/border_mageGuild3.png",
-					"area" : "grod/town/area_mageGuild3.png"
-				},
-				"mageGuild2" : {
-					"animation" : "grod/town/mageGuild2.json",
-					"x" : 113,
-					"y" : 72,
-					"z" : 28,
-					"border" : "grod/town/border_mageGuild2.png",
-					"area" : "grod/town/area_mageGuild2.png"
-				},
-				"ship" : {
-					"animation" : "grod/town/shipyard.json",
-					"x" : 631,
-					"y" : 251,
-					"z" : 60,
-					"border" : "grod/town/border_shipyard.png",
-					"area" : "grod/town/area_shipyard.png",
-					"builds" : "shipyard"
-				}
-			},
-			"names" : [
-				"Bagnovo",
-				"Topelisko",
-				"Mokradla",
-				"Velesovo",
-				"Tshesavisko",
-				"Mochary",
-				"Blotnitsa",
-				"Urochisko",
-				"Zmeeyovisko",
-				"Charnolas",
-				"Vilchin",
-				"Krukovo",
-				"Grodjets",
-				"Rokitno",
-				"Olshiny",
-				"Smolno",
-				"Janikow",
-				"Komorow"
-			],
-			"townBackground" : "grod/town/background.png",
-			"guildWindow" : [
-				"grod/town/mage_window.png"
-			],
-			"guildBackground" : [
-				"TPMAGE.bmp"
-			],
-			"tavernVideo" : "TAVERN.BIK",
-			"buildingsIcons" : "grod/hall.json",
-			"hallBackground" : "grod/town/hallbg.png",
-			"hallSlots" : [
-				[
-					[
-						"villageHall",
-						"townHall",
-						"cityHall",
-						"capitol"
-					],
-					[
-						"fort",
-						"citadel",
-						"castle"
-					],
-					[
-						"tavern"
-					],
-					[
-						"blacksmith"
-					]
-				],
-				[
-					[
-						"marketplace",
-						"resourceSilo"
-					],
-					[
-						"mageGuild1",
-						"mageGuild2",
-						"mageGuild3"
-					],
-					[
-						"special1"
-					],
-					[
-						"shipyard"
-					]
-				],
-				[
-					[
-						"special2"
-					],
-					[
-						"special3"
-					],
-					[
-						"special4"
-					],
-					[
-						"horde1"
-					]
-				],
-				[
-					[
-						"dwellingLvl1",
-						"dwellingUpLvl1"
-					],
-					[
-						"dwellingLvl2",
-						"dwellingUpLvl2"
-					],
-					[
-						"dwellingLvl3",
-						"dwellingUpLvl3"
-					],
-					[
-						"dwellingLvl4",
-						"dwellingUpLvl4"
-					]
-				],
-				[
-					[
-						"dwellingLvl5",
-						"dwellingUpLvl5"
-					],
-					[
-						"dwellingLvl6",
-						"dwellingUpLvl6"
-					],
-					[
-						"dwellingLvl7",
-						"dwellingUpLvl7"
-					]
-				]
-			],
-			"creatures" : [
-				[
-					"plameta",
-					"kocmeuch"
-				],
-				[
-					"topielec",
-					"bolotnik"
-				],
-				[
-					"bludnik",
-					"blednica"
-				],
-				[
-					"lapa",
-					"czarnaLapa"
-				],
-				[
-					"latawiec",
-					"planetnik"
-				],
-				[
-					"poludnica",
-					"polnocnica"
-				],
-				[
-					"walkingHut",
-					"babaJagaHut"
-				]
-			],
-			"buildings" : {
-				"villageHall" : {
-					"name" : "Village Hall",
-					"description" : "A smoky log hall where the elders meet. Lets you build in the town and brings 500 gold per day.",
-					"mode" : "auto"
-				},
-				"townHall" : {
-					"name" : "Town Hall",
-					"description" : "A larger hall with a high roof. Brings 1000 gold per day.",
-					"cost" : {
-						"gold" : 2500
-					}
-				},
-				"cityHall" : {
-					"name" : "City Hall",
-					"description" : "The elders' manor with its bell tower. Brings 2000 gold per day.",
-					"cost" : {
-						"gold" : 5000
-					}
-				},
-				"capitol" : {
-					"name" : "Capitol",
-					"description" : "A temple of Weles with a carved horned idol. Brings 4000 gold per day.",
-					"cost" : {
-						"gold" : 10000
-					}
-				},
-				"fort" : {
-					"name" : "Fort",
-					"description" : "A low palisade of crooked stakes around the hill.",
-					"cost" : {
-						"gold" : 5000,
-						"wood" : 20,
-						"ore" : 20
-					}
-				},
-				"citadel" : {
-					"name" : "Citadel",
-					"description" : "A second, taller row of stakes and a gate tower with a Kuronoga on guard.",
-					"cost" : {
-						"gold" : 2500,
-						"ore" : 5
-					}
-				},
-				"castle" : {
-					"name" : "Castle",
-					"description" : "The full fortified grod with three watchtowers, each carrying a Kuronoga.",
-					"cost" : {
-						"gold" : 5000,
-						"wood" : 10,
-						"ore" : 10
-					}
-				},
-				"palisade1" : {
-					"name" : "Fort",
-					"description" : "A low palisade of crooked stakes around the hill.",
-					"id" : 60,
-					"mode" : "auto",
-					"requires" : [
-						"fort"
-					]
-				},
-				"palisade2" : {
-					"name" : "Citadel",
-					"description" : "A second, taller row of stakes.",
-					"id" : 61,
-					"mode" : "auto",
-					"upgrades" : "palisade1",
-					"requires" : [
-						"citadel"
-					]
-				},
-				"palisade3" : {
-					"name" : "Castle",
-					"description" : "The full fortified grod.",
-					"id" : 62,
-					"mode" : "auto",
-					"upgrades" : "palisade2",
-					"requires" : [
-						"castle"
-					]
-				},
-				"tavern" : {
-					"name" : "Tavern",
-					"description" : "A big log house built into an old tree. Raises morale of defending troops by one and lets you hire heroes.",
-					"cost" : {
-						"gold" : 500,
-						"wood" : 5
-					}
-				},
-				"blacksmith" : {
-					"name" : "Blacksmith",
-					"description" : "The village smithy. Sells the Ballista.",
-					"cost" : {
-						"gold" : 1000,
-						"wood" : 5
-					},
-					"warMachine" : "ballista"
-				},
-				"marketplace" : {
-					"name" : "Marketplace",
-					"description" : "Stalls of furs, honey and amber where resources can be traded.",
-					"cost" : {
-						"gold" : 500,
-						"wood" : 5
-					}
-				},
-				"resourceSilo" : {
-					"name" : "Resource Silo",
-					"description" : "A woodpile and a heap of fieldstone. Produces two wood and two ore per day.",
-					"cost" : {
-						"gold" : 5000,
-						"ore" : 5
-					},
-					"produce" : {
-						"wood" : 2,
-						"ore" : 2
-					}
-				},
-				"mageGuild1" : {
-					"name" : "Mage Guild Level 1",
-					"description" : "The bog witch's cottage. Teaches level 1 spells.",
-					"cost" : {
-						"gold" : 2000,
-						"wood" : 5,
-						"ore" : 5
-					}
-				},
-				"mageGuild2" : {
-					"name" : "Mage Guild Level 2",
-					"description" : "Another clumsy floor of herbs and bones. Teaches level 2 spells.",
-					"cost" : {
-						"gold" : 1000,
-						"wood" : 5,
-						"ore" : 5,
-						"mercury" : 4,
-						"sulfur" : 4,
-						"crystal" : 4,
-						"gems" : 4
-					}
-				},
-				"mageGuild3" : {
-					"name" : "Mage Guild Level 3",
-					"description" : "The top floor, lit green from inside. Teaches level 3 spells.",
-					"cost" : {
-						"gold" : 1000,
-						"wood" : 5,
-						"ore" : 5,
-						"mercury" : 6,
-						"sulfur" : 6,
-						"crystal" : 6,
-						"gems" : 6
-					}
-				},
-				"shipyard" : {
-					"name" : "Shipyard",
-					"description" : "A jetty with dugout boats. Builds ships.",
-					"cost" : {
-						"gold" : 2000,
-						"wood" : 20
-					}
-				},
-				"ship" : {
-					"name" : "Ship",
-					"description" : ""
-				},
-				"horde1" : {
-					"name" : "Marzanna's Pyre",
-					"description" : "The straw Marzanna is burned here at winter's end. Buy her for 1000 gold and all enemy units have -1 speed in battle, or burn her and move further on land until the end of the week.",
-					"cost" : {
-						"gold" : 1000
-					},
-					"requires" : [
-						"dwellingLvl1"
-					],
-					"warMachine" : "marzannaDoll",
-					"configuration" : {
-						"visitMode" : "bonus",
-						"rewards" : [
-							{
-								"message" : "You throw the straw Marzanna into the fire and winter burns away with her. Spring opens the roads ahead of you for the rest of the week.",
-								"movePoints" : 400,
-								"bonuses" : [
-									{
-										"type" : "MOVEMENT",
-										"subtype" : "heroMovementLand",
-										"val" : 400,
-										"stacking" : "stables",
-										"valueType" : "ADDITIVE_VALUE",
-										"duration" : "ONE_WEEK"
-									}
-								]
-							}
-						]
-					},
-					"mapObjectLikeBonuses" : "stables"
-				},
-				"special1" : {
-					"name" : "Bog Paths",
-					"description" : "The witch knows the hidden paths through the bog. Rough ground slows all your heroes less, as if their Pathfinding were one level better.",
-					"cost" : {
-						"gold" : 2000,
-						"wood" : 5,
-						"ore" : 5
-					},
-					"requires" : [
-						"mageGuild1"
-					],
-					"bonuses" : [
-						{
-							"type" : "ROUGH_TERRAIN_DISCOUNT",
-							"val" : 25,
-							"propagator" : "PLAYER"
-						}
-					]
-				},
-				"special2" : {
-					"name" : "Ancestor Totem",
-					"description" : "A carved totem of the ancestors. A visiting hero who leaves an offering gains +1 luck until the next battle.",
-					"cost" : {
-						"gold" : 1000,
-						"ore" : 5
-					},
-					"requires" : [
-						"villageHall"
-					],
-					"configuration" : {
-						"visitMode" : "bonus",
-						"rewards" : [
-							{
-								"message" : "You leave bread and mead at the totem. The ancestors are pleased: +1 luck until your next battle.",
-								"bonuses" : [
-									{
-										"type" : "LUCK",
-										"val" : 1,
-										"duration" : "ONE_BATTLE"
-									}
-								]
-							}
-						]
-					}
-				},
-				"special3" : {
-					"name" : "Stone of Weles",
-					"description" : "A blood-marked rune stone beside the gallows. Troops sacrificed here are paid back in resources.",
-					"cost" : {
-						"gold" : 1000,
-						"ore" : 5
-					},
-					"requires" : [
-						"dwellingLvl4"
-					],
-					"marketModes" : [
-						"creature-resource"
-					]
-				},
-				"special4" : {
-					"name" : "Skarbnik's Mine",
-					"description" : "The mine spirit Skarbnik lets a little of his gold out every day: +500 gold per day.",
-					"cost" : {
-						"gold" : 5000,
-						"wood" : 10,
-						"ore" : 10
-					},
-					"requires" : [
-						"cityHall"
-					],
-					"produce" : {
-						"gold" : 500
-					}
-				},
-				"grail" : {
-					"name" : "Oak of Weles",
-					"description" : "The sacred oak of Weles. +5000 gold per day, and all your heroes move over land as on a cobbled road.",
-					"mode" : "grail",
-					"produce" : {
-						"gold" : 5000
-					},
-					"bonuses" : [
-						{
-							"type" : "BASE_TILE_MOVEMENT_COST",
-							"val" : -25,
-							"propagator" : "PLAYER"
-						},
-						{
-							"type" : "ROUGH_TERRAIN_DISCOUNT",
-							"val" : 125,
-							"propagator" : "PLAYER"
-						}
-					]
-				},
-				"dwellingLvl1" : {
-					"name" : "Smoke Hut",
-					"description" : "A sooty chimneyless hut. Broomlings live here.",
-					"cost" : {
-						"gold" : 400,
-						"wood" : 5,
-						"ore" : 5
-					},
-					"requires" : [
-						"fort"
-					]
-				},
-				"dwellingLvl2" : {
-					"name" : "Drowning Pool",
-					"description" : "A reedy pool around a drowned stump. Drowners rise from it.",
-					"cost" : {
-						"gold" : 1000,
-						"wood" : 5
-					},
-					"requires" : [
-						"dwellingLvl1"
-					]
-				},
-				"dwellingLvl3" : {
-					"name" : "Wandering Woods",
-					"description" : "Misty woods with floating lights. Wisps gather here.",
-					"cost" : {
-						"gold" : 1500,
-						"wood" : 5,
-						"ore" : 5
-					},
-					"requires" : [
-						"dwellingLvl1"
-					]
-				},
-				"dwellingLvl4" : {
-					"name" : "Gallows",
-					"description" : "The crossroads gallows. Severed hands crawl from beneath it.",
-					"cost" : {
-						"gold" : 2000,
-						"wood" : 5,
-						"ore" : 5
-					},
-					"requires" : [
-						"dwellingLvl2"
-					]
-				},
-				"dwellingLvl5" : {
-					"name" : "Nest",
-					"description" : "A nest in a lightning-split oak. Kitelings roost here.",
-					"cost" : {
-						"gold" : 2000,
-						"wood" : 10,
-						"ore" : 20
-					},
-					"requires" : [
-						"allOf",
-						[
-							"mageGuild1"
-						],
-						[
-							"dwellingLvl2"
-						]
-					]
-				},
-				"dwellingLvl6" : {
-					"name" : "Rye Field",
-					"description" : "A rye field with a scarecrow at the forest edge. Noonwraiths walk here at noon.",
-					"cost" : {
-						"gold" : 6000,
-						"wood" : 10,
-						"ore" : 10
-					},
-					"requires" : [
-						"allOf",
-						[
-							"dwellingLvl4"
-						],
-						[
-							"dwellingLvl5"
-						]
-					]
-				},
-				"dwellingLvl7" : {
-					"name" : "Jaga's Clearing",
-					"description" : "A clearing with chicken-foot prints in the mud. The Kuronogi come here.",
-					"cost" : {
-						"gold" : 10000,
-						"wood" : 25,
-						"ore" : 25
-					},
-					"requires" : [
-						"dwellingLvl6"
-					]
-				},
-				"dwellingUpLvl1" : {
-					"name" : "Great Smoke Hut",
-					"description" : "A bigger hut with the stove glowing through the door. Mucklings live here.",
-					"cost" : {
-						"gold" : 1000,
-						"wood" : 5,
-						"ore" : 5
-					},
-					"upgrades" : "dwellingLvl1"
-				},
-				"dwellingUpLvl2" : {
-					"name" : "Black Drowning Pool",
-					"description" : "Darker water, where the drowned lie long enough for the bog to take them. Hands black with mud reach out of it, and Bolotniks rise here.",
-					"cost" : {
-						"gold" : 1000,
-						"wood" : 5,
-						"ore" : 5
-					},
-					"upgrades" : "dwellingLvl2"
-				},
-				"dwellingUpLvl3" : {
-					"name" : "Wisp Trail",
-					"description" : "More lights and a wisp path into the trees. Wisp Maidens gather here.",
-					"cost" : {
-						"gold" : 1500,
-						"wood" : 5,
-						"ore" : 5
-					},
-					"upgrades" : "dwellingLvl3"
-				},
-				"dwellingUpLvl4" : {
-					"name" : "Hanged Man's Hill",
-					"description" : "Two gallows and crows. Black Wapas crawl from beneath them.",
-					"cost" : {
-						"gold" : 2000,
-						"wood" : 10,
-						"ore" : 10
-					},
-					"upgrades" : "dwellingLvl4",
-					"requires" : [
-						"special2"
-					]
-				},
-				"dwellingUpLvl5" : {
-					"name" : "Storm Nest",
-					"description" : "A storm cloud over the split oak. Planetniks roost here.",
-					"cost" : {
-						"gold" : 2000,
-						"wood" : 5,
-						"ore" : 10
-					},
-					"upgrades" : "dwellingLvl5"
-				},
-				"dwellingUpLvl6" : {
-					"name" : "Midnight Field",
-					"description" : "The same field at midnight. Nightwraiths walk here.",
-					"cost" : {
-						"gold" : 3000,
-						"wood" : 15,
-						"ore" : 10
-					},
-					"upgrades" : "dwellingLvl6"
-				},
-				"dwellingUpLvl7" : {
-					"name" : "Skull Fence",
-					"description" : "Baba Jaga's skull fence with glowing eyes. The Kuromory come here.",
-					"cost" : {
-						"gold" : 15000,
-						"wood" : 25,
-						"ore" : 25
-					},
-					"upgrades" : "dwellingLvl7"
-				}
-			},
-			"siege" : {
-				"shooter" : "babaJagaHut",
-				"imagePrefix" : "SGGR",
-				"gate" : {
-					"arch" : {
-						"x" : 469,
-						"y" : 162
-					},
-					"gate" : {
-						"x" : 356,
-						"y" : 225
-					}
-				},
-				"moat" : {
-					"bank" : {
-						"x" : 0,
-						"y" : 0
-					},
-					"moat" : {
-						"x" : 0,
-						"y" : 0
-					}
-				},
-				"static" : {
-					"background" : {
-						"x" : 594,
-						"y" : 20
-					},
-					"top" : {
-						"x" : 505,
-						"y" : 117
-					},
-					"bottom" : {
-						"x" : 520,
-						"y" : 335
-					}
-				},
-				"towers" : {
-					"top" : {
-						"tower" : {
-							"x" : 528,
-							"y" : 21
-						},
-						"battlement" : {
-							"x" : 562,
-							"y" : 38
-						},
-						"creature" : {
-							"x" : 360,
-							"y" : -174
-						}
-					},
-					"keep" : {
-						"tower" : {
-							"x" : 635,
-							"y" : 205
-						},
-						"battlement" : {
-							"x" : 750,
-							"y" : 240
-						},
-						"creature" : {
-							"x" : 556,
-							"y" : 26
-						}
-					},
-					"bottom" : {
-						"tower" : {
-							"x" : 499,
-							"y" : 388
-						},
-						"battlement" : {
-							"x" : 613,
-							"y" : 441
-						},
-						"creature" : {
-							"x" : 409,
-							"y" : 230
-						}
-					}
-				},
-				"walls" : {
-					"upper" : {
-						"x" : 482,
-						"y" : 40
-					},
-					"upperMid" : {
-						"x" : 488,
-						"y" : 149
-					},
-					"bottomMid" : {
-						"x" : 491,
-						"y" : 310
-					},
-					"bottom" : {
-						"x" : 553,
-						"y" : 414
-					}
-				},
-				"towerIconLarge" : "grod/icons/tower_large.png",
-				"towerIconSmall" : "grod/icons/tower_small.png"
-			},
-			"defaultTavern" : 5,
-			"guildSpells" : {
-				"bless" : 3,
-				"bloodlust" : 10,
-				"cure" : 4,
-				"curse" : 20,
-				"dispel" : 5,
-				"haste" : 8,
-				"magicArrow" : 15,
-				"protectAir" : 5,
-				"protectFire" : 5,
-				"shield" : 8,
-				"slow" : 15,
-				"stoneSkin" : 12,
-				"summonBoat" : 5,
-				"viewAir" : 3,
-				"viewEarth" : 5,
-				"disguise" : 3,
-				"disruptingRay" : 10,
-				"fireWall" : 3,
-				"fortune" : 2,
-				"iceBolt" : 15,
-				"lightningBolt" : 12,
-				"precision" : 5,
-				"quicksand" : 20,
-				"removeObstacle" : 5,
-				"scuttleBoat" : 5,
-				"visions" : 5,
-				"weakness" : 18,
-				"deathRipple" : 0,
-				"airShield" : 5,
-				"animateDead" : 0,
-				"antiMagic" : 8,
-				"earthquake" : 6,
-				"fireball" : 5,
-				"forceField" : 8,
-				"forgetfulness" : 20,
-				"frostRing" : 12,
-				"hypnotize" : 10,
-				"landMine" : 15,
-				"mirth" : 2,
-				"misfortune" : 18,
-				"teleport" : 8,
-				"destroyUndead" : 0
-			},
-			"horde" : [
-				-1,
-				-1
-			],
-			"mageGuild" : 3,
-			"guildSpellPositions" : [
-				[
-					{
-						"x" : 222,
-						"y" : 445
-					},
-					{
-						"x" : 312,
-						"y" : 445
-					},
-					{
-						"x" : 402,
-						"y" : 445
-					},
-					{
-						"x" : 520,
-						"y" : 445
-					},
-					{
-						"x" : 610,
-						"y" : 445
-					},
-					{
-						"x" : 700,
-						"y" : 445
-					}
-				],
-				[
-					{
-						"x" : 48,
-						"y" : 53
-					},
-					{
-						"x" : 48,
-						"y" : 147
-					},
-					{
-						"x" : 48,
-						"y" : 241
-					},
-					{
-						"x" : 48,
-						"y" : 335
-					},
-					{
-						"x" : 48,
-						"y" : 429
-					}
-				],
-				[
-					{
-						"x" : 570,
-						"y" : 82
-					},
-					{
-						"x" : 672,
-						"y" : 82
-					},
-					{
-						"x" : 570,
-						"y" : 157
-					},
-					{
-						"x" : 672,
-						"y" : 157
-					}
-				]
-			],
-			"guildWindowPosition" : {
-				"x" : 332,
-				"y" : 76
-			},
-			"moatAbility" : "grodMoat"
-		}
-	}
+ "grod": {
+  "name": "Grod",
+  "description": "The old Slavs of the bogs and forests never accepted the baptism, the towns, the roads or the king's law. They keep faith with Weles, lord of the underworld and the marshes, and with the creatures that prey on travelers, farmers and villages.",
+  "nativeTerrain": [
+   "swamp"
+  ],
+  "alignment": "evil",
+  "creatureBackground": {
+   "120px": "grod/icons/crbg120.png",
+   "130px": "grod/icons/crbg130.png"
+  },
+  "boat": "boatFortress",
+  "puzzleMap": {
+   "prefix": "PUZGRD",
+   "pieces": [
+    {
+     "x": 451,
+     "y": 397,
+     "index": 6
+    },
+    {
+     "x": 43,
+     "y": 19,
+     "index": 20
+    },
+    {
+     "x": 111,
+     "y": 118,
+     "index": 28
+    },
+    {
+     "x": 342,
+     "y": 35,
+     "index": 36
+    },
+    {
+     "x": 33,
+     "y": 221,
+     "index": 40
+    },
+    {
+     "x": 246,
+     "y": 297,
+     "index": 27
+    },
+    {
+     "x": 270,
+     "y": 307,
+     "index": 5
+    },
+    {
+     "x": 7,
+     "y": 351,
+     "index": 34
+    },
+    {
+     "x": 301,
+     "y": 401,
+     "index": 18
+    },
+    {
+     "x": 447,
+     "y": 233,
+     "index": 39
+    },
+    {
+     "x": 250,
+     "y": 412,
+     "index": 16
+    },
+    {
+     "x": 286,
+     "y": 515,
+     "index": 33
+    },
+    {
+     "x": 188,
+     "y": 435,
+     "index": 13
+    },
+    {
+     "x": 244,
+     "y": 43,
+     "index": 10
+    },
+    {
+     "x": 157,
+     "y": 497,
+     "index": 26
+    },
+    {
+     "x": 472,
+     "y": 507,
+     "index": 35
+    },
+    {
+     "x": 473,
+     "y": 437,
+     "index": 4
+    },
+    {
+     "x": 122,
+     "y": 56,
+     "index": 42
+    },
+    {
+     "x": 30,
+     "y": 487,
+     "index": 25
+    },
+    {
+     "x": 7,
+     "y": 8,
+     "index": 11
+    },
+    {
+     "x": 7,
+     "y": 310,
+     "index": 46
+    },
+    {
+     "x": 194,
+     "y": 377,
+     "index": 41
+    },
+    {
+     "x": 7,
+     "y": 425,
+     "index": 31
+    },
+    {
+     "x": 84,
+     "y": 144,
+     "index": 1
+    },
+    {
+     "x": 554,
+     "y": 8,
+     "index": 15
+    },
+    {
+     "x": 7,
+     "y": 179,
+     "index": 32
+    },
+    {
+     "x": 332,
+     "y": 34,
+     "index": 3
+    },
+    {
+     "x": 112,
+     "y": 8,
+     "index": 22
+    },
+    {
+     "x": 376,
+     "y": 8,
+     "index": 9
+    },
+    {
+     "x": 192,
+     "y": 8,
+     "index": 19
+    },
+    {
+     "x": 35,
+     "y": 196,
+     "index": 24
+    },
+    {
+     "x": 163,
+     "y": 193,
+     "index": 45
+    },
+    {
+     "x": 568,
+     "y": 190,
+     "index": 17
+    },
+    {
+     "x": 226,
+     "y": 264,
+     "index": 38
+    },
+    {
+     "x": 369,
+     "y": 281,
+     "index": 7
+    },
+    {
+     "x": 248,
+     "y": 350,
+     "index": 48
+    },
+    {
+     "x": 566,
+     "y": 205,
+     "index": 43
+    },
+    {
+     "x": 331,
+     "y": 126,
+     "index": 29
+    },
+    {
+     "x": 337,
+     "y": 90,
+     "index": 14
+    },
+    {
+     "x": 121,
+     "y": 31,
+     "index": 12
+    },
+    {
+     "x": 507,
+     "y": 48,
+     "index": 44
+    },
+    {
+     "x": 124,
+     "y": 359,
+     "index": 47
+    },
+    {
+     "x": 394,
+     "y": 20,
+     "index": 37
+    },
+    {
+     "x": 574,
+     "y": 65,
+     "index": 23
+    },
+    {
+     "x": 46,
+     "y": 77,
+     "index": 2
+    },
+    {
+     "x": 438,
+     "y": 362,
+     "index": 30
+    },
+    {
+     "x": 7,
+     "y": 60,
+     "index": 21
+    },
+    {
+     "x": 222,
+     "y": 464,
+     "index": 8
+    }
+   ]
+  },
+  "town": {
+   "mapObject": {
+    "templates": {
+     "village": {
+      "animation": "grod/map/map_village.json",
+      "mask": [
+       "000000",
+       "000000",
+       "0VVVV0",
+       "VVBBBV",
+       "VBBBBB",
+       "VBBABB"
+      ],
+      "visitableFrom": [
+       "---",
+       "-+-",
+       "+++"
+      ]
+     },
+     "fort": {
+      "animation": "grod/map/map_fort.json",
+      "mask": [
+       "000000",
+       "000000",
+       "0VVVV0",
+       "VVBBBV",
+       "VBBBBB",
+       "VBBABB"
+      ],
+      "visitableFrom": [
+       "---",
+       "-+-",
+       "+++"
+      ]
+     },
+     "citadel": {
+      "animation": "grod/map/map_citadel.json",
+      "mask": [
+       "000000",
+       "000000",
+       "0VVVV0",
+       "VVBBBV",
+       "VBBBBB",
+       "VBBABB"
+      ],
+      "visitableFrom": [
+       "---",
+       "-+-",
+       "+++"
+      ]
+     },
+     "castle": {
+      "animation": "grod/map/map_castle.json",
+      "mask": [
+       "000000",
+       "000000",
+       "0VVVV0",
+       "VVBBBV",
+       "VBBBBB",
+       "VBBABB"
+      ],
+      "visitableFrom": [
+       "---",
+       "-+-",
+       "+++"
+      ]
+     },
+     "capitol": {
+      "animation": "grod/map/map_capitol.json",
+      "mask": [
+       "000000",
+       "000000",
+       "0VVVV0",
+       "VVBBBV",
+       "VBBBBB",
+       "VBBABB"
+      ],
+      "visitableFrom": [
+       "---",
+       "-+-",
+       "+++"
+      ]
+     }
+    }
+   },
+   "icons": {
+    "village": {
+     "normal": {
+      "small": "grod/icons/village_small.png",
+      "large": "grod/icons/village_large.png"
+     },
+     "built": {
+      "small": "grod/icons/village_small.png",
+      "large": "grod/icons/village_large.png"
+     }
+    },
+    "fort": {
+     "normal": {
+      "small": "grod/icons/fort_small.png",
+      "large": "grod/icons/fort_large.png"
+     },
+     "built": {
+      "small": "grod/icons/fort_small.png",
+      "large": "grod/icons/fort_large.png"
+     }
+    }
+   },
+   "musicTheme": [
+    "music/grod/GrodTown"
+   ],
+   "structures": {
+    "villageHall": {
+     "animation": "grod/town/villageHall.json",
+     "x": 356,
+     "y": 50,
+     "z": 10,
+     "border": "grod/town/border_villageHall.png",
+     "area": "grod/town/area_villageHall.png"
+    },
+    "townHall": {
+     "animation": "grod/town/townHall.json",
+     "x": 54,
+     "y": 18,
+     "z": 12,
+     "border": "grod/town/border_townHall.png",
+     "area": "grod/town/area_townHall.png"
+    },
+    "cityHall": {
+     "animation": "grod/town/cityHall.json",
+     "x": 54,
+     "y": 18,
+     "z": 14,
+     "border": "grod/town/border_cityHall.png",
+     "area": "grod/town/area_cityHall.png"
+    },
+    "capitol": {
+     "animation": "grod/town/capitol.json",
+     "x": 54,
+     "y": 3,
+     "z": 16,
+     "border": "grod/town/border_capitol.png",
+     "area": "grod/town/area_capitol.png"
+    },
+    "palisade1": {
+     "animation": "grod/town/palisade1.json",
+     "x": 400,
+     "y": 100,
+     "z": 0
+    },
+    "palisade2": {
+     "animation": "grod/town/palisade2.json",
+     "x": 400,
+     "y": 100,
+     "z": 0
+    },
+    "palisade3": {
+     "animation": "grod/town/palisade3.json",
+     "x": 400,
+     "y": 100,
+     "z": 0
+    },
+    "fort": {
+     "animation": "grod/town/fort.json",
+     "x": 300,
+     "y": 67,
+     "z": 18,
+     "border": "grod/town/border_fort.png",
+     "area": "grod/town/area_fort.png"
+    },
+    "citadel": {
+     "animation": "grod/town/citadel.json",
+     "x": 300,
+     "y": 19,
+     "z": 20,
+     "border": "grod/town/border_citadel.png",
+     "area": "grod/town/area_citadel.png"
+    },
+    "castle": {
+     "animation": "grod/town/castle.json",
+     "x": 300,
+     "y": 13,
+     "z": 22,
+     "border": "grod/town/border_castle.png",
+     "area": "grod/town/area_castle.png"
+    },
+    "dwellingLvl1": {
+     "animation": "grod/town/dwellingLvl1.json",
+     "x": 502,
+     "y": 152,
+     "z": 42,
+     "border": "grod/town/border_dwellingLvl1.png",
+     "area": "grod/town/area_dwellingLvl1.png"
+    },
+    "dwellingLvl2": {
+     "animation": "grod/town/dwellingLvl2.json",
+     "x": 66,
+     "y": 189,
+     "z": 64,
+     "border": "grod/town/border_dwellingLvl2.png",
+     "area": "grod/town/area_dwellingLvl2.png"
+    },
+    "dwellingLvl3": {
+     "animation": "grod/town/dwellingLvl3.json",
+     "x": 91,
+     "y": 74,
+     "z": 6,
+     "border": "grod/town/border_dwellingLvl3.png",
+     "area": "grod/town/area_dwellingLvl3.png"
+    },
+    "dwellingLvl4": {
+     "animation": "grod/town/dwellingLvl4.json",
+     "x": 314,
+     "y": 167,
+     "z": 52,
+     "border": "grod/town/border_dwellingLvl4.png",
+     "area": "grod/town/area_dwellingLvl4.png"
+    },
+    "dwellingLvl5": {
+     "animation": "grod/town/dwellingLvl5.json",
+     "x": 679,
+     "y": 58,
+     "z": 2,
+     "border": "grod/town/border_dwellingLvl5.png",
+     "area": "grod/town/area_dwellingLvl5.png"
+    },
+    "dwellingLvl6": {
+     "animation": "grod/town/dwellingLvl6.json",
+     "x": 590,
+     "y": 123,
+     "z": 38,
+     "border": "grod/town/border_dwellingLvl6.png",
+     "area": "grod/town/area_dwellingLvl6.png"
+    },
+    "dwellingLvl7": {
+     "animation": "grod/town/dwellingLvl7.json",
+     "x": 126,
+     "y": 138,
+     "z": 32,
+     "border": "grod/town/border_dwellingLvl7.png",
+     "area": "grod/town/area_dwellingLvl7.png"
+    },
+    "tavern": {
+     "animation": "grod/town/tavern.json",
+     "x": 15,
+     "y": 38,
+     "z": 24,
+     "border": "grod/town/border_tavern.png",
+     "area": "grod/town/area_tavern.png"
+    },
+    "blacksmith": {
+     "animation": "grod/town/blacksmith.json",
+     "x": 419,
+     "y": 117,
+     "z": 40,
+     "border": "grod/town/border_blacksmith.png",
+     "area": "grod/town/area_blacksmith.png"
+    },
+    "mageGuild1": {
+     "animation": "grod/town/mageGuild1.json",
+     "x": 113,
+     "y": 72,
+     "z": 26,
+     "border": "grod/town/border_mageGuild1.png",
+     "area": "grod/town/area_mageGuild1.png"
+    },
+    "marketplace": {
+     "animation": "grod/town/marketplace.json",
+     "x": 698,
+     "y": 157,
+     "z": 46,
+     "border": "grod/town/border_marketplace.png",
+     "area": "grod/town/area_marketplace.png"
+    },
+    "resourceSilo": {
+     "animation": "grod/town/resourceSilo.json",
+     "x": 489,
+     "y": 256,
+     "z": 58,
+     "border": "grod/town/border_resourceSilo.png",
+     "area": "grod/town/area_resourceSilo.png"
+    },
+    "shipyard": {
+     "animation": "grod/town/shipyard.json",
+     "x": 631,
+     "y": 251,
+     "z": 60,
+     "border": "grod/town/border_shipyard.png",
+     "area": "grod/town/area_shipyard.png"
+    },
+    "grail": {
+     "animation": "grod/town/grail.json",
+     "x": 561,
+     "y": 0,
+     "z": 0,
+     "border": "grod/town/border_grail.png",
+     "area": "grod/town/area_grail.png"
+    },
+    "special1": {
+     "animation": "grod/town/special1.json",
+     "x": 327,
+     "y": 261,
+     "z": 68,
+     "border": "grod/town/border_special1.png",
+     "area": "grod/town/area_special1.png"
+    },
+    "special2": {
+     "animation": "grod/town/special2.json",
+     "x": 472,
+     "y": 142,
+     "z": 50,
+     "border": "grod/town/border_special2.png",
+     "area": "grod/town/area_special2.png"
+    },
+    "special3": {
+     "animation": "grod/town/special3.json",
+     "x": 404,
+     "y": 192,
+     "z": 51,
+     "border": "grod/town/border_special3.png",
+     "area": "grod/town/area_special3.png"
+    },
+    "special4": {
+     "animation": "grod/town/special4.json",
+     "x": 24,
+     "y": 159,
+     "z": 48,
+     "border": "grod/town/border_special4.png",
+     "area": "grod/town/area_special4.png"
+    },
+    "dwellingUpLvl1": {
+     "animation": "grod/town/dwellingUpLvl1.json",
+     "x": 501,
+     "y": 119,
+     "z": 44,
+     "border": "grod/town/border_dwellingUpLvl1.png",
+     "area": "grod/town/area_dwellingUpLvl1.png"
+    },
+    "dwellingUpLvl2": {
+     "animation": "grod/town/dwellingUpLvl2.json",
+     "x": 19,
+     "y": 189,
+     "z": 66,
+     "border": "grod/town/border_dwellingUpLvl2.png",
+     "area": "grod/town/area_dwellingUpLvl2.png"
+    },
+    "dwellingUpLvl3": {
+     "animation": "grod/town/dwellingUpLvl3.json",
+     "x": 91,
+     "y": 69,
+     "z": 8,
+     "border": "grod/town/border_dwellingUpLvl3.png",
+     "area": "grod/town/area_dwellingUpLvl3.png"
+    },
+    "dwellingUpLvl4": {
+     "animation": "grod/town/dwellingUpLvl4.json",
+     "x": 313,
+     "y": 161,
+     "z": 54,
+     "border": "grod/town/border_dwellingUpLvl4.png",
+     "area": "grod/town/area_dwellingUpLvl4.png"
+    },
+    "horde1": {
+     "animation": "grod/town/horde1.json",
+     "x": 251,
+     "y": 182,
+     "z": 56,
+     "border": "grod/town/border_horde1.png",
+     "area": "grod/town/area_horde1.png"
+    },
+    "dwellingUpLvl5": {
+     "animation": "grod/town/dwellingUpLvl5.json",
+     "x": 651,
+     "y": 0,
+     "z": 4,
+     "border": "grod/town/border_dwellingUpLvl5.png",
+     "area": "grod/town/area_dwellingUpLvl5.png"
+    },
+    "dwellingUpLvl6": {
+     "animation": "grod/town/dwellingUpLvl6.json",
+     "x": 592,
+     "y": 121,
+     "z": 36,
+     "border": "grod/town/border_dwellingUpLvl6.png",
+     "area": "grod/town/area_dwellingUpLvl6.png"
+    },
+    "dwellingUpLvl7": {
+     "animation": "grod/town/dwellingUpLvl7.json",
+     "x": 121,
+     "y": 121,
+     "z": 34,
+     "border": "grod/town/border_dwellingUpLvl7.png",
+     "area": "grod/town/area_dwellingUpLvl7.png"
+    },
+    "mageGuild3": {
+     "animation": "grod/town/mageGuild3.json",
+     "x": 113,
+     "y": 59,
+     "z": 30,
+     "border": "grod/town/border_mageGuild3.png",
+     "area": "grod/town/area_mageGuild3.png"
+    },
+    "mageGuild2": {
+     "animation": "grod/town/mageGuild2.json",
+     "x": 113,
+     "y": 72,
+     "z": 28,
+     "border": "grod/town/border_mageGuild2.png",
+     "area": "grod/town/area_mageGuild2.png"
+    },
+    "ship": {
+     "animation": "grod/town/shipyard.json",
+     "x": 631,
+     "y": 251,
+     "z": 60,
+     "border": "grod/town/border_shipyard.png",
+     "area": "grod/town/area_shipyard.png",
+     "builds": "shipyard"
+    }
+   },
+   "names": [
+    "Bagnovo",
+    "Topelisko",
+    "Mokradla",
+    "Velesovo",
+    "Tshesavisko",
+    "Mochary",
+    "Blotnitsa",
+    "Urochisko",
+    "Zmeeyovisko",
+    "Charnolas",
+    "Vilchin",
+    "Krukovo",
+    "Grodjets",
+    "Rokitno",
+    "Olshiny",
+    "Smolno",
+    "Janikow",
+    "Komorow"
+   ],
+   "townBackground": "grod/town/background.png",
+   "guildWindow": [
+    "grod/town/mage_window.png"
+   ],
+   "guildBackground": [
+    "TPMAGE.bmp"
+   ],
+   "tavernVideo": "TAVERN.BIK",
+   "buildingsIcons": "grod/hall.json",
+   "hallBackground": "grod/town/hallbg.png",
+   "hallSlots": [
+    [
+     [
+      "villageHall",
+      "townHall",
+      "cityHall",
+      "capitol"
+     ],
+     [
+      "fort",
+      "citadel",
+      "castle"
+     ],
+     [
+      "tavern"
+     ],
+     [
+      "blacksmith"
+     ]
+    ],
+    [
+     [
+      "marketplace",
+      "resourceSilo"
+     ],
+     [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3"
+     ],
+     [
+      "special1"
+     ],
+     [
+      "shipyard"
+     ]
+    ],
+    [
+     [
+      "special2"
+     ],
+     [
+      "special3"
+     ],
+     [
+      "special4"
+     ],
+     [
+      "horde1"
+     ]
+    ],
+    [
+     [
+      "dwellingLvl1",
+      "dwellingUpLvl1"
+     ],
+     [
+      "dwellingLvl2",
+      "dwellingUpLvl2"
+     ],
+     [
+      "dwellingLvl3",
+      "dwellingUpLvl3"
+     ],
+     [
+      "dwellingLvl4",
+      "dwellingUpLvl4"
+     ]
+    ],
+    [
+     [
+      "dwellingLvl5",
+      "dwellingUpLvl5"
+     ],
+     [
+      "dwellingLvl6",
+      "dwellingUpLvl6"
+     ],
+     [
+      "dwellingLvl7",
+      "dwellingUpLvl7"
+     ]
+    ]
+   ],
+   "creatures": [
+    [
+     "plameta",
+     "kocmeuch"
+    ],
+    [
+     "topielec",
+     "bolotnik"
+    ],
+    [
+     "bludnik",
+     "blednica"
+    ],
+    [
+     "lapa",
+     "czarnaLapa"
+    ],
+    [
+     "latawiec",
+     "planetnik"
+    ],
+    [
+     "poludnica",
+     "polnocnica"
+    ],
+    [
+     "walkingHut",
+     "babaJagaHut"
+    ]
+   ],
+   "buildings": {
+    "villageHall": {
+     "name": "Village Hall",
+     "description": "A smoky log hall where the elders meet. Lets you build in the town and brings 500 gold per day.",
+     "mode": "auto"
+    },
+    "townHall": {
+     "name": "Town Hall",
+     "description": "A larger hall with a high roof. Brings 1000 gold per day.",
+     "cost": {
+      "gold": 2500
+     }
+    },
+    "cityHall": {
+     "name": "City Hall",
+     "description": "The elders' manor with its bell tower. Brings 2000 gold per day.",
+     "cost": {
+      "gold": 5000
+     }
+    },
+    "capitol": {
+     "name": "Capitol",
+     "description": "A temple of Weles with a carved horned idol. Brings 4000 gold per day.",
+     "cost": {
+      "gold": 10000
+     }
+    },
+    "fort": {
+     "name": "Fort",
+     "description": "A low palisade of crooked stakes around the hill.",
+     "cost": {
+      "gold": 5000,
+      "wood": 20,
+      "ore": 20
+     }
+    },
+    "citadel": {
+     "name": "Citadel",
+     "description": "A second, taller row of stakes and a gate tower with a Kuronoga on guard.",
+     "cost": {
+      "gold": 2500,
+      "ore": 5
+     }
+    },
+    "castle": {
+     "name": "Castle",
+     "description": "The full fortified grod with three watchtowers, each carrying a Kuronoga.",
+     "cost": {
+      "gold": 5000,
+      "wood": 10,
+      "ore": 10
+     }
+    },
+    "palisade1": {
+     "name": "Fort",
+     "description": "A low palisade of crooked stakes around the hill.",
+     "id": 60,
+     "mode": "auto",
+     "requires": [
+      "fort"
+     ]
+    },
+    "palisade2": {
+     "name": "Citadel",
+     "description": "A second, taller row of stakes.",
+     "id": 61,
+     "mode": "auto",
+     "upgrades": "palisade1",
+     "requires": [
+      "citadel"
+     ]
+    },
+    "palisade3": {
+     "name": "Castle",
+     "description": "The full fortified grod.",
+     "id": 62,
+     "mode": "auto",
+     "upgrades": "palisade2",
+     "requires": [
+      "castle"
+     ]
+    },
+    "tavern": {
+     "name": "Tavern",
+     "description": "A big log house built into an old tree. Raises morale of defending troops by one and lets you hire heroes.",
+     "cost": {
+      "gold": 500,
+      "wood": 5
+     }
+    },
+    "blacksmith": {
+     "name": "Blacksmith",
+     "description": "The village smithy. Sells the Ballista.",
+     "cost": {
+      "gold": 1000,
+      "wood": 5
+     },
+     "warMachine": "ballista"
+    },
+    "marketplace": {
+     "name": "Marketplace",
+     "description": "Stalls of furs, honey and amber where resources can be traded.",
+     "cost": {
+      "gold": 500,
+      "wood": 5
+     }
+    },
+    "resourceSilo": {
+     "name": "Resource Silo",
+     "description": "A woodpile and a heap of fieldstone. Produces two wood and two ore per day. All your markets trade better, as if you had one more marketplace.",
+     "cost": {
+      "gold": 5000,
+      "ore": 5
+     },
+     "produce": {
+      "wood": 2,
+      "ore": 2
+     },
+     "bonuses": [
+      {
+       "type": "MARKETPLACE_ACCESS",
+       "val": 1,
+       "propagator": "PLAYER"
+      }
+     ]
+    },
+    "mageGuild1": {
+     "name": "Mage Guild Level 1",
+     "description": "The bog witch's cottage. Teaches level 1 spells.",
+     "cost": {
+      "gold": 2000,
+      "wood": 5,
+      "ore": 5
+     }
+    },
+    "mageGuild2": {
+     "name": "Mage Guild Level 2",
+     "description": "Another clumsy floor of herbs and bones. Teaches level 2 spells.",
+     "cost": {
+      "gold": 1000,
+      "wood": 5,
+      "ore": 5,
+      "mercury": 4,
+      "sulfur": 4,
+      "crystal": 4,
+      "gems": 4
+     }
+    },
+    "mageGuild3": {
+     "name": "Mage Guild Level 3",
+     "description": "The top floor, lit green from inside. Teaches level 3 spells.",
+     "cost": {
+      "gold": 1000,
+      "wood": 5,
+      "ore": 5,
+      "mercury": 6,
+      "sulfur": 6,
+      "crystal": 6,
+      "gems": 6
+     }
+    },
+    "shipyard": {
+     "name": "Shipyard",
+     "description": "A jetty with dugout boats. Builds ships.",
+     "cost": {
+      "gold": 2000,
+      "wood": 20
+     }
+    },
+    "ship": {
+     "name": "Ship",
+     "description": ""
+    },
+    "horde1": {
+     "name": "Marzanna's Pyre",
+     "description": "The straw Marzanna is burned here at winter's end. Buy her for 1000 gold and all enemy units have -1 speed in battle, or burn her and move further on land until the end of the week.",
+     "cost": {
+      "gold": 1000
+     },
+     "requires": [
+      "dwellingLvl1"
+     ],
+     "warMachine": "marzannaDoll",
+     "configuration": {
+      "visitMode": "bonus",
+      "rewards": [
+       {
+        "message": "You throw the straw Marzanna into the fire and winter burns away with her. Spring opens the roads ahead of you for the rest of the week.",
+        "movePoints": 400,
+        "bonuses": [
+         {
+          "type": "MOVEMENT",
+          "subtype": "heroMovementLand",
+          "val": 400,
+          "stacking": "stables",
+          "valueType": "ADDITIVE_VALUE",
+          "duration": "ONE_WEEK"
+         }
+        ]
+       }
+      ]
+     },
+     "mapObjectLikeBonuses": "stables"
+    },
+    "special1": {
+     "name": "Bog Paths",
+     "description": "The witch knows the hidden paths through the bog. Rough ground slows all your heroes less, as if their Pathfinding were one level better.",
+     "cost": {
+      "gold": 2000,
+      "wood": 5,
+      "ore": 5
+     },
+     "requires": [
+      "mageGuild1"
+     ],
+     "bonuses": [
+      {
+       "type": "ROUGH_TERRAIN_DISCOUNT",
+       "val": 25,
+       "propagator": "PLAYER"
+      }
+     ]
+    },
+    "special2": {
+     "name": "Ancestor Totem",
+     "description": "A carved totem of the ancestors. A visiting hero who leaves an offering gains +1 luck until the next battle.",
+     "cost": {
+      "gold": 1000,
+      "ore": 5
+     },
+     "requires": [
+      "villageHall"
+     ],
+     "configuration": {
+      "visitMode": "bonus",
+      "rewards": [
+       {
+        "message": "You leave bread and mead at the totem. The ancestors are pleased: +1 luck until your next battle.",
+        "bonuses": [
+         {
+          "type": "LUCK",
+          "val": 1,
+          "duration": "ONE_BATTLE"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "special3": {
+     "name": "Stone of Weles",
+     "description": "A blood-marked rune stone beside the gallows. Troops sacrificed here are paid back in resources. In battle, every living enemy troop that you wipe out turns into a tree and blocks the way until somebody cuts it down.",
+     "cost": {
+      "gold": 1000,
+      "ore": 5
+     },
+     "requires": [
+      "allOf",
+      [
+       "dwellingLvl4"
+      ],
+      [
+       "marketplace"
+      ]
+     ],
+     "marketModes": [
+      "creature-resource"
+     ],
+     "bonuses": [
+      {
+       "type": "BATTLE_EVENT_TRIGGER",
+       "subtype": "grod-town:fleshToWood",
+       "val": 0,
+       "stacking": "grod.fleshToWood",
+       "hidden": true,
+       "propagator": "PLAYER"
+      }
+     ]
+    },
+    "special4": {
+     "name": "Skarbnik's Mine",
+     "description": "The mine spirit Skarbnik keeps his lamps burning in the shafts, and some of them wander off: +3 Wisps per week. His tunnels join every town of yours that has such a mine. A hero can walk from one to the next, and a besieged hero can slip away through them.",
+     "cost": {
+      "gold": 5000,
+      "wood": 10,
+      "ore": 10
+     },
+     "requires": [
+      "cityHall"
+     ],
+     "type": "castleGate",
+     "bonuses": [
+      {
+       "type": "CREATURE_GROWTH",
+       "subtype": "creatureLevel3",
+       "val": 3
+      },
+      {
+       "type": "BATTLE_CAN_FLEE",
+       "val": 8,
+       "hidden": true
+      },
+      {
+       "type": "BATTLE_CAN_FLEE",
+       "val": 1,
+       "propagator": "PLAYER",
+       "hidden": true
+      }
+     ]
+    },
+    "grail": {
+     "name": "Oak of Weles",
+     "description": "The sacred oak of Weles. +5000 gold per day, and all your heroes move over land as on a cobbled road.",
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     },
+     "bonuses": [
+      {
+       "type": "BASE_TILE_MOVEMENT_COST",
+       "val": -25,
+       "propagator": "PLAYER"
+      },
+      {
+       "type": "ROUGH_TERRAIN_DISCOUNT",
+       "val": 125,
+       "propagator": "PLAYER"
+      }
+     ]
+    },
+    "dwellingLvl1": {
+     "name": "Smoke Hut",
+     "description": "A sooty chimneyless hut. Broomlings live here.",
+     "cost": {
+      "gold": 400,
+      "wood": 5,
+      "ore": 5
+     },
+     "requires": [
+      "fort"
+     ]
+    },
+    "dwellingLvl2": {
+     "name": "Drowning Pool",
+     "description": "A reedy pool around a drowned stump. Drowners rise from it.",
+     "cost": {
+      "gold": 1000,
+      "wood": 5
+     },
+     "requires": [
+      "dwellingLvl1"
+     ]
+    },
+    "dwellingLvl3": {
+     "name": "Wandering Woods",
+     "description": "Misty woods with floating lights. Wisps gather here.",
+     "cost": {
+      "gold": 1500,
+      "wood": 5,
+      "ore": 5
+     },
+     "requires": [
+      "dwellingLvl1"
+     ]
+    },
+    "dwellingLvl4": {
+     "name": "Gallows",
+     "description": "The crossroads gallows. Severed hands crawl from beneath it.",
+     "cost": {
+      "gold": 2000,
+      "wood": 5,
+      "ore": 5
+     },
+     "requires": [
+      "dwellingLvl2"
+     ]
+    },
+    "dwellingLvl5": {
+     "name": "Nest",
+     "description": "A nest in a lightning-split oak. Kitelings roost here.",
+     "cost": {
+      "gold": 2000,
+      "wood": 10,
+      "ore": 20
+     },
+     "requires": [
+      "allOf",
+      [
+       "mageGuild1"
+      ],
+      [
+       "dwellingLvl2"
+      ]
+     ]
+    },
+    "dwellingLvl6": {
+     "name": "Rye Field",
+     "description": "A rye field with a scarecrow at the forest edge. Noonwraiths walk here at noon.",
+     "cost": {
+      "gold": 6000,
+      "wood": 10,
+      "ore": 10
+     },
+     "requires": [
+      "allOf",
+      [
+       "dwellingLvl4"
+      ],
+      [
+       "dwellingLvl5"
+      ]
+     ]
+    },
+    "dwellingLvl7": {
+     "name": "Jaga's Clearing",
+     "description": "A clearing with chicken-foot prints in the mud. The Kuronogi come here.",
+     "cost": {
+      "gold": 10000,
+      "wood": 25,
+      "ore": 25
+     },
+     "requires": [
+      "dwellingLvl6"
+     ]
+    },
+    "dwellingUpLvl1": {
+     "name": "Great Smoke Hut",
+     "description": "A bigger hut with the stove glowing through the door. Mucklings live here.",
+     "cost": {
+      "gold": 1000,
+      "wood": 5,
+      "ore": 5
+     },
+     "upgrades": "dwellingLvl1"
+    },
+    "dwellingUpLvl2": {
+     "name": "Black Drowning Pool",
+     "description": "Darker water, where the drowned lie long enough for the bog to take them. Hands black with mud reach out of it, and Bolotniks rise here.",
+     "cost": {
+      "gold": 1000,
+      "wood": 5,
+      "ore": 5
+     },
+     "upgrades": "dwellingLvl2"
+    },
+    "dwellingUpLvl3": {
+     "name": "Wisp Trail",
+     "description": "More lights and a wisp path into the trees. Wisp Maidens gather here.",
+     "cost": {
+      "gold": 1500,
+      "wood": 5,
+      "ore": 5
+     },
+     "upgrades": "dwellingLvl3"
+    },
+    "dwellingUpLvl4": {
+     "name": "Hanged Man's Hill",
+     "description": "Two gallows and crows. Black Wapas crawl from beneath them.",
+     "cost": {
+      "gold": 2000,
+      "wood": 10,
+      "ore": 10
+     },
+     "upgrades": "dwellingLvl4",
+     "requires": [
+      "special2"
+     ]
+    },
+    "dwellingUpLvl5": {
+     "name": "Storm Nest",
+     "description": "A storm cloud over the split oak. Planetniks roost here.",
+     "cost": {
+      "gold": 2000,
+      "wood": 5,
+      "ore": 10
+     },
+     "upgrades": "dwellingLvl5"
+    },
+    "dwellingUpLvl6": {
+     "name": "Midnight Field",
+     "description": "The same field at midnight. Nightwraiths walk here.",
+     "cost": {
+      "gold": 3000,
+      "wood": 15,
+      "ore": 10
+     },
+     "upgrades": "dwellingLvl6"
+    },
+    "dwellingUpLvl7": {
+     "name": "Skull Fence",
+     "description": "Baba Jaga's skull fence with glowing eyes. The Kuromory come here.",
+     "cost": {
+      "gold": 15000,
+      "wood": 25,
+      "ore": 25
+     },
+     "upgrades": "dwellingLvl7"
+    }
+   },
+   "siege": {
+    "shooter": "babaJagaHut",
+    "imagePrefix": "SGGR",
+    "gate": {
+     "arch": {
+      "x": 469,
+      "y": 162
+     },
+     "gate": {
+      "x": 356,
+      "y": 225
+     }
+    },
+    "moat": {
+     "bank": {
+      "x": 0,
+      "y": 0
+     },
+     "moat": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    "static": {
+     "background": {
+      "x": 594,
+      "y": 20
+     },
+     "top": {
+      "x": 505,
+      "y": 117
+     },
+     "bottom": {
+      "x": 520,
+      "y": 335
+     }
+    },
+    "towers": {
+     "top": {
+      "tower": {
+       "x": 528,
+       "y": 21
+      },
+      "battlement": {
+       "x": 562,
+       "y": 38
+      },
+      "creature": {
+       "x": 360,
+       "y": -174
+      }
+     },
+     "keep": {
+      "tower": {
+       "x": 635,
+       "y": 205
+      },
+      "battlement": {
+       "x": 750,
+       "y": 240
+      },
+      "creature": {
+       "x": 556,
+       "y": 26
+      }
+     },
+     "bottom": {
+      "tower": {
+       "x": 499,
+       "y": 388
+      },
+      "battlement": {
+       "x": 613,
+       "y": 441
+      },
+      "creature": {
+       "x": 409,
+       "y": 230
+      }
+     }
+    },
+    "walls": {
+     "upper": {
+      "x": 482,
+      "y": 40
+     },
+     "upperMid": {
+      "x": 488,
+      "y": 149
+     },
+     "bottomMid": {
+      "x": 491,
+      "y": 310
+     },
+     "bottom": {
+      "x": 553,
+      "y": 414
+     }
+    },
+    "towerIconLarge": "grod/icons/tower_large.png",
+    "towerIconSmall": "grod/icons/tower_small.png"
+   },
+   "defaultTavern": 5,
+   "guildSpells": {
+    "bless": 6,
+    "bloodlust": 5,
+    "cure": 6,
+    "curse": 16,
+    "dispel": 10,
+    "haste": 10,
+    "magicArrow": 10,
+    "protectFire": 6,
+    "protectWater": 10,
+    "shield": 10,
+    "slow": 14,
+    "stoneSkin": 12,
+    "summonBoat": 10,
+    "viewAir": 10,
+    "viewEarth": 10,
+    "blind": 12,
+    "deathRipple": 25,
+    "disguise": 10,
+    "fireWall": 5,
+    "fortune": 6,
+    "iceBolt": 10,
+    "lightningBolt": 10,
+    "precision": 10,
+    "protectAir": 10,
+    "protectEarth": 10,
+    "quicksand": 14,
+    "removeObstacle": 10,
+    "scuttleBoat": 10,
+    "visions": 10,
+    "weakness": 16,
+    "airShield": 10,
+    "animateDead": 25,
+    "antiMagic": 10,
+    "destroyUndead": 3,
+    "earthquake": 12,
+    "fireball": 5,
+    "forgetfulness": 12,
+    "frostRing": 10,
+    "hypnotize": 10,
+    "landMine": 0,
+    "mirth": 4,
+    "misfortune": 16,
+    "teleport": 10,
+    "berserk": 10,
+    "chainLightning": 10,
+    "clone": 10,
+    "counterstrike": 10,
+    "fireShield": 5,
+    "frenzy": 10,
+    "inferno": 4,
+    "meteorShower": 10,
+    "prayer": 6,
+    "resurrection": 4,
+    "slayer": 10,
+    "sorrow": 16,
+    "townPortal": 10,
+    "waterWalk": 10,
+    "armageddon": 4,
+    "dimensionDoor": 10,
+    "fly": 10,
+    "implosion": 10,
+    "magicMirror": 10,
+    "sacrifice": 14,
+    "disruptingRay": 10,
+    "forceField": 8
+   },
+   "horde": [
+    -1,
+    -1
+   ],
+   "mageGuild": 3,
+   "guildSpellPositions": [
+    [
+     {
+      "x": 222,
+      "y": 445
+     },
+     {
+      "x": 312,
+      "y": 445
+     },
+     {
+      "x": 402,
+      "y": 445
+     },
+     {
+      "x": 520,
+      "y": 445
+     },
+     {
+      "x": 610,
+      "y": 445
+     },
+     {
+      "x": 700,
+      "y": 445
+     }
+    ],
+    [
+     {
+      "x": 48,
+      "y": 53
+     },
+     {
+      "x": 48,
+      "y": 147
+     },
+     {
+      "x": 48,
+      "y": 241
+     },
+     {
+      "x": 48,
+      "y": 335
+     },
+     {
+      "x": 48,
+      "y": 429
+     }
+    ],
+    [
+     {
+      "x": 570,
+      "y": 82
+     },
+     {
+      "x": 672,
+      "y": 82
+     },
+     {
+      "x": 570,
+      "y": 157
+     },
+     {
+      "x": 672,
+      "y": 157
+     }
+    ]
+   ],
+   "guildWindowPosition": {
+    "x": 332,
+    "y": 76
+   },
+   "moatAbility": "grodMoat"
+  }
+ }
 }

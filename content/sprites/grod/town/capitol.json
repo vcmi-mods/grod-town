@@ -1,22 +1,22 @@
 {
-	"basepath" : "grod/town/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"capitol_00.png",
-				"capitol_01.png",
-				"capitol_02.png",
-				"capitol_03.png",
-				"capitol_04.png",
-				"capitol_05.png",
-				"capitol_06.png",
-				"capitol_07.png",
-				"capitol_08.png",
-				"capitol_09.png",
-				"capitol_10.png",
-				"capitol_11.png"
-			]
-		}
-	]
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "capitol_00.png",
+    "capitol_01.png",
+    "capitol_02.png",
+    "capitol_03.png",
+    "capitol_04.png",
+    "capitol_05.png",
+    "capitol_06.png",
+    "capitol_07.png",
+    "capitol_08.png",
+    "capitol_09.png",
+    "capitol_10.png",
+    "capitol_11.png"
+   ]
+  }
+ ]
 }

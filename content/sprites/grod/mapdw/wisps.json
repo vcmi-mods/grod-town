@@ -1,18 +1,18 @@
 {
-	"basepath" : "grod/mapdw/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"wisps_00.png",
-				"wisps_01.png",
-				"wisps_02.png",
-				"wisps_03.png",
-				"wisps_04.png",
-				"wisps_05.png",
-				"wisps_06.png",
-				"wisps_07.png"
-			]
-		}
-	]
+ "basepath": "grod/mapdw/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "wisps_00.png",
+    "wisps_01.png",
+    "wisps_02.png",
+    "wisps_03.png",
+    "wisps_04.png",
+    "wisps_05.png",
+    "wisps_06.png",
+    "wisps_07.png"
+   ]
+  }
+ ]
 }

@@ -1,12 +1,22 @@
 {
-	"baldMountain" : {
-		"name" : "Bald Mountain",
-		"graphics" : "grod_bald_mountain.png",
-		"isSpecial" : true,
-		"impassableHexes" : [
-			1,
-			15,
-			93
-		]
-	}
+ "baldMountain": {
+  "name": "Bald Mountain",
+  "graphics": "grod_bald_mountain.png",
+  "isSpecial": true,
+  "impassableHexes": [
+   1,
+   15,
+   93
+  ]
+ },
+ "popielsTower": {
+  "name": "Popiel's Tower",
+  "graphics": "grod_popiels_tower.png",
+  "isSpecial": true,
+  "impassableHexes": [
+   126,
+   127,
+   128
+  ]
+ }
 }

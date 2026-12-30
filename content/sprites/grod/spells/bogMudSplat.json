@@ -1,16 +1,16 @@
 {
-	"basepath" : "grod/spells/bogMudFx/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"bogMudSplat_0.png",
-				"bogMudSplat_1.png",
-				"bogMudSplat_2.png",
-				"bogMudSplat_3.png",
-				"bogMudSplat_4.png",
-				"bogMudSplat_5.png"
-			]
-		}
-	]
+ "basepath": "grod/spells/bogMudFx/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "bogMudSplat_0.png",
+    "bogMudSplat_1.png",
+    "bogMudSplat_2.png",
+    "bogMudSplat_3.png",
+    "bogMudSplat_4.png",
+    "bogMudSplat_5.png"
+   ]
+  }
+ ]
 }

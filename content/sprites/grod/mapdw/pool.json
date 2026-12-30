@@ -1,18 +1,18 @@
 {
-	"basepath" : "grod/mapdw/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"pool_00.png",
-				"pool_01.png",
-				"pool_02.png",
-				"pool_03.png",
-				"pool_04.png",
-				"pool_05.png",
-				"pool_06.png",
-				"pool_07.png"
-			]
-		}
-	]
+ "basepath": "grod/mapdw/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "pool_00.png",
+    "pool_01.png",
+    "pool_02.png",
+    "pool_03.png",
+    "pool_04.png",
+    "pool_05.png",
+    "pool_06.png",
+    "pool_07.png"
+   ]
+  }
+ ]
 }

@@ -1,0 +1,39 @@
+{
+ "basepath": "grod/spells/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "livingTreeBig_00.png",
+    "livingTreeBig_01.png",
+    "livingTreeBig_02.png",
+    "livingTreeBig_03.png",
+    "livingTreeBig_04.png",
+    "livingTreeBig_05.png",
+    "livingTreeBig_06.png",
+    "livingTreeBig_07.png",
+    "livingTreeBig_08.png",
+    "livingTreeBig_09.png",
+    "livingTreeBig_10.png",
+    "livingTreeBig_11.png",
+    "livingTreeBig_12.png",
+    "livingTreeBig_13.png",
+    "livingTreeBig_14.png",
+    "livingTreeBig_15.png",
+    "livingTreeBig_16.png",
+    "livingTreeBig_17.png",
+    "livingTreeBig_18.png",
+    "livingTreeBig_19.png",
+    "livingTreeBig_20.png",
+    "livingTreeBig_21.png",
+    "livingTreeBig_22.png",
+    "livingTreeBig_23.png",
+    "livingTreeBig_24.png",
+    "livingTreeBig_25.png",
+    "livingTreeBig_26.png",
+    "livingTreeBig_27.png",
+    "livingTreeBig_28.png"
+   ]
+  }
+ ]
+}

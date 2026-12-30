@@ -1,22 +1,22 @@
 {
-	"basepath" : "grod/town/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"horde1_00.png",
-				"horde1_01.png",
-				"horde1_02.png",
-				"horde1_03.png",
-				"horde1_04.png",
-				"horde1_05.png",
-				"horde1_06.png",
-				"horde1_07.png",
-				"horde1_08.png",
-				"horde1_09.png",
-				"horde1_10.png",
-				"horde1_11.png"
-			]
-		}
-	]
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "horde1_00.png",
+    "horde1_01.png",
+    "horde1_02.png",
+    "horde1_03.png",
+    "horde1_04.png",
+    "horde1_05.png",
+    "horde1_06.png",
+    "horde1_07.png",
+    "horde1_08.png",
+    "horde1_09.png",
+    "horde1_10.png",
+    "horde1_11.png"
+   ]
+  }
+ ]
 }

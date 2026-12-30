@@ -1,0 +1,20 @@
+{
+ "basepath": "ratking/fx/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "riseL_00.png",
+    "riseL_01.png",
+    "riseL_02.png",
+    "riseL_03.png",
+    "riseL_04.png",
+    "riseL_05.png",
+    "riseL_06.png",
+    "riseL_07.png",
+    "riseL_08.png",
+    "riseL_09.png"
+   ]
+  }
+ ]
+}
