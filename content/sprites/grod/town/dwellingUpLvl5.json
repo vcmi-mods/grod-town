@@ -1,22 +1,22 @@
 {
-	"basepath" : "grod/town/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"dwellingUpLvl5_00.png",
-				"dwellingUpLvl5_01.png",
-				"dwellingUpLvl5_02.png",
-				"dwellingUpLvl5_03.png",
-				"dwellingUpLvl5_04.png",
-				"dwellingUpLvl5_05.png",
-				"dwellingUpLvl5_06.png",
-				"dwellingUpLvl5_07.png",
-				"dwellingUpLvl5_08.png",
-				"dwellingUpLvl5_09.png",
-				"dwellingUpLvl5_10.png",
-				"dwellingUpLvl5_11.png"
-			]
-		}
-	]
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "dwellingUpLvl5_00.png",
+    "dwellingUpLvl5_01.png",
+    "dwellingUpLvl5_02.png",
+    "dwellingUpLvl5_03.png",
+    "dwellingUpLvl5_04.png",
+    "dwellingUpLvl5_05.png",
+    "dwellingUpLvl5_06.png",
+    "dwellingUpLvl5_07.png",
+    "dwellingUpLvl5_08.png",
+    "dwellingUpLvl5_09.png",
+    "dwellingUpLvl5_10.png",
+    "dwellingUpLvl5_11.png"
+   ]
+  }
+ ]
 }

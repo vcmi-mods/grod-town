@@ -1,18 +1,18 @@
 {
-	"basepath" : "grod/mapdw/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"hut_00.png",
-				"hut_01.png",
-				"hut_02.png",
-				"hut_03.png",
-				"hut_04.png",
-				"hut_05.png",
-				"hut_06.png",
-				"hut_07.png"
-			]
-		}
-	]
+ "basepath": "grod/mapdw/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "hut_00.png",
+    "hut_01.png",
+    "hut_02.png",
+    "hut_03.png",
+    "hut_04.png",
+    "hut_05.png",
+    "hut_06.png",
+    "hut_07.png"
+   ]
+  }
+ ]
 }

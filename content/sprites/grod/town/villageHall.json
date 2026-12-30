@@ -1,22 +1,22 @@
 {
-	"basepath" : "grod/town/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"villageHall_00.png",
-				"villageHall_01.png",
-				"villageHall_02.png",
-				"villageHall_03.png",
-				"villageHall_04.png",
-				"villageHall_05.png",
-				"villageHall_06.png",
-				"villageHall_07.png",
-				"villageHall_08.png",
-				"villageHall_09.png",
-				"villageHall_10.png",
-				"villageHall_11.png"
-			]
-		}
-	]
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "villageHall_00.png",
+    "villageHall_01.png",
+    "villageHall_02.png",
+    "villageHall_03.png",
+    "villageHall_04.png",
+    "villageHall_05.png",
+    "villageHall_06.png",
+    "villageHall_07.png",
+    "villageHall_08.png",
+    "villageHall_09.png",
+    "villageHall_10.png",
+    "villageHall_11.png"
+   ]
+  }
+ ]
 }

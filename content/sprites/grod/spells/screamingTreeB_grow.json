@@ -1,0 +1,21 @@
+{
+ "basepath": "grod/spells/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "screamingTreeB_00.png",
+    "screamingTreeB_01.png",
+    "screamingTreeB_02.png",
+    "screamingTreeB_03.png",
+    "screamingTreeB_04.png",
+    "screamingTreeB_05.png",
+    "screamingTreeB_06.png",
+    "screamingTreeB_07.png",
+    "screamingTreeB_08.png",
+    "screamingTreeB_09.png",
+    "screamingTreeB_10.png"
+   ]
+  }
+ ]
+}

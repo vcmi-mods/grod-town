@@ -1,11 +1,11 @@
 {
-	"basepath" : "grod/mapdw/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"rye.png"
-			]
-		}
-	]
+ "basepath": "grod/mapdw/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "rye.png"
+   ]
+  }
+ ]
 }

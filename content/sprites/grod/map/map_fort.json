@@ -1,11 +1,11 @@
 {
-	"basepath" : "grod/map/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"map_fort.png"
-			]
-		}
-	]
+ "basepath": "grod/map/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "map_fort.png"
+   ]
+  }
+ ]
 }

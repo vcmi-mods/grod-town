@@ -1,22 +1,22 @@
 {
-	"basepath" : "grod/town/",
-	"sequences" : [
-		{
-			"group" : 0,
-			"frames" : [
-				"mageGuild2_00.png",
-				"mageGuild2_01.png",
-				"mageGuild2_02.png",
-				"mageGuild2_03.png",
-				"mageGuild2_04.png",
-				"mageGuild2_05.png",
-				"mageGuild2_06.png",
-				"mageGuild2_07.png",
-				"mageGuild2_08.png",
-				"mageGuild2_09.png",
-				"mageGuild2_10.png",
-				"mageGuild2_11.png"
-			]
-		}
-	]
+ "basepath": "grod/town/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "mageGuild2_00.png",
+    "mageGuild2_01.png",
+    "mageGuild2_02.png",
+    "mageGuild2_03.png",
+    "mageGuild2_04.png",
+    "mageGuild2_05.png",
+    "mageGuild2_06.png",
+    "mageGuild2_07.png",
+    "mageGuild2_08.png",
+    "mageGuild2_09.png",
+    "mageGuild2_10.png",
+    "mageGuild2_11.png"
+   ]
+  }
+ ]
 }
